@@ -80,4 +80,5 @@ Martin Fasani
 _____________
 Get in touch: 
 twitter.com/martinfasani
-CALE.es Screen manager to deliver fresh BMP/JPG to your WiFi displays
+
+https://CALE.es Screen manager to deliver fresh BMP/JPG to your WiFi displays
