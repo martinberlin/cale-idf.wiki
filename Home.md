@@ -7,7 +7,8 @@ This is the start of a C++ component for ESP-IDF that can be used as a library f
  
 ### Compiling
 
-The requirement is [Espressif IDF Framework](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started)
+The requirement is [Espressif IDF Framework](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started) Please note that last updates are still not in master and are being done it: **refactor/oop Branch**
+Make sure to check out that branch before compiling and flashing your ESP32.
 
 If it's an ESP32
 
