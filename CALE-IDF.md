@@ -75,10 +75,3 @@ The well documented is also an important point. To go deep in Hardware providers
 Please follow/star this repository if you are interested on the development. And if you discover a bug or want to optimize any part of the code, pull requests are more than welcome.
 
 Thanks for your interest in CalEPD
-
-Martin Fasani
-_____________
-Get in touch: 
-twitter.com/martinfasani
-
-https://CALE.es Screen manager to deliver fresh BMP/JPG to your WiFi displays
