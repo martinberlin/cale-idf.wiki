@@ -55,7 +55,7 @@ If your display is already implemented by Jean-Marc GxEPD classes you can just r
 
 ### Why to use this over GxEPD
 
-[GxEPD](https://github.com/ZinggJM/GxEPD) is perfectly fine for Arduino projects and it's a solid library the 490+ Stars indicate. The mission of this new component is to have a similar library for ESP-IDF.
+[GxEPD](https://github.com/ZinggJM/GxEPD) is perfectly fine for Arduino projects and it's a solid library like the 490+ Stars indicate. The mission of this new component is to have a similar library for ESP-IDF that is easier to understand.
 If possible strictly meeting this requirements:
 
 * Extendable
