@@ -1,24 +1,23 @@
-## CALE-IDF
-
-E-paper component driver for the ESP-IDF framework, compatible with ESP32 / ESP32S2
+**E-paper component driver for the ESP-IDF framework and compatible with ESP32 / ESP32S2**
 
 This is the start of a C++ component for ESP-IDF that can be used as a library for Epaper displays. My intention was to create a library similar to GxEPD but only to be used in IDF >= v.4.0 that it compiles without Arduino libraries and that it follows as much as possible modern Object-Oriented C++.
 
  
 ### Compiling
 
-The requirement is [Espressif IDF Framework](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started) Please note that last updates are still not in master and are being done it: **refactor/oop Branch**
+The requirement is [Espressif IDF Framework on version >= 4.0](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started) Please note that last updates are still not in master and are being done it: 
+**refactor/oop** is the latest branch where we are optimizing the Class and OOP structure.
 Make sure to check out that branch before compiling and flashing your ESP32.
 
-If it's an ESP32
+If it's an ESP32:
 
     idf.py -D IDF_TARGET=esp32 menuconfig
 
-If it's an ESP32S2
+If it's an ESP32S2:
 
     idf.py -D IDF_TARGET=esp32s2 menuconfig
 
-Make sure to edit "CALE configuration" in the Kconfig menuoptions.
+Make sure to edit "Display configuration" in the Kconfig menuoptions and adjust it with your Epaper GPIOs.
 
 ### Configuring the Epaper model
 
