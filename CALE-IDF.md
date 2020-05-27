@@ -5,7 +5,7 @@ This is the start of a C++ component for ESP-IDF that can be used as a library f
  
 ### Compiling
 
-The requirement is to have latest [Espressif IDF Framework on version](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started) installed. At the moment of writing this it is tested using version 4.0.
+The only requirement is to have latest [Espressif IDF Framework](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started) installed and a ESP32 ready to be flashed. At the moment of writing this it is tested using IDF version 4.0.
 Please note that last updates are still not in master so after pulling this repository just checkout: 
 **refactor/oop** is the latest branch where we are optimizing the Class and OOP structure.
 
