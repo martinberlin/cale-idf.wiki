@@ -32,17 +32,17 @@ To use it you just have to add this 2 lines in your main.cpp
 
 After this point, you can already call all the functions in the display component:
 
-   display.init(true); // true to activate debug
-   display.setRotation(1);
-   display.fillScreen(GxEPD_WHITE);
+    display.init(true); // true to activate debug
+    display.setRotation(1);
+    display.fillScreen(GxEPD_WHITE);
 
 And also the Adafruit GFX functions like: 
 
-   //#include <Fonts/FreeMono9pt7b.h>
-   display.setFont(&FreeMono9pt7b);
-   display.setTextColor(GxEPD_BLACK);
-   display.setCursor(20,20);
-   display.println("Hello world!");
+    //#include <Fonts/FreeMono9pt7b.h> // Don't forget to include Adafruit font header
+    display.setFont(&FreeMono9pt7b);
+    display.setTextColor(GxEPD_BLACK);
+    display.setCursor(20,20);
+    display.println("Hello world!");
 
 Check our cale.cpp example to see more details. 
 
@@ -52,3 +52,21 @@ Basically you need to copy the header class in components/CalEPD (/include)
 and also a model class that is similar to your display model (Ex. gdew0213i5f.cpp copy to yourdisplay.cpp)
 
 If your display is already implemented by Jean-Marc GxEPD classes you can just reverse engineer it and use the same SPI commands. Warning: It's not a task for the faint of the heart!
+
+### Why to use this over GxEPD
+
+[GxEPD](https://github.com/ZinggJM/GxEPD) is perfectly fine for Arduino projects and it's a solid library the 490+ Stars indicate. The mission of this new component is to have a similar library for ESP-IDF.
+If possible strictly meeting this requirements:
+
+* Extendable
+* Maintenable
+* Object Oriented Programming with human readable code and function names
+* Easy to add a new eink driver
+* Easy to implement and send stuff to your Eink
+* Human-understandable
+* **Well documented**
+* ESP-IDF only (No Arduino classes)
+
+The only exception of Arduino classes is that we are including in this first version Print and Printable since Adafruit uses them. But that will change in the future. The final idea is to have a bridge GFX class that will let you use also another [GFX library](https://github.com/tuupola/hagl). 
+And all that configurable using great Kconfig menuoption in IDF. So no GPIOs constant in your code, this will be configurable with a human interface, and then will be declared in compilation time.
+The well documented is also an important point. To go deep in Hardware providers documentation and experiment with a component that is well documented so we can change parameters and experiment with different configurations.
