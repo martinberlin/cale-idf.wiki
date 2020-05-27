@@ -9,8 +9,9 @@ I'm working every weekend and some nights in order to finish version 1.0 as soon
 
 The goal is to support [Epaper displays](https://cale.es/eink-displays) that are >= 400*300 pixeles including: 
 
-[Good Display >= 4.2"](http://www.good-display.com/products_list/pmcId%3d29.html)
-[Waveshare >= 4.2"](https://www.waveshare.com/product/displays/e-paper/epaper-1.htm)  
-both in b/w and with their Black/Red Black/Yellow variants.
+* [Good Display >= 4.2"](http://www.good-display.com/products_list/pmcId%3d29.html)
+* [Waveshare >= 4.2"](https://www.waveshare.com/product/displays/e-paper/epaper-1.htm)  
+
+Both in b/w and with their Black/Red Black/Yellow variants.
 
 If this sparks your interest you can read more about this EPD driver in the [CALE-IDF section](https://github.com/martinberlin/cale-idf/wiki/CALE-IDF). 
