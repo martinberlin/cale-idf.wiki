@@ -5,9 +5,11 @@ This is the start of a C++ component for ESP-IDF that can be used as a library f
  
 ### Compiling
 
-The requirement is [Espressif IDF Framework on version >= 4.0](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started) Please note that last updates are still not in master and are being done it: 
+The requirement is to have latest [Espressif IDF Framework on version](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started) installed. At the moment of writing this it is tested using version 4.0.
+Please note that last updates are still not in master so after pulling this repository just checkout: 
 **refactor/oop** is the latest branch where we are optimizing the Class and OOP structure.
-Make sure to check out that branch before compiling and flashing your ESP32.
+
+Make sure to check out the right branch before compiling and flashing your ESP32.
 
 If it's an ESP32:
 
@@ -69,3 +71,13 @@ If possible strictly meeting this requirements:
 The only exception of Arduino classes is that we are including in this first version Print and Printable since Adafruit uses them. But that will change in the future. The final idea is to have a bridge GFX class that will let you use also another [GFX library](https://github.com/tuupola/hagl). 
 And all that configurable using great Kconfig menuoption in IDF. So no GPIOs constant in your code, this will be configurable with a human interface, and then will be declared in compilation time.
 The well documented is also an important point. To go deep in Hardware providers documentation and experiment with a component that is well documented so we can change parameters and experiment with different configurations.
+
+Please follow/star this repository if you are interested on the development. And if you discover a bug or want to optimize any part of the code, pull requests are more than welcome.
+
+Thanks for your interest in CalEPD
+
+Martin Fasani
+_____________
+Get in touch: 
+twitter.com/martinfasani
+CALE.es Screen manager to deliver fresh BMP/JPG to your WiFi displays
