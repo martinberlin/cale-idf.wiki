@@ -1,3 +1,4 @@
+Please note we added the weird name of Model.h to the pages of this Wiki so you can simply copy and paste it directly to your C++ files.
 To add the right Class of your display model you just have to include it in the cpp file:
 
     // Should match with your Epaper module, size 
