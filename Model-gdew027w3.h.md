@@ -4,7 +4,7 @@
 * Controller: **IL91874**
 * Status: **Not Working** 
 
-Note not working in ESP-IDF with our reverse engineering of GxEPD class, need to research more, use GxEPD for this one.
+Is not working in ESP-IDF with our reverse engineering of GxEPD class, need to research more, use GxEPD for this one. The controller is different than first working IC driver IL0373 and also the buffer is bigger but still, 5.8K should not be a problem
 
 ### Comments
 
