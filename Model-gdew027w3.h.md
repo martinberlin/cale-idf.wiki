@@ -2,7 +2,9 @@
 * Inches: 2.7
 * Buffer size: 5808
 * Controller: **IL91874**
-* Status: ***Not Working** in ESP-IDF with our reverse engineering of GxEPD class, need to research more
+* Status: **Not Working** 
+
+Note not working in ESP-IDF with our reverse engineering of GxEPD class, need to research more, use GxEPD for this one.
 
 Comments:
 This is the epaper that TTGO T5S models use.
