@@ -11,4 +11,4 @@ With only that line the class is ready to be instantiated:
 
 Please check each page where the testing details and results for each display will be published.
 
-Credits go to Jean-Marc Zingg for his initial research on all this eink drivers. I just want to add more information and if possible add links to PDF on a server in the cloud to ensure that they are not broken.
+Credits go to Jean-Marc Zingg for his long year's research and working drivers for all these eink displays. I just want to add more information and if possible add links to PDF on a server in the cloud to ensure that they are not broken.
