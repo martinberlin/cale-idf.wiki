@@ -1,6 +1,6 @@
 * Size: 104 * 212
 * Inches: 2.13
-* Buffer size: 2756  (For the rest of the models calculate this using W*H/8)
+* Buffer size: 2756  
 * Controller: **IL0373**
 * Status: Working correctly
 * Tested on ESP32
