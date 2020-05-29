@@ -9,6 +9,7 @@ With only that line the class is ready to be instantiated:
     EpdSpi io;
     Gdew027w3 display(io);
 
-Please check each page where the testing details and results for each display will be published.
+Please read your model page to check the testing details and results for each display. Check specially that the status is working before implementing it.
+If you want to help in models folder there is a subfolder called "broken" where classes that didn't make the display refresh correctly land.
 
 Credits go to Jean-Marc Zingg for his long year's research and working drivers for all these eink displays. I just want to add more information and if possible add links to PDF on a server in the cloud to ensure that they are not broken.
