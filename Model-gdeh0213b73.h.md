@@ -1,8 +1,8 @@
-Size: 104 * 212
-Inches: 2.13
-Buffer size: 2756
-Controller: SSD1675B
-Status: Needs fixes
+* Size: 104 * 212
+* Inches: 2.13
+* Buffer size: 2756
+* Controller: SSD1675B
+* Status: Needs fixes
 
 Xcel with analysis of SPI communications (Carlos Fasani)
 
