@@ -2,9 +2,9 @@
 * Inches: 2.7
 * Buffer size: 5808
 * Controller: **IL91874**
-* Status: **Not Working** communicates and refreshes but not with the _buffer sent
+* Status: **Working** latest updates being pushed
+* Partial update: not tested
 
-Is not working in ESP-IDF with our reverse engineering of GxEPD class, need to research more, use GxEPD for this one. The controller is different than first working IC driver IL0373 and also the buffer is bigger but still, 5.8K should not be a problem
 
 ### Comments
 
