@@ -5,6 +5,8 @@
 * Status: _Being implemented_ (Not ready to use/Not fully tested)
 * Partial update: not tested
 
-New display!
+New display! Needs testing.
+
+![Waveshare 7.5" 800*480 b/w](https://user-images.githubusercontent.com/2692928/83946568-ff56a400-a811-11ea-9cba-a53f98e4a317.jpeg)
 
 Currently being implemented and checking SPI commands with [ESP32-spi-slave](https://github.com/martinberlin/esp32-spi-slave)
