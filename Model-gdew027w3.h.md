@@ -2,9 +2,10 @@
 * Inches: 2.7
 * Buffer size: 5808
 * Controller: **IL91874**
-* Status: **Working** latest updates being pushed
+* Status: **Working** 
 * Partial update: not tested
 
+![Test in main.cpp](https://user-images.githubusercontent.com/2692928/83935767-f4255900-a7bc-11ea-83ae-f89018dc0313.jpeg)
 
 ### Comments
 
