@@ -15,10 +15,11 @@ Doing the same with GxEPD library also is not working correctly.
 ```c++
     // Note: Working as expected
     // As a side effect also affects the top and bottom parts minimally
+    //               background,foreground, x  , y -> Representing coordinates where the partial update starts
     demoPartialUpdate(EPD_BLACK, EPD_WHITE, 200, 50);
 
     vTaskDelay(3000 / portTICK_PERIOD_MS);
-    // Note:  This affects the white vertical all over the partial update so it's not usable. Do not use white background for now
+    // Note:  This affects the white vertical all over the partial update so it's not usable. Do not use a white background for now
     demoPartialUpdate(EPD_WHITE, EPD_BLACK, 300, 300);
 ```
 [Video of partial update](https://twitter.com/martinfasani/status/1269332363932315650)
