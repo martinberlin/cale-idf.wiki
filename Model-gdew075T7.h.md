@@ -19,7 +19,8 @@ Doing the same with GxEPD library also is not working correctly.
     demoPartialUpdate(EPD_BLACK, EPD_WHITE, 200, 50);
 
     vTaskDelay(3000 / portTICK_PERIOD_MS);
-    // Note:  This affects the white vertical all over the partial update so it's not usable. Do not use a white background for now
+    // Note:  This affects the white vertical all over the partial update so it's not usable. 
+    // Recommendation: Do not use a white background until it is fixed.
     demoPartialUpdate(EPD_WHITE, EPD_BLACK, 300, 300);
 ```
 [Video of partial update](https://twitter.com/martinfasani/status/1269332363932315650)
