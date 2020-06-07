@@ -61,6 +61,7 @@ Basically you need to copy the header class in components/CalEPD (/include)
 and also a model class that is similar to your display model (Ex. gdew0213i5f.cpp copy to yourdisplay.cpp)
 
 If your display is already implemented by Jean-Marc GxEPD classes you can just reverse engineer it and use the same SPI commands. Warning: It's not a task for the faint of the heart!
+And also is not the goal of CalEPD to be a GxEPD clon for Espressif IDF. The idea is that once you get it working, to test fully every possible thing your display can achieve, with a exclamation mark in "Partial refresh" that is not working as it should on many models. Basically, since no one has read in detail the documentation of the Eink controllers.
 
 ### Why to use this over GxEPD
 
