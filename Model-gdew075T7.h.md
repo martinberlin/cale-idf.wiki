@@ -3,9 +3,25 @@
 * Inches: 7.5
 * Controller: **GD7965**
 * Status: _Implemented_ (Not fully tested use it at your own risk)
-* Partial update: not tested
+* Partial update: Working but with remarks
 
 New display! Needs testing.
+
+### Remarks about partial update
+
+It's working but has secondary effects especially when you print a white box on the top of something. It's fast and it's very nice to see it working.
+Doing the same with GxEPD library also is not working correctly.
+
+```c++
+    // Note: Prints the background but not full black
+    // As a side effect also affects the top and bottom parts minimally
+    demoPartialUpdate(EPD_BLACK, EPD_WHITE, 200, 50);
+
+    vTaskDelay(3000 / portTICK_PERIOD_MS);
+    // Note:  This affects the white vertical all over the partial update so it's not usable. Do not use white background for now
+   demoPartialUpdate(EPD_WHITE, EPD_BLACK, 300, 300);
+```
+[Video of partial update](https://twitter.com/martinfasani/status/1269332363932315650)
 
 ![Waveshare 7.5" 800*480 b/w](https://user-images.githubusercontent.com/2692928/83946568-ff56a400-a811-11ea-9cba-a53f98e4a317.jpeg)
 
