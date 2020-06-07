@@ -29,6 +29,6 @@ void app_main(void) {
      display.drawPixel(i,10,EPD_BLACK);
      display.drawPixel(i,11,EPD_BLACK);
    }
-   // Discover more of the geometrical functions of Adafruit GFX typing  display.* (fillCircle, fillrectangle, etc)
+   // Discover more of the geometrical functions of Adafruit GFX typing  display.*
 }
 ```
