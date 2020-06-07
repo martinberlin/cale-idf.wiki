@@ -13,7 +13,7 @@ It's working but has secondary effects especially when you print a white box on 
 Doing the same with GxEPD library also is not working correctly.
 
 ```c++
-    // Note: Prints the background but not full black
+    // Note: Working as expected
     // As a side effect also affects the top and bottom parts minimally
     demoPartialUpdate(EPD_BLACK, EPD_WHITE, 200, 50);
 
