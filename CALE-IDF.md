@@ -26,26 +26,34 @@ Make sure to edit "Display configuration" in the Kconfig menuoptions and adjust 
 So far there is the only Model since this is the beginning of this component.
 To use it you just have to add this 2 lines in your main.cpp 
 
+```c++
     // This declares an SPI class
     EspSpi io;
     // Injects this io in the Display for model Gdew0213i5f (2.13" b/w)
     Gdew0213i5f display(io);
+```
 
 After this point, you can already call all the functions in the display component:
 
+```c++
     display.init(true); // true to activate debug
     display.setRotation(1);
     display.fillScreen(GxEPD_WHITE);
+```
+
+**DEBUG** lowers also the SPI speed to 50000, since is what I use to sniff with an ESP32 slave SPI, to check if my commands are being sent correctly. Just use non-debug for full 4 Mhz speed or just override it in the [EspSpi.cpp class](https://github.com/martinberlin/cale-idf/blob/master/components/CalEPD/epdspi.cpp#L41)
 
 And also the Adafruit GFX functions like: 
 
+```c++
     //#include <Fonts/FreeMono9pt7b.h> // Don't forget to include Adafruit font header
     display.setFont(&FreeMono9pt7b);
     display.setTextColor(GxEPD_BLACK);
     display.setCursor(20,20);
     display.println("Hello world!");
+```
 
-Check our cale.cpp example to see more details. 
+Check our [cale.cpp example](https://github.com/martinberlin/cale-idf/tree/master/main) to see more details. 
 
 ### How to add my custom epaper class
 
@@ -57,13 +65,13 @@ If your display is already implemented by Jean-Marc GxEPD classes you can just r
 ### Why to use this over GxEPD
 
 [GxEPD](https://github.com/ZinggJM/GxEPD) is perfectly fine for Arduino projects and it's a solid library like the 490+ Stars indicate. The mission of this new component is to have a similar library for ESP-IDF that is easier to understand.
-If possible strictly meeting this requirements:
+If possible strictly meeting these requirements:
 
 * Extendable
-* Maintenable
-* Object Oriented Programming with human readable code and function names
-* Easy to add a new eink driver
-* Easy to implement and send stuff to your Eink
+* Maintainable
+* Object-Oriented Programming with human-readable code and function names
+* Easy to add a new Epaper display drivers
+* Easy to implement and send stuff to your Epaper displays
 * Human-understandable
 * **Well documented**
 * ESP-IDF only (No Arduino classes)
@@ -72,6 +80,6 @@ The only exception of Arduino classes is that we are including in this first ver
 And all that configurable using great Kconfig menuoption in IDF. So no GPIOs constant in your code, this will be configurable with a human interface, and then will be declared in compilation time.
 The well documented is also an important point. To go deep in Hardware providers documentation and experiment with a component that is well documented so we can change parameters and experiment with different configurations.
 
-Please follow/star this repository if you are interested on the development. And if you discover a bug or want to optimize any part of the code, pull requests are more than welcome.
+Please follow/star this repository if you are interested in the development. And if you discover a bug or want to optimize any part of the code, pull requests are more than welcome.
 
 Thanks for your interest in CalEPD
