@@ -1,3 +1,3 @@
 Revision v.1.0 Author: Martin Fasani | Get in touch: twitter.com/martinfasani
 _____________
-If you need test images or want to download with ESP32 a WiFi image to your Epaper I recommend testing our project [https://CALE.es/en](CALE) Screen manager to deliver fresh BMP/JPG to your WiFi displays
+If you need test images or want to download with ESP32 a WiFi image to your Epaper I recommend testing our project [CALE](https://CALE.es/en) Screen manager to deliver fresh BMP/JPG to your WiFi displays
