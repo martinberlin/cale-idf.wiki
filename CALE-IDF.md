@@ -1,15 +1,17 @@
 **E-paper component driver for the ESP-IDF framework and compatible with ESP32 / ESP32S2**
 
-This is the start of a C++ component for ESP-IDF that can be used as a library for Epaper displays. My intention was to create a library similar to GxEPD but only to be used in IDF >= v.4.0 that it compiles without Arduino libraries and that it follows as much as possible modern Object-Oriented C++.
+CalEPD is a C++ component for ESP-IDF that can be used as a library for Epaper displays. My intention was to create a library similar to GxEPD but only to be used in IDF >= v.4.0 that it compiles without Arduino libraries and that it follows as much as possible modern Object-Oriented C++.
 
- 
 ### Compiling
 
-The only requirement is to have latest [Espressif IDF Framework](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started) installed and a ESP32 ready to be flashed. At the moment of writing this it is tested using IDF version 4.0.
-Please note that last updates are still not in master so after pulling this repository just checkout: 
+The only requirement is to have the latest [Espressif IDF Framework](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started) installed and an ESP32 ready to be flashed. At the moment of writing this, it is tested using IDF version 4.0.
+Please note that last updates are still not in master so after pulling this repository just checkout:
+
 **refactor/oop** is the latest branch where we are optimizing the Class and OOP structure.
 
-Make sure to check out the right branch before compiling and flashing your ESP32.
+**master** is the stable branch where tested epaper model classes will be merged only after successful testing.
+
+**Make sure to check out the right branch before compiling and flashing your ESP32**
 
 If it's an ESP32:
 
@@ -38,10 +40,10 @@ After this point, you can already call all the functions in the display componen
 ```c++
     display.init(true); // true to activate debug
     display.setRotation(1);
-    display.fillScreen(GxEPD_WHITE);
+    display.fillScreen(EPD_WHITE);
 ```
 
-**DEBUG** lowers also the SPI speed to 50000, since is what I use to sniff with an ESP32 slave SPI, to check if my commands are being sent correctly. Just use non-debug for full 4 Mhz speed or just override it in the [EspSpi.cpp class](https://github.com/martinberlin/cale-idf/blob/master/components/CalEPD/epdspi.cpp#L41)
+**DEBUG** lowers also the SPI speed to 50000 Hertz (0.05 Mhz), since is what I use to sniff with an ESP32 slave SPI, to check if my commands are being sent correctly. Just use non-debug for full 4 Mhz speed or just override it in the [EspSpi.cpp class](https://github.com/martinberlin/cale-idf/blob/master/components/CalEPD/epdspi.cpp#L41)
 
 And also the Adafruit GFX functions like: 
 
@@ -61,7 +63,7 @@ Basically you need to copy the header class in components/CalEPD (/include)
 and also a model class that is similar to your display model (Ex. gdew0213i5f.cpp copy to yourdisplay.cpp)
 
 If your display is already implemented by Jean-Marc GxEPD classes you can just reverse engineer it and use the same SPI commands. Warning: It's not a task for the faint of the heart!
-And also is not the goal of CalEPD to be a GxEPD clon for Espressif IDF. The idea is that once you get it working, to test fully every possible thing your display can achieve, with a exclamation mark in "Partial refresh" that is not working as it should on many models. Basically, since no one has read in detail the documentation of the Eink controllers.
+And also is not the goal of CalEPD to be a GxEPD clon for Espressif IDF. The idea is that once you get it working, to test fully every possible thing your display can achieve, with an exclamation mark in "Partial refresh" that is not working as it should on many models. Basically, since no one has read in detail the documentation of the Eink controllers.
 
 ### Why to use this over GxEPD
 
@@ -83,4 +85,8 @@ The well documented is also an important point. To go deep in Hardware providers
 
 Please follow/star this repository if you are interested in the development. And if you discover a bug or want to optimize any part of the code, pull requests are more than welcome.
 
-Thanks for your interest in CalEPD
+Thanks for your interest in CalEPD,
+
+Martin Fasani
+
+Component creator - derived from [CALE.es](https://cale.es/en) project
