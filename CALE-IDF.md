@@ -25,8 +25,8 @@ Make sure to edit "Display configuration" in the Kconfig menuoptions and adjust 
 
 ### Configuring the Epaper model
 
-So far there is the only Model since this is the beginning of this component.
-To use it you just have to add this 2 lines in your main.cpp 
+Check your model in this wiki index. It’s labeled ModelName.h so you can copy and paste in your include.
+To use it your display class just have to add this 2 lines in your main.cpp 
 
 ```c++
     // This declares an SPI class
@@ -42,6 +42,7 @@ After this point, you can already call all the functions in the display componen
     display.setRotation(1);
     display.fillScreen(EPD_WHITE);
 ```
+This display class, takes care of initialization of your epaper display, since every model is different and needs different commands for bootstrapping.
 
 **DEBUG** lowers also the SPI speed to 50000 Hertz (0.05 Mhz), since is what I use to sniff with an ESP32 slave SPI, to check if my commands are being sent correctly. Just use non-debug for full 4 Mhz speed or just override it in the [EspSpi.cpp class](https://github.com/martinberlin/cale-idf/blob/master/components/CalEPD/epdspi.cpp#L41)
 
