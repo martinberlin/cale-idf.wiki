@@ -1,0 +1,16 @@
+* Size: 1304 * 984  Colors: B/W
+* Manufacturer: Waveshare
+* Inches: 12.48
+* Controller: "We are unable to offer you data about the IC controller of the e-paper, according to our engineer."
+* Status: _Implemented_ (Not fully tested use it at your own risk)
+* Lives in branch: **refactor/4spi** will be merged in the next days
+
+Please be aware that this epaper display is actually 4 displays combined. So it needs to be instantiated with a different IO class than the other displays. The default GPIOs are already set to be compatible with the [manufacturer's own](https://github.com/martinberlin/esp32-epaper-12.48-waveshare#wifi-config-and-gpios-as-defined-by-waveshare).
+
+```c++
+#include "wave12i48.h"
+Epd4Spi io;
+Wave12I48 display(io);
+```
+
+This epaper uses in total 14 GPIOs since it needs 4 SPI Chip select lines and Busy signals. It's a quite complex construct and it holds also an impressive pixel buffer of 160392 elements.
