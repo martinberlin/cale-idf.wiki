@@ -19,5 +19,5 @@ This class abstracts all this complexity so it can be used just like the other m
 
 [Test video after getting GFX working](https://twitter.com/martinfasani/status/1271592773079138304)
 
-Waveshare drawing with composite epaper display and SPI reference
+**Waveshare drawing with composite epaper display and SPI reference**
 ![12.48" Epaper SPI reference](https://user-images.githubusercontent.com/2692928/84562705-d5900680-ad56-11ea-942d-166d57913cd9.png)
