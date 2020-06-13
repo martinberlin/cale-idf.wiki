@@ -16,3 +16,5 @@ Wave12I48 display(io);
 This epaper display uses in total 14 GPIOs since it needs 4 SPI Chip select lines and Busy signals. It's a quite complex construct and it holds also an impressive pixel buffer of 160392 elements.
 
 This class abstracts all this complexity so it can be used just like the other models. Just treat it like a single epaper display.
+
+[Test video after getting GFX working](https://twitter.com/martinfasani/status/1271592773079138304)
