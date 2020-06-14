@@ -2,7 +2,7 @@
 * Manufacturer: Good display / Waveshare
 * Inches: 7.5
 * Controller: **GD7965**
-* Status: _Implemented_ (Not fully tested use it at your own risk)
+* Status: **Implemented and tested**
 * Partial update: Working but with remarks
 
 ### Stats
