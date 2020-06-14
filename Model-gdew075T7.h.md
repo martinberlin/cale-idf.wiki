@@ -11,8 +11,15 @@ v1 before optimization
 
 ```
 1033 _wakeUp settings+send Buffer
-2007 _powerOn
+2007 update
 3040 total time in ms (3 seconds to refresh display)
+```
+v2 [SPI data communication optimized](https://github.com/martinberlin/cale-idf/wiki/About-SPI-optimization)
+```
+STATS (ms)
+261 _wakeUp settings+send Buffer
+2007 update 
+2268 total time in ms (800 milliseconds faster)
 ```
 
 ### Remarks about partial update
