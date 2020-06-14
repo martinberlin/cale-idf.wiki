@@ -7,7 +7,7 @@
 * Partial update: Check controller section. No idea if it can be done, and even if it could, it will be a hard mission considering that the areas need to be calculated in the 4 displays.
 
 ### Stats
-:  millis _powerOn: 4710 Total time: 7809 -> 8 seconds at 4Mhz SPI
+
 v1 before SPI optimization (Toggling CS line on every byte, GxEPD style)
 ```
 3098 _wakeUp settings+send Buffer
@@ -15,7 +15,7 @@ v1 before SPI optimization (Toggling CS line on every byte, GxEPD style)
 7809 total time in millis
 ```
 
-v2 after sending complete lines to each Epd slave
+v2 after sending complete lines to each Epd slave. Check the [SPI optimization page](https://github.com/martinberlin/cale-idf/wiki/About-SPI-optimization)
 ```
 794 _wakeUp settings+send Buffer (NOTE: 2.3 seconds saved)
 4715 _powerOn
