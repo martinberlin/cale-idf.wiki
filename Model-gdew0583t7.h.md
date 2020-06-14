@@ -2,10 +2,11 @@
 * Manufacturer: Good display
 * Inches: 5.83
 * Controller: **IL0371**
-* Status: _Implemented - Not tested_ (Pre-release planned for 07.06.2020)
+* Status: _Implemented - merged in master but not tested_ (Pre-release planned for 07.06.2020)
 * Partial update: not tested
 
-Only available in branch: **refactor/oop**
+I merged it exceptionally since I want people to find this class faster, but is still not tested since I don't have one 5.83 inches good display epaper at home. If you have one please do it and write me an issue so I can correct it. 
+This display communication is [not optimized](https://github.com/martinberlin/cale-idf/wiki/About-SPI-optimization).
 
 To test it, in cale.cpp:
 
