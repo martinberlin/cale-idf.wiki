@@ -7,7 +7,7 @@
 
 ### Stats
 
-v1 before optimization
+v1 [before optimization](https://github.com/martinberlin/CalEPD/blob/0.9.2/models/gdew075T7.cpp#L196)
 
 ```
 1033 _wakeUp settings+send Buffer
