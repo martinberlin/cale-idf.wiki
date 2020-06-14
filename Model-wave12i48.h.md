@@ -6,6 +6,21 @@
 * Developed in branch: **refactor/4spi** tests passed and has been merged in [CalEPD in version>=0.9.2](https://github.com/martinberlin/CalEPD)
 * Partial update: Check controller section. No idea if it can be done, and even if it could, it will be a hard mission considering that the areas need to be calculated in the 4 displays.
 
+### Stats
+:  millis _powerOn: 4710 Total time: 7809 -> 8 seconds at 4Mhz SPI
+v1 before SPI optimization (Toggling CS line on every byte, GxEPD style)
+```
+3098 _wakeUp settings+send Buffer
+4710 _powerOn
+7809 total time in millis
+```
+
+v2 after sending complete lines to each Epd slave
+```
+794 _wakeUp settings+send Buffer (NOTE: 2.3 seconds saved)
+4715 _powerOn
+5509 total time in millis
+```
 Please be aware that this epaper display is actually 4 displays combined. So it needs to be instantiated with a different IO class than the other displays. The default GPIOs are already set to be compatible with the [manufacturer's own](https://github.com/martinberlin/esp32-epaper-12.48-waveshare#wifi-config-and-gpios-as-defined-by-waveshare).
 
 ```c++
