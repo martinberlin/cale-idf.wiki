@@ -5,7 +5,15 @@
 * Status: _Implemented_ (Not fully tested use it at your own risk)
 * Partial update: Working but with remarks
 
-New display! Needs testing.
+### Stats
+
+v1 before optimization
+
+```
+1033 _wakeUp settings+send Buffer
+2007 _powerOn
+3040 total time in ms (3 seconds to refresh display)
+```
 
 ### Remarks about partial update
 
