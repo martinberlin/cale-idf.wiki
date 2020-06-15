@@ -1,7 +1,7 @@
 * Size: 1304 * 984  Colors: B/W
 * Manufacturer: Waveshare
 * Inches: 12.48
-* Controller: "We are unable to offer you data about the IC controller of the e-paper, according to our engineer."
+* Controller: "We are unable to offer you data about the IC controller of the e-paper, according to our engineer." - Waveshare ( IL0326 )
 * Status: **Implemented**. Works stable
 * Developed in branch: **refactor/4spi** tests passed and has been merged in [CalEPD in version>=0.9.2](https://github.com/martinberlin/CalEPD)
 * Partial update: Check controller section. No idea if it can be done, and even if it could, it will be a hard mission considering that the areas need to be calculated in the 4 displays.
@@ -40,3 +40,5 @@ This class abstracts all this complexity so it can be used just like the other m
 
 **Carlos Fasani, my partner guess on how this Epaper display is internally wired**
 ![Waveshare 12.48" Epaper display wiring](https://storage.luckycloud.de/thumbnail/3d3bfde36f7744cb90d5/1024/Waveshare/12_48_waveshare_wiring.png)
+
+[Good display sample code for GDEW1248T3](http://www.e-paper-display.com/download_detail/downloadsId%3d695.html)
