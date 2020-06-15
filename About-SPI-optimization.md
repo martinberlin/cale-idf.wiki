@@ -29,6 +29,6 @@ And just send a complete line via SPI, toggling CS pin, only once on every Y row
 That could be done on single SPI slave displays. But also in Wave12I48 is much more efficient to send the whole line to each of the epaper than it would be to send per byte. 
 According to the SPI documentation up to 4Kb of data can be sent per SPI so I guess this has still room for optimization. 
 
-Since we have a complex grid structure in this epaper, it's enough to reduce the Gpio CS toggling at least 80 times, sending a full X line per display. But for other single SPI displays it's our intention to optimize this as much as possible, to the SPI limits, provided it's still a stable implementation.
+Since we have a complex grid structure in this epaper, it's enough to reduce the Gpio CS toggling at least 80 times (80*8 640) for each epaper controller in the grid of 4, sending a full X line per display. But for other single SPI displays it's our intention to optimize this as much as possible, to the SPI limits, provided it's still a stable implementation.
 
 Check [Wave12I48 stats section](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h#stats) to see the optimization gain.
