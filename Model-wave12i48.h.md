@@ -37,3 +37,6 @@ This class abstracts all this complexity so it can be used just like the other m
 
 **Waveshare drawing with composite epaper display and SPI reference**
 ![12.48" Epaper SPI reference](https://user-images.githubusercontent.com/2692928/84562705-d5900680-ad56-11ea-942d-166d57913cd9.png)
+
+**Carlos Fasani, my partner guess on how this Epaper display is internally wired**
+![Waveshare 12.48" Epaper display wiring](https://storage.luckycloud.de/thumbnail/3d3bfde36f7744cb90d5/1024/Waveshare/12_48_waveshare_wiring.png)
