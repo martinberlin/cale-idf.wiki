@@ -3,9 +3,11 @@
 Independently on the Epaper module, what happens in update() method, is somehow similar.
 
 * The _wakeup() private method is called. This in some models power on at the beginning (0x04 CMD) and then it sends some LUT tables (usually 4/ 5 between 42 and 44 bytes each as SPI CMD+ DATA)
-* A command to signalize we start sending the buffer is sent (CMD 0x13) Then the pixel buffer is sent. It's read from the generated GFX _buffer byte by byte and send using IO.data(byte)
+* A command to signalize we start sending the buffer is sent (CMD 0x13) The pixel buffer is starts it's 0 to Buffer-size loop. It's read from the generated GFX _buffer byte by byte and send using IO.data(byte)
 * A command is called that signalizes our display slave that he needs to refresh (Usually 0x012)
 * Refresh takes place and the new pixels are rendered in the epaper
+
+IO.data(byte) turns the CS Gpio Low-> transmits -> CS high again
 
 ### The obvious optimization points
 
