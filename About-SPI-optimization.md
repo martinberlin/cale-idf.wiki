@@ -11,11 +11,11 @@ Independently on the Epaper module, what happens in update() method, is somehow 
 
 Toggling Chip Select on every byte sent as data is over-engineered. Even if takes nano-seconds to turn a GPIO low and high after each transmission, when we are sending a full buffer for a big epaper, this will greatly affect performance. It's very clear that it's not an efficient way to do it.  
 
-As an example, the Wave12I48 display has 1304*984 pixels. So in total, they are 1 million 283 thousand pixels. Measuring how much times we call data to send this is simple:
+As an example, the Wave12I48 display has 1304*984 pixels. So in total, they are 1 million 283 thousand pixels. Measuring how much many bytes we send over SPI toogling the CS pin is simple:
 
-160392/8 = 160392 bytes
+1283136/8 = 160392 bytes
 
-So we are toggling the Chip Select GPIO 160 thousand times to send our pixel buffer. That calls for some optimization right?
+So we are switching CS GPIO 160 thousand times, low->transmit->high, to send our pixel buffer. That calls for some optimization right?
 
 Instead of doing this, we can just use another data function: 
 
@@ -25,4 +25,6 @@ EpdSpi::data(const uint8_t *data, int len) {}
 
 And just send a complete line via SPI, toggling CS pin, only once on every Y row.
 That could be done on single SPI slave displays. But also in Wave12I48 is much more efficient to send the whole line to each of the epaper than it would be to send per byte. 
+According to the SPI documentation up to 4Kb of data can be sent per SPI so I guess this has still room for optimization. But since having a complex grid structure at least in this epaper, it's enough to reduce the Gpio CS toggling at least 80 times, sending a full X line per display.
+
 Check [Wave12I48 stats section](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h#stats) to see the optimization gain.
