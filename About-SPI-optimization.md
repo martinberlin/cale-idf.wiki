@@ -27,8 +27,10 @@ EpdSpi::data(const uint8_t *data, int len) {}
 
 And just send a complete line via SPI, toggling CS pin, only once on every Y row.
 That could be done on single SPI slave displays. But also in Wave12I48 is much more efficient to send the whole line to each of the epaper than it would be to send per byte. 
-According to the SPI documentation up to 4Kb of data can be sent per SPI so I guess this has still room for optimization. 
+According to the SPI documentation up to 4Kb of data can be sent per SPI in each transmittion. That indicates it might be still room for more optimization. 
 
 Since we have a complex grid structure in this epaper, it's enough to reduce the Gpio CS toggling at least 80 times (80*8 640) for each epaper controller in the grid of 4, sending a full X line per display. But for other single SPI displays it's our intention to optimize this as much as possible, to the SPI limits, provided it's still a stable implementation.
+
+In the programming world there is a phrase that says that "Prepature optimization is the root of all evil". But this was not premature, it was obvious optimization. Optimizing too much specially in smaller epapers where the buffer is small won't make a noticiable difference, but in this big ones, it does and it can be done. So it will be aplied everywhere it's doable on every single new model Class. 
 
 Check [Wave12I48 stats section](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h#stats) to see the optimization gain.
