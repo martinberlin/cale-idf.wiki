@@ -1,5 +1,5 @@
 * Size: 1304 * 984  Colors: B/W
-* Manufacturer: Waveshare
+* Manufacturer: Waveshare (Added electronics/ESP32 support) / Good Display (epaper)
 * Inches: 12.48
 * Controller: "We are unable to offer you data about the IC controller of the e-paper, according to our engineer." - Waveshare ( IL0326 )
 * Status: **Implemented**. Works stable
