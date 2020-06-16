@@ -22,7 +22,15 @@ The goal is to support most [Epaper displays](https://cale.es/eink-displays) tha
 * [Good Display >= 4.2"](http://www.good-display.com/products_list/pmcId%3d29.html)
 * [Waveshare >= 4.2"](https://www.waveshare.com/product/displays/e-paper/epaper-1.htm)  
 
-Both in b/w and with their Black/Red Black/Yellow variants.
+Both in b/w and with their Black/Red Black/Yellow variants. A little note about this two.
+
+It come my attention that I asked for the Controller for a 12.48 inches epaper to Waveshare and I got the following response: 
+
+"We are unable to offer you data about the IC controller of the e-paper, according to our engineer."
+
+I researched a bit more and of course I found what controller it uses. But I also realized that Waveshare, a brand I respect, and that I'm also frequent client purchasing epapers really adds components to this epapers but the manufacturer is Good Display. That's the reason that GxEPD classnames all start with GDEW*.
+
+And it's alright like this. There is no shame in adding value to a product and reselling it, specially when I prefer to pay extra, than to make a complex PCB and all the testing it requires. So please Waveshare, next time a developer asks for technical documentation, instead of replying with an Engineeer obscure response just send me the link to the provider of your epaper. In case my presumptions are invalid, please contact me, and I will update this text accordingly.
 
 If this sparks your interest you can read more about this EPD driver in the [CALE-IDF section](https://github.com/martinberlin/cale-idf/wiki/CALE-IDF). 
 
