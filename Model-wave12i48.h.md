@@ -1,10 +1,8 @@
-* Size: 1304 * 984  Colors: B/W
-* Manufacturer: Waveshare (Added electronics/ESP32 support) / Good Display (epaper)
-* Inches: 12.48
-* Controller: "We are unable to offer you data about the IC controller of the e-paper, according to our engineer." - Waveshare ( IL0326 )
-* Status: **Implemented**. Works stable
-* Developed in branch: **refactor/4spi** tests passed and has been merged in [CalEPD in version>=0.9.2](https://github.com/martinberlin/CalEPD)
-* Partial update: Check controller section. No idea if it can be done, and even if it could, it will be a hard mission considering that the areas need to be calculated in the 4 displays.
+* **Size:** 1304 * 984, 12.48 inches **Colors:** B/W
+* **Manufacturer:** Waveshare (Added electronics/ESP32 support) / Good Display (epaper)
+* **Controller:** "We are unable to offer you data about the IC controller of the e-paper, according to our engineer." - Waveshare (IL0326, discovered in Good Display product page)
+* **Status:** Implemented. Works stable, tests passed,  merged in [CalEPD in version>=0.9.2](https://github.com/martinberlin/CalEPD)
+* **Partial update:** Check controller section. No idea if it can be done, and even if it could, it will be a hard mission considering that the areas need to be calculated in the 4 displays. In the color versions a note from Good Display refers that it does not support partial update.
 
 ### Stats
 
