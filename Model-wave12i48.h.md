@@ -31,7 +31,7 @@ Epd4Spi io;
 Wave12I48 display(io);
 ```
 
-This epaper display uses in total 14 GPIOs since it needs 4 SPI Chip select lines and Busy signals. It's a quite complex construct and it holds also an impressive pixel buffer of 160392 bytes.
+This epaper display uses in total 14 GPIOs, and we left a ready made sdkconfig, in the [config-examples folder](https://github.com/martinberlin/cale-idf/). It's a quite complex construct and it holds also an impressive pixel buffer of 160392 bytes.
 
 This class abstracts all this complexity so it can be used just like the other models. Just treat it like a single epaper display.
 
