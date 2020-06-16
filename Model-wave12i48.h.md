@@ -4,6 +4,8 @@
 * **Status:** Implemented. Works stable, tests passed,  merged in [CalEPD in version>=0.9.2](https://github.com/martinberlin/CalEPD)
 * **Partial update:** Check controller section. No idea if it can be done, and even if it could, it will be a hard mission considering that the areas need to be calculated in the 4 displays. In the color versions a note from Good Display refers that it does not support partial update.
 
+![12.38 inches epaper display](https://storage.luckycloud.de/thumbnail/3d3bfde36f7744cb90d5/1024/Waveshare/12.48/Waveshare-12.jpg)
+
 ### Stats
 
 v1 before SPI optimization (Toggling CS line on every byte, GxEPD style)
