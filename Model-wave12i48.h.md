@@ -1,10 +1,14 @@
 * **Size:** 1304 * 984, 12.48 inches **Colors:** B/W
 * **Manufacturer:** Waveshare (Added electronics/ESP32 support) / Good Display (epaper)
-* **Controller:** "We are unable to offer you data about the IC controller of the e-paper, according to our engineer." - Waveshare (IL0326, discovered in Good Display product page)
+* **Controller:** IL0326 (_Note below)
 * **Status:** Implemented. Works stable, tests passed,  merged in [CalEPD in version>=0.9.2](https://github.com/martinberlin/CalEPD)
 * **Partial update:** Not sure if it can be done, and even if it could, it will be a hard mission considering that the areas need to be calculated in the 4 areas of the display.
 
 ![12.38 inches epaper display](https://storage.luckycloud.de/thumbnail/3d3bfde36f7744cb90d5/1024/Waveshare/12.48/Waveshare-12.jpg)
+
+**_Note:** Discovered in Good Display product page since Waveshare won't provide it.
+
+**Important:** This big display uses a buffer of 160 Kb of DRAM. So if you will add more things that use DRAM then you will be out very shortly. Hint: Use external PSRAM to do something with this display or a very short and simple program.
 
 ### Stats
 
