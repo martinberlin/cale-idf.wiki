@@ -27,7 +27,9 @@ v2 after sending complete lines to each Epd slave. Check the [SPI optimization p
 4715 _powerOn
 5509 total time in millis
 ```
-Please be aware that this display is actually 4 epapers combined that use a different Chip Select+ Busy pin each. DC pin and Reset are shared 2 on the top and 2 on the bottom like in the schema below. So it needs to be instantiated with a different IO class than the other displays. The default GPIOs are already set to be compatible with the [manufacturer's own](https://github.com/martinberlin/esp32-epaper-12.48-waveshare#wifi-config-and-gpios-as-defined-by-waveshare).
+Please be aware that this display is actually 4 epapers combined that use a different Chip Select+ Busy pin each. DC pin and Reset are shared 2 on the top and 2 on the bottom like in the schema below. So it needs to be instantiated with a different IO class than the other displays. We left an sdkconfig example with the default GPIOs for ESP32devkitC that are already set to be compatible with the [manufacturer's own](https://github.com/martinberlin/esp32-epaper-12.48-waveshare#wifi-config-and-gpios-as-defined-by-waveshare). Just copy it from the [config-examples](https://github.com/martinberlin/cale-idf/tree/master/config-examples): 
+
+    cp config-examples/sdkconfig_Wave12I48 sdkconfig
 
 ```c++
 #include "wave12i48.h"
