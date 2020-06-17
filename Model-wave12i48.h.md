@@ -1,6 +1,6 @@
 * **Size:** 1304 * 984, 12.48 inches **Colors:** B/W
 * **Manufacturer:** Waveshare (Added electronics/ESP32 support) / Good Display (epaper)
-* **Controller:** IL0326 (_Note below)
+* **Controller:** 4 x IL0326 (_Note below)
 * **Status:** Implemented. Works stable, tests passed,  merged in [CalEPD in version>=0.9.2](https://github.com/martinberlin/CalEPD)
 * **Partial update:** Not sure if it can be done, and even if it could, it will be a hard mission considering that the areas need to be calculated in the 4 areas of the display.
 
