@@ -31,15 +31,17 @@ Please be aware that this display is actually 4 epapers combined that use a diff
 
     cp config-examples/sdkconfig_Wave12I48 sdkconfig
 
+To include it in your C++ program: 
+
 ```c++
 #include "wave12i48.h"
 Epd4Spi io;
 Wave12I48 display(io);
 ```
 
-This epaper display uses in total 14 GPIOs, and we left a ready made sdkconfig, in the [config-examples folder](https://github.com/martinberlin/cale-idf/). It's a quite complex construct and it holds also an impressive pixel buffer of 160392 bytes.
+Note: This display it's a quite complex construct and it holds also an impressive pixel buffer of 160392 bytes. Hats off to Waveshare to make this PCB to support ESP32!  Please be aware that this big _buffer[160392] is allocated in DRAM so if you really want to make something with this, that connects to WiFi to read sensors, and prints custom text and graphics. Well you will be out of DRAM!   So use a Wroover or an external PSRAM. That is already out of my domains, since it depends on what kind of Firmware you are doing as a developer.
 
-This class abstracts all this complexity so it can be used just like the other models. Just treat it like a single epaper display.
+**This class simply abstracts all this complexity so it can be used just like the other models. Just treat it like a single epaper display.**
 
 [Test video after getting GFX working](https://twitter.com/martinfasani/status/1271592773079138304)
 
