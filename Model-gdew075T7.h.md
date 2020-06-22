@@ -40,6 +40,9 @@ Doing the same with GxEPD library also is not working correctly.
 ```
 [Video of partial update](https://twitter.com/martinfasani/status/1269332363932315650)
 
+Adafruit GFX test with Ubuntu font (size 18)
+![Font: Ubuntu_M18pt8b.h in branch: refactor/oop](https://user-images.githubusercontent.com/2692928/85219238-73f91900-b3a2-11ea-8eb2-708327fde3d8.jpeg)
+
 ![Waveshare 7.5" 800*480 b/w](https://user-images.githubusercontent.com/2692928/83946568-ff56a400-a811-11ea-9cba-a53f98e4a317.jpeg)
 
 Currently being implemented and checking SPI commands with [ESP32-spi-slave](https://github.com/martinberlin/esp32-spi-slave)
