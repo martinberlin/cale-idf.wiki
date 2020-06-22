@@ -45,4 +45,4 @@ Adafruit GFX test with Ubuntu font (size 18)
 
 ![Waveshare 7.5" 800*480 b/w](https://user-images.githubusercontent.com/2692928/83946568-ff56a400-a811-11ea-9cba-a53f98e4a317.jpeg)
 
-Currently being implemented and checking SPI commands with [ESP32-spi-slave](https://github.com/martinberlin/esp32-spi-slave)
+Note: At the moment of building this class I still didn't had a logic analyzer so I checked the SPI commands with an [ESP32-spi-slave](https://github.com/martinberlin/esp32-spi-slave)
