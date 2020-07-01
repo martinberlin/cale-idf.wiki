@@ -1,5 +1,8 @@
-Just one day before summer holidays I had time for a day sprint to create something fun and also educational.
-It's described in [Issue 8](https://github.com/martinberlin/cale-idf/issues/8) but to summarize it in a short sentence:
+Just one day before summer holidays I had time for a day sprint to create something fun and also educational. It's in this branch:
+
+    git checkout refactor/oop
+
+Described in [Issue 8](https://github.com/martinberlin/cale-idf/issues/8) but let's summarize it in a short sentence:
 
 ### Deepsleep epaper clock is an idea to make a clock using the lowest possible power consumption of the ESP32
 
@@ -8,6 +11,8 @@ It's described in [Issue 8](https://github.com/martinberlin/cale-idf/issues/8) b
 * It will Sync with internet time using our own [super fast IoT API](https://github.com/martinberlin/cale-api) to retrieve time once a day
 * The epaper will render the day, Month and in next line the Hour:Minute just as any digital clock
 * It will go to seep N minutes defined in the beginning of sleepMinutes (Does not matter, can be 2 minutes, 5 minutes, etc)
+
+![ESP32 deep-sleep-clock demo](https://user-images.githubusercontent.com/2692928/86224448-2ee69b00-bb89-11ea-803e-703c5e609fb1.jpg)
 
 It's a nice example to learn how to store values in Non Volatile Storage of the ESP32, famously called NVS ;)
 
