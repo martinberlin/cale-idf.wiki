@@ -56,6 +56,16 @@ uint8_t syncHour2 = 13;    // Same here, 2nd request to Sync hour
 uint8_t syncHourDate = 7; // The date request will be done at this hour, only once a day
 ```
 
+### Partial update depending on your display
+
+In the function **updateClock()** at the end there is a new line that does a partial update using the CalEPD method updateWindow:
+
+```c++
+// Note this x,y,width,height coordinates represent the bounding box where the update takes place:
+display.updateWindow(0, 0, display.width()-30, display.height()/2, true);
+```
+If you use another display, bigger or smaller, than the demo you will need to change this box coordinates otherwise it will not update the full digital clock. With further ado, if you want to optimize this even more, then only the clock part should be updated every N minutes and the day part only when the day update takes place.
+
 ### Compiling 
 
 Select what is the compile target:
