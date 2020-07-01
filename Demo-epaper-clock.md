@@ -56,8 +56,24 @@ uint8_t syncHour2 = 13;    // Same here, 2nd request to Sync hour
 uint8_t syncHourDate = 7; // The date request will be done at this hour, only once a day
 ```
 
+### Compiling 
+
 That's mostly all configuration. Of course needs as any other display, the PIN configuration, that can be done using:
 
 idf.py menuconfig
+
+Last but not least, don't forget this lives in branch refactor/oop and not in master. To select the C++ target that is compiled as the main program just uncomment the SRCS line in [main/CMakeLists.txt](https://github.com/martinberlin/cale-idf/blob/refactor/oop/main/CMakeLists.txt)
+
+    idf_component_register(
+    # Main CALE 
+    #SRCS "cale.cpp"
+    
+    SRCS "demo-sleep-clock.cpp"
+
+    #SRCS "demo-fonts.cpp"
+    #SRCS "demo-epaper.cpp"
+    INCLUDE_DIRS ".")
+
+Doing that only **demo-sleep-clock.cpp** will be compiled and flashed as your main program.
 
 Under "Display configuration". I left in the directory [config-examples](https://github.com/martinberlin/cale-idf/tree/master/config-examples) some demo configurations including the T5s pins. 
