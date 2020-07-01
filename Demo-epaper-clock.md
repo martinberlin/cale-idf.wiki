@@ -16,7 +16,7 @@ Described in [Issue 8](https://github.com/martinberlin/cale-idf/issues/8) but le
 
 **Disclaimer:** Because of the nature of ESP32 deepsleep this clock it's not precise. It may differ 4 or 5 minutes a day, depending on temperature and other factors that are deeply out of my understanding. That's precisely why is cool to research and use this concepts for other Internet of the Things applications.
 
-The idea is to have fun making an over-engineered, imprecise, and fun ESP32 clock demo that is fully customizable. Along the journey you can gain experience with many Espressif things, like NVS key-value storage, epaper displays and using C++ in ESP-IDF.
+The idea is to have fun making an over-engineered, imprecise, and cool ESP32 digital epaper clock that is fully customizable. Along the journey you can gain experience with many Espressif things, like NVS key-value storage, epaper displays and using C++ in ESP-IDF.
 
 ### Learning IDF
 
