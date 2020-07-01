@@ -20,8 +20,8 @@ The idea is to have fun making an over-engineered, imprecise, and cool ESP32 dig
 
 ### Learning IDF
 
-It's a nice example to learn how to store values in Non Volatile Storage of the ESP32 where you can store value types like integers and \0 terminated strings (char arrays) in a way that is persisted even if the chip is powered off. 
-But is also interesting to practice doing short internet queries and to learn how to do it in Espressif's own IoT development framework without any Arduino boilerplate functions on top. The ESP32 consumes quite a lot when it's connected to WiFi so it's smart to connect only for short times and build something that can work long days with small batteries. That's why this clock offers the option to sync up to two times a day, but of course you can update it, and do the Sync request when (HOUR%3 == 0) as an example, to update it every 3 hours. As you update more often, it will be more precise and at the same the battery lifetime will be shortened.
+It's a nice example to learn how to store values in Non Volatile Storage of the ESP32 where you can store value types like integers and \0 terminated strings in a way that is persisted even if the chip is powered off. I call \0 terminated strings **char arrays** but I'm not sure if that is the best denomination.
+Is also interesting to practice doing short internet queries and to learn how to do it in Espressif's own IoT development framework without any Arduino boilerplate functions on top. The ESP32 consumes quite a lot when it's connected to WiFi so it's smart to connect only for short times and build something that can work long days with small batteries. That's why this clock offers the option to sync up to two times a day, but of course you can update it, and do the Sync request when (HOUR%3 == 0) as an example, to update it every 3 hours. As you update more often, it will be more precise and at the same the battery lifetime will be shortened.
 
 ## Todos and not part of this short day sprint
 
@@ -46,7 +46,7 @@ int sleepMinutes = 5;
 const char* timeQuery = "http://fs.fasani.de/api/?q=date&timezone=Europe/Berlin&f=Hi";
 const char* dayQuery = "http://fs.fasani.de/api/?q=date&timezone=Europe/Berlin&f=D+d,+M";
 ```
-Do not change Hi since we read it per char. But feel free to change the Day, Month "*D+d,+M*" default format checking [PHP date() section](https://www.php.net/manual/en/function.date.php) of the manual.
+Do not change Hi since we read it per char. But feel free to change the Day, Month **D+d,+M** default format checking [PHP date() section](https://www.php.net/manual/en/function.date.php) of the manual.
 
 **At this hour(s) the clock will connect and sync time or date with the www**
 
