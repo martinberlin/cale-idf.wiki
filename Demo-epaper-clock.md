@@ -1,4 +1,4 @@
-Just one day before summer holidays I had time for a day sprint to create something fun and also educational. It's in this branch:
+Just one day before summer holidays I had time for a day sprint to create something fun and also educational. It's in branch:
 
     git checkout refactor/oop
 
