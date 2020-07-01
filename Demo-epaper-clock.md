@@ -46,9 +46,9 @@ int sleepMinutes = 5;
 const char* timeQuery = "http://fs.fasani.de/api/?q=date&timezone=Europe/Berlin&f=Hi";
 const char* dayQuery = "http://fs.fasani.de/api/?q=date&timezone=Europe/Berlin&f=D+d,+M";
 ```
-Do not change Hi since we read it per char. But feel free to change the Day, Month checking [PHP date() section](https://www.php.net/manual/en/function.date.php) of the manual.
+Do not change Hi since we read it per char. But feel free to change the Day, Month "*D+d,+M*" default format checking [PHP date() section](https://www.php.net/manual/en/function.date.php) of the manual.
 
-**At this hour(s) the clock will connect and sync time with the www**
+**At this hour(s) the clock will connect and sync time or date with the www**
 
 ```c++
 uint8_t syncHour1 = 10;     // At this hour in the morning the clock will Sync with internet time
@@ -58,9 +58,17 @@ uint8_t syncHourDate = 7; // The date request will be done at this hour, only on
 
 ### Compiling 
 
+Select what is the compile target:
+
+    idf.py set-target esp32
+
+Also will work in esp32s2 if you want to use the S2 for this.
+
 That's mostly all configuration. Of course needs as any other display, the PIN configuration, that can be done using:
 
-idf.py menuconfig
+    idf.py menuconfig
+
+**Select source:**
 
 Last but not least, don't forget this lives in branch refactor/oop and not in master. To select the C++ target that is compiled as the main program just uncomment the SRCS line in [main/CMakeLists.txt](https://github.com/martinberlin/cale-idf/blob/refactor/oop/main/CMakeLists.txt)
 
@@ -74,6 +82,8 @@ Last but not least, don't forget this lives in branch refactor/oop and not in ma
     #SRCS "demo-epaper.cpp"
     INCLUDE_DIRS ".")
 
-Doing that only **demo-sleep-clock.cpp** will be compiled and flashed as your main program.
+Doing that only **demo-sleep-clock.cpp** will be compiled and flashed as your main program:
+
+    idf.py flash monitor
 
 Under "Display configuration". I left in the directory [config-examples](https://github.com/martinberlin/cale-idf/tree/master/config-examples) some demo configurations including the T5s pins. 
