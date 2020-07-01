@@ -6,7 +6,7 @@ Described in [Issue 8](https://github.com/martinberlin/cale-idf/issues/8) but le
 
 ### Deepsleep epaper clock is an idea to make a clock using the lowest possible power consumption of the ESP32
 
-**It will just do this 3 things and this three things only:**
+**It will do this 3 things and this three things only:**
 
 * It will Sync with internet time using our own [super fast IoT API](https://github.com/martinberlin/cale-api) to retrieve time once a day
 * The epaper will render the day, Month and in next line the Hour:Minute just as any digital clock
@@ -16,7 +16,7 @@ Described in [Issue 8](https://github.com/martinberlin/cale-idf/issues/8) but le
 
 **Disclaimer:** Because of the nature of this hacky clock it's not precise. It may differ 4 or 5 minutes a day, depending on temperature and other factors that are deeply out of my understanding. The deepsleep is not exactly precise!
 
-The idea was to have fun making an imprecise, over-engineered, and fun ESP32 clock demo. So if you need precision you better go for a Rolex!
+The idea was to have fun making an over-engineered, imprecise, and fun ESP32 clock demo. So if you need precision you better go for a Rolex! This is more like digital clock that you can customize and gain experience with many things, like NVS key-value storage, epaper displays and ESP-IDF in general.
 
 ### Learning IDF
 
