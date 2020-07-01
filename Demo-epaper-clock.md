@@ -14,11 +14,13 @@ Described in [Issue 8](https://github.com/martinberlin/cale-idf/issues/8) but le
 
 ![ESP32 deep-sleep-clock demo](https://user-images.githubusercontent.com/2692928/86224448-2ee69b00-bb89-11ea-803e-703c5e609fb1.jpg)
 
-It's a nice example to learn how to store values in Non Volatile Storage of the ESP32, famously called NVS. 
-Disclaimer: Because of the nature of this hacky clock it's not precise. It may differ 4 or 5 minutes a day, depending on temperature and other factors that are deeply out of my understanding. The deepsleep is not exactly precise!
+**Disclaimer:** Because of the nature of this hacky clock it's not precise. It may differ 4 or 5 minutes a day, depending on temperature and other factors that are deeply out of my understanding. The deepsleep is not exactly precise!
 
 The idea was to have fun making an imprecise, over-engineered, and fun ESP32 clock demo. So if you need precision you better go for a Rolex!
 
+### Learning IDF
+
+It's a nice example to learn how to store values in Non Volatile Storage of the ESP32, famously called NVS. 
 But is also interesting to practice doing short internet queries and to learn how to do it in Espressif's own IoT development framework without any Arduino boilerplate functions on top. The ESP32 consumes quite a lot when it's connected to WiFi so it's smart to connect only for short times and build something that can work long days with small batteries. 
 
 ## Todos and not part of this short day sprint
