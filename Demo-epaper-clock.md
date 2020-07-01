@@ -1,0 +1,53 @@
+Just one day before summer holidays I had time for a day sprint to create something fun and also educational.
+It's described in [Issue 8](https://github.com/martinberlin/cale-idf/issues/8) but to summarize it in a short sentence:
+
+### Deepsleep epaper clock is an idea to make a clock using the lowest possible power consumption of the ESP32
+
+**It will just do this 3 things and this three things only:**
+
+* It will Sync with internet time using our own [super fast IoT API](https://github.com/martinberlin/cale-api) to retrieve time once a day
+* The epaper will render the day, Month and in next line the Hour:Minute just as any digital clock
+* It will go to seep N minutes defined in the beginning of sleepMinutes (Does not matter, can be 2 minutes, 5 minutes, etc)
+
+It's a nice example to learn how to store values in Non Volatile Storage of the ESP32, famously called NVS ;)
+
+But is also interesting to practice doing short internet queries and to learn how to do it in Espressif's own IoT development framework without any Arduino boilerplate functions on top. The ESP32 consumes quite a lot when it's connected to WiFi so it's smart to connect only for short times and build something that can work long days with small batteries. 
+
+## Todos and not part of this short day sprint
+
+FIX partialUpdate in gdew027w3 class. This is a perfect scenario to only update the HH:MM part with a fast refresh instead of doing a full update of the whole display.
+
+## Models of epaper and code walk
+
+**Use any epaper model.** Just modify the class as described in this WiKi, as default it uses the small display of a TTGO T5s (Also Good display): 
+
+```c++
+#include <gdew027w3.h>
+```
+
+**How often will your clock be updated?** This will also affect the battery lifetime:
+```c++
+// Clock will refresh each N minutes
+int sleepMinutes = 5;
+```
+**Timezone setting** Make sure to adjust the Europe/Berlin to your city timezone otherwise you will see Berlin time:
+
+```c++
+const char* timeQuery = "http://fs.fasani.de/api/?q=date&timezone=Europe/Berlin&f=Hi";
+const char* dayQuery = "http://fs.fasani.de/api/?q=date&timezone=Europe/Berlin&f=D+d,+M";
+```
+Do not change Hi since we read it per char. But feel free to change the Day, Month checking [PHP date() section](https://www.php.net/manual/en/function.date.php) of the manual.
+
+**At this hour(s) the clock will connect and sync time with the www**
+
+```c++
+uint8_t syncHour1 = 10;     // At this hour in the morning the clock will Sync with internet time
+uint8_t syncHour2 = 13;    // Same here, 2nd request to Sync hour 
+uint8_t syncHourDate = 7; // The date request will be done at this hour, only once a day
+```
+
+That's mostly all configuration. Of course needs as any other display, the PIN configuration, that can be done using:
+
+idf.py menuconfig
+
+Under "Display configuration". I left in the directory [config-examples](https://github.com/martinberlin/cale-idf/tree/master/config-examples) some demo configurations including the T5s pins. 
