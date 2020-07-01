@@ -4,7 +4,7 @@ Just one day before summer holidays I had time for a day sprint to create someth
 
 Described in [Issue 8](https://github.com/martinberlin/cale-idf/issues/8) but let's summarize it in a short sentence:
 
-### Deepsleep epaper clock is an idea to make a clock using the lowest possible power consumption of the ESP32
+#### This demo is the projection of an idea to make a digital epaper clock using the lowest power consumption of the ESP32
 
 **It will do this 3 things and this three things only:**
 
