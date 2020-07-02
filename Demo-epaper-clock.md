@@ -51,7 +51,8 @@ Do not change Hi since we read it per char. But feel free to change the Day, Mon
 **At this hour(s) the clock will connect and sync time or date with the www**
 
 ```c++
-uint8_t syncHour1 = 10;     // At this hour in the morning the clock will Sync with internet time
+// Important: Leave syncHour1 in 0 for the first run! (So it thinks automatically with internet time)
+uint8_t syncHour1 = 0;     // At this hour in the morning the clock will Sync with internet time
 uint8_t syncHour2 = 13;    // Same here, 2nd request to Sync hour 
 uint8_t syncHourDate = 7; // The date request will be done at this hour, only once a day
 ```
@@ -77,6 +78,10 @@ Also will work in esp32s2 if you want to use the S2 for this.
 That's mostly all configuration. Of course needs as any other display, the PIN configuration, that can be done using:
 
     idf.py menuconfig
+
+Make sure to configure: 
+Display configuration - Epaper GPIOs that connect to ESP32
+CALE configuration - WiFi credentials and display rotation (0 to 3, 90° rotation each) Only those 3 are important.
 
 **Select source:**
 
