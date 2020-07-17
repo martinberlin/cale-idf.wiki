@@ -1,7 +1,7 @@
-* Size: 152 * 152, 1.54 inches
-* Controller: IL0373
+* Size: 200*200, 1.54 inches
+* Controller: IL0389
 * Status: Working
-* Partial update: Working - But needs more testing
+* Partial update: Not tested, needs an update
 * Available in branch: refactor/oop
 
 ### More information
