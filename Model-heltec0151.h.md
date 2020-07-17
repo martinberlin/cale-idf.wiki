@@ -1,5 +1,5 @@
 * Size: 200 * 200, 1.54 inches
-* Controller: IL3829
+* Controller: SSD1681
 * Status: Working
 * Partial update: Working - But needs more testing
 * Available in branch: refactor/oop
