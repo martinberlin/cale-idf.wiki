@@ -1,5 +1,5 @@
-* Size: 200 * 200, 1.54 inches
-* Controller: SSD1681
+* Size: 152 * 152, 1.54 inches
+* Controller: IL0373
 * Status: Working
 * Partial update: Working - But needs more testing
 * Available in branch: refactor/oop
