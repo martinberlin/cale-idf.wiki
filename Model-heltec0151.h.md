@@ -2,6 +2,7 @@
 * Controller: IL3829
 * Status: Working
 * Partial update: Working - But needs more testing
+* Available in branch: refactor/oop
 
 ### More information
 
