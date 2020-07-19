@@ -9,6 +9,8 @@ Independently on the Epaper module, what happens in update() method, is somehow 
 
 IO.data(byte) turns the CS Gpio Low-> transmits -> CS high again
 
+List of [Good display epaper IC drivers](http://www.good-display.com/companyfile/IC-Driver-5)
+
 ### The obvious optimization points
 
 Toggling Chip Select on every byte sent as data is over-engineered. Even if takes nano-seconds to turn a GPIO low and high after each transmission, when we are sending a full buffer for a big epaper, this will greatly affect performance. It's very clear that it's not an efficient way to do it.  
