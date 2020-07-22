@@ -1,6 +1,6 @@
 ## Full update
 
-When the electronic paper is refreshed in full screen, the picture flicker is a normal phenomenon, and the main function is to clear the display after the image in the previous picture. When the local refresh is performed, the screen does not flash. (from Good Display docs)
+When the electronic paper is refreshed in full screen, the picture flicker is a normal phenomenon, and the main function is to clear the display after the image in the previous picture.  (from Good Display docs)
 In most displays this is accomplished using the following sequence of commands / data: 
 
 ```c++
@@ -13,7 +13,7 @@ In most displays this is accomplished using the following sequence of commands /
 
 ## Partial update
 
-Is done differently, and when it works good, it should update only a partial area of the display in a single refresh leaving the rest untouched. 
+Is done differently, and when it works good, it should update only a partial area of the display in a single refresh leaving the rest untouched. When the partial refresh is performed, the screen does not flash and the box defined is updated.
 
 ```c++
  IO.cmd(0x91); // partial in
