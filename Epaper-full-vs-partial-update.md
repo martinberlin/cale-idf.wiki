@@ -1,6 +1,6 @@
 ## Full update
 
-When the electronic paper is refreshed in full screen, the picture flicker is a normal phenomenon, and the main function is to clear the display afterimage in the previous picture. When the local refresh is performed, the screen does not flash. (from Good Display docs)
+When the electronic paper is refreshed in full screen, the picture flicker is a normal phenomenon, and the main function is to clear the display after the image in the previous picture. When the local refresh is performed, the screen does not flash. (from Good Display docs)
 In most displays this is accomplished using the following sequence of commands / data: 
 
 ```c++
