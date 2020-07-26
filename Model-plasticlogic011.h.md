@@ -1,4 +1,4 @@
-* Size: 148 * 72  1.1 inches
+* Size: 148 * 72 Inches: 1.1
 * Buffer size: 148 * 72 / 4 every pixel has 4 bits
 * Gray levels: 4
 * Controller: UC8156
