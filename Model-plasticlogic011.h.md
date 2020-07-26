@@ -8,9 +8,13 @@
 * [demo video](https://youtu.be/1KEpe8OyaMc)
 
 The 1.1″ Lectum display is a flexible active-matrix EPD with Ultrachip UC8156 single chip EPD controller, integrated drivers and power management. It supports 148 x 70 pixels.
-The technology of this epapers is very modern and they refresh super fast this one taking less than half a second. They also support 3 levels of gray plus white and partial refresh. A full demo is on the way, just update main/CMakeLists.txt to compile the plasticlogic demo uncommenting:
+The technology of this epapers is very modern and they refresh super fast this one taking less than half a second. They also support 3 levels of gray plus white and partial refresh. A demo is available, just update main/CMakeLists.txt to compile the plasticlogic demo uncommenting:
 
     SRCS "demo-epaper-plasticlogic.cpp"
+
+Compiling any demo first requires doing a: idf.py menuconfig
+
+And editing the Display configuration referencing the GPIOs you have wired to the SPI display interface. Keep in mind that the MOSI, RST and CLOCK pin should be output pins.
 
 This Epd was tested with the SPI interface from Paperino that has a Bosch accelerometer connected to CS2 and being read via MISO pin, but at the moment this is still not implemented. My main focus was to make the Epaper driver work first. 
 One cool feature of this controller is that uses a 4 wire SPI and returns a display size ID using MISO. This could work theoretically to make a class supporting more than one display or to validate that you are using the right class for the Epaper.
