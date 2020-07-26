@@ -12,9 +12,11 @@ The technology of this epapers is very modern and they refresh super fast this o
 
     SRCS "demo-epaper-plasticlogic.cpp"
 
-Compiling any demo first requires doing a: idf.py menuconfig
+Compiling any demo first requires runnning first:
 
-And editing the Display configuration referencing the GPIOs you have wired to the SPI display interface. Keep in mind that the MOSI, RST and CLOCK pin should be output pins.
+    idf.py menuconfig
+
+And editing the Display configuration referencing the GPIOs you have wired to the SPI display interface. Keep in mind that the MOSI, RST and CLOCK pin should be output pins. In the folder config-examples we left some demos of pin configurations that are proved to be working.
 
 This Epd was tested with the SPI interface from Paperino that has a Bosch accelerometer connected to CS2 and being read via MISO pin, but at the moment this is still not implemented. My main focus was to make the Epaper driver work first. 
 One cool feature of this controller is that uses a 4 wire SPI and returns a display size ID using MISO. This could work theoretically to make a class supporting more than one display or to validate that you are using the right class for the Epaper.
