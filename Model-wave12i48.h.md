@@ -8,7 +8,7 @@
 
 This is an 12.48 inch 4 Grayscale E ink E paper display panel with two FPC interfaces, 1304*984 resolution. An integrated circuit contains gate buffer, source buffer, interface, timing control logic, oscillator, DC-DC, SRAM, LUT, VCOM, and border are supplied with each panel.
 
-**_Note:** Discovered in Good Display product page since Waveshare won't provide it. I guess has one controller per internal Epaper but I'm not sure
+**_Note:** Discovered in Good Display product page since Waveshare won't provide it. I guess has more than one IL0326 internally but check on Good Display PDF. Waveshare has nice hardware but the support is sadly not at the level of the things they manufacture.
 
 **Important:** This big display uses a buffer of 160 Kb of DRAM. Dynamic Random Access Memory. So if you will add more things that use DRAM then you will be out very shortly. Hint: Use external PSRAM to do something with this display or a very short and simple program.
 
