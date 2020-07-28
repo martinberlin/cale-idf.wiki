@@ -7,7 +7,7 @@
 - Martin is on holidays till 13 th July. So in the next two weeks there will be no support.
 - New class gdew075T8 (640*384) is added to the supported epaper displays
 
-![CalEPD first tests](https://user-images.githubusercontent.com/2692928/82843034-1cb77400-9edc-11ea-959d-518692130829.jpeg)
+![CalEPD first tests](https://user-images.githubusercontent.com/2692928/88662140-d0ee9a00-d0d9-11ea-9803-284ee6d559d9.jpeg)
 
 _Eureka moment when the 2.13" Flex display class got my Buffer filled and GFX displayed_
 
