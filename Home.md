@@ -8,7 +8,8 @@
 - New class gdew075T8 (640*384) is added to the supported epaper displays
 
 ![CalEPD first tests](https://user-images.githubusercontent.com/2692928/82843034-1cb77400-9edc-11ea-959d-518692130829.jpeg)
-_First Eureka moment when the 2.13" Flex display got my Buffer filled and GFX displayed_
+
+_Eureka moment when the 2.13" Flex display class got my Buffer filled and GFX displayed_
 
 This repository is the start of a new CALE Firmware for ESP-IDF and it's also where **CalEPD**, a component to drive epapers, is built and tested before landing in the [it's own repository](https://github.com/martinberlin/CalEPD). 
 
