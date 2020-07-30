@@ -35,7 +35,7 @@ It come my attention that I asked for the Controller for a 12.48 inches epaper t
 "We are unable to offer you data about the IC controller of the e-paper, according to our engineer."
 
 **A bit more research confirmed why:** 
-I researched a bit more and of course I found what controller it uses. But I also realized that Waveshare, is an agent reselling Good display epapers, that adds electronics on top. That's the reason that GxEPD classnames all start with GDEW*. So it's useless to write an email to Waveshare asking for support with epaper Controllers, just check the Good Display page and download the examples provider. Good Display has a very nice and helpful support that heavily contrasts what I experienced trying to ask questions to Waveshare. 
+And of course I found what controller it uses. But I also realized that Waveshare, is an agent reselling Good display epapers, and adds electronics on top to make our lives easier. That's the reason that GxEPD classnames all start with GDEW*. So it's useless to write an email to Waveshare asking for support with epaper Controllers, just check the Good Display page and download the examples provided for different platforms. Good Display has a very nice and helpful support that heavily contrasts what I experienced trying to ask questions to Waveshare. </rant ends>
 
 If this sparks your interest you can read more about this EPD driver in the [CALE-IDF section](https://github.com/martinberlin/cale-idf/wiki/CALE-IDF). 
 
