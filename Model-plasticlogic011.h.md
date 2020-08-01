@@ -21,6 +21,14 @@ And editing the Display configuration referencing the GPIOs you have wired to th
 This Epd was tested with the SPI interface from Paperino that has a Bosch accelerometer connected to CS2 and being read via MISO pin, but at the moment this is still not implemented. My main focus was to make the Epaper driver work first. 
 One cool feature of this controller is that uses a 4 wire SPI and returns a display size ID using MISO. This could work theoretically to make a class supporting more than one display or to validate that you are using the right class for the Epaper.
 
+## Commands/Data need to be atomic without DC pin
+
+Since this 4 wire SPI has no Data Command pin, the data should follow the command in a single transaction, it cannot be sent in a transaction followed by a next one with data. As an example this is how the initial commands are sent:
+![MOSI wakeup](https://user-images.githubusercontent.com/2692928/89092570-45b02580-d3b3-11ea-9df4-4fd29dba4a18.png)
+
+And this is temperature query, data incoming via MISO pin:
+![MISO read temperature](https://user-images.githubusercontent.com/2692928/89092600-6ed0b600-d3b3-11ea-9367-7ea77ec1131d.png)
+
 This should work both on ESP32 and esp32S2 provided you are on IDF Version >= 4.0
 
 Many thanks to Robert from [Paperino project](https://github.com/RobPo/Paperino) for sending two Epaper samples to my studio in Berlin.
