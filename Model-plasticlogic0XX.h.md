@@ -1,14 +1,14 @@
 PlasticLogic has 3 different classes
-* **plasticlogic011.h** with size: 148 * 72 Inches: 1.1 -> Tested and working
-* **plasticlogic021.h** with size: 240 * 146 -> Untested
-* **plasticlogic031.h** with size: 312 * 76  -> Untested
-* Buffer size: 148 * 72 / 4 every pixel has 4 bits
+* **plasticlogic011.h** size: 148 * 72 Inches: 1.1 -> Tested and working
+* **plasticlogic021.h** size: 240 * 146 -> Untested
+* **plasticlogic031.h** size: 312 * 76  -> Untested
+* Buffer size: width * height / 4. every pixel has 2 bits
 * Gray levels: 4
 * Controller: UC8156
 * Status: Working
 * Partial update: Working perfectly
 * Manufacturer: [Plasticlogic.com](https://www.plasticlogic.com/products/displays/displays-with-ultrachip/1-1-inch-display)
-* [demo video](https://youtu.be/1KEpe8OyaMc)
+* [1st demo video](https://youtu.be/1KEpe8OyaMc) [2nd temperature read](https://twitter.com/martinfasani/status/1288367216552038401)
 
 The 1.1″ Lectum display is a flexible active-matrix EPD with Ultrachip UC8156 single chip EPD controller, integrated drivers and power management.
 The technology of this epapers is very modern and they refresh super fast this one taking less than half a second. They also support 3 levels of gray plus white and partial refresh. A demo is available, just update main/CMakeLists.txt to compile the plasticlogic demo uncommenting:
