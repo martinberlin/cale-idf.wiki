@@ -23,6 +23,17 @@ And editing the Display configuration referencing the GPIOs you have wired to th
 
 One cool feature of this controller is that uses a 4 wire SPI and returns a display size ID using MISO. It can return the ambient temperature in real time and also the size id, which is very useful, since you can validate that the connected epaper is the one that is supported by the class.
 
+## Four gray levels
+
+Strictly speaking, 3 gray levels plus white, since every pixel takes 2 bits you have the following gray levels:
+
+    EPD_BLACK 0x00
+    EPD_DGRAY 0x01
+    EPD_LGRAY 0x02
+    EPD_WHITE 0x03
+
+This constants can be used in any of the display methods just as fillscreen(COLOR) or setTextColor(COLOR). Grayscales work great in this epaper and they render very fast.
+
 ## Commands/Data need to be atomic without DC pin
 
 Since this 4 wire SPI has no Data Command pin, the data should follow the command in a single transaction, it cannot be sent in a transaction followed by a next one with data. As an example this is how the initial commands are sent:
