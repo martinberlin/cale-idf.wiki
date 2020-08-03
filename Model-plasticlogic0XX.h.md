@@ -2,6 +2,10 @@ PlasticLogic has 3 different classes
 * **plasticlogic011.h** size: 148 * 72 Inches: 1.1 -> Tested and working
 * **plasticlogic021.h** size: 240 * 146 -> Untested
 * **plasticlogic031.h** size: 312 * 76  -> Untested
+
+![PlasticLogic.com flexible epapers](https://user-images.githubusercontent.com/2692928/89180072-49010800-d591-11ea-8c9e-cb86dcc2a7b0.jpg)
+
+### Technical information
 * Buffer size in bytes: width * height / 4. every pixel has 2 bits
 * Gray levels: 4
 * Controller: UC8156
