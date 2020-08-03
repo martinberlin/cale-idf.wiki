@@ -5,7 +5,14 @@
 * Status: _Implemented in refactor/oop (not merged in master)
 * Partial update: not tested
 
-This display communication is [not optimized](https://github.com/martinberlin/cale-idf/wiki/About-SPI-optimization).
+This display communication is [not optimized](https://github.com/martinberlin/cale-idf/wiki/About-SPI-optimization). So statistics are truly slow:
+
+STATS (ms)
+41023 _wakeUp settings+send Buffer
+5 update 
+41028 total time in millis
+
+This display uses a special function that is called _send8pixel and sends each bit per SPI IO.data(bit) which makes this particularly slow. It's still pending to research if we can send a full X line in a single transaction provided that the IL0371 IC controller can handle this. 
 
 To test it, in cale.cpp:
 
