@@ -1,6 +1,6 @@
 PlasticLogic has 3 different classes
-* **plasticlogic011.h** size: 148 * 72, 1.1" -> Tested and working
-* **plasticlogic021.h** size: 240 * 146, 2.1" -> Tested. 
+* **plasticlogic011.h** size: 148 * 72, 1.1" -> Tested and working. Merged in master
+* **plasticlogic021.h** size: 240 * 146, 2.1" -> Tested (Not merged in master, on **refactor/oop** dev branch)
   setRotation() & partial-update still not working as they should (NOTE)
 * **plasticlogic031.h** size: 312 * 76  -> Untested
 
