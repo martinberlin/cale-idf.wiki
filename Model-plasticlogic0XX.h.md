@@ -11,7 +11,7 @@ NOTE: Epapers >= 2.1 inches from PlasticLogic need something that is called "Buf
 ### Technical information
 * Buffer size in bytes: width * height / 4. every pixel has 2 bits
 * Gray levels: 4
-* Controller: UC8156
+* Controller: [UC8156](https://www.plasticlogic.com/helpdownloads/documentationlibrary/#1519747189558-f9145791-9899)
 * Status: Working
 * Partial update: Working perfectly
 * Manufacturer: [Plasticlogic.com](https://www.plasticlogic.com/products/displays)
