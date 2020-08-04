@@ -1,10 +1,12 @@
 PlasticLogic has 3 different classes
-* **plasticlogic011.h** size: 148 * 72 Inches: 1.1 -> Tested and working
-* **plasticlogic021.h** size: 240 * 146 -> Tested. 
-  setRotation() & partial-update still not working as they should
+* **plasticlogic011.h** size: 148 * 72, 1.1" -> Tested and working
+* **plasticlogic021.h** size: 240 * 146, 2.1" -> Tested. 
+  setRotation() & partial-update still not working as they should (NOTE)
 * **plasticlogic031.h** size: 312 * 76  -> Untested
 
 ![PlasticLogic.com flexible epapers](https://user-images.githubusercontent.com/2692928/89180072-49010800-d591-11ea-8c9e-cb86dcc2a7b0.jpg)
+
+NOTE: Epapers >= 2.1 inches from PlasticLogic need something that is called "Buffer scrambling" that I still need to understand. Basically is about updating pixel buffer before sending it to the peripheral.
 
 ### Technical information
 * Buffer size in bytes: width * height / 4. every pixel has 2 bits
@@ -12,7 +14,7 @@ PlasticLogic has 3 different classes
 * Controller: UC8156
 * Status: Working
 * Partial update: Working perfectly
-* Manufacturer: [Plasticlogic.com](https://www.plasticlogic.com/products/displays/displays-with-ultrachip/1-1-inch-display)
+* Manufacturer: [Plasticlogic.com](https://www.plasticlogic.com/products/displays)
 * [1st demo video](https://youtu.be/1KEpe8OyaMc) [2nd temperature read](https://twitter.com/martinfasani/status/1288367216552038401)
 
 The 1.1″ Lectum display is a flexible active-matrix EPD with Ultrachip UC8156 single chip EPD controller, integrated drivers and power management.
