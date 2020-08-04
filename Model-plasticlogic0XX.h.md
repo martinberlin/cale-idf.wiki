@@ -43,10 +43,10 @@ This constants can be used in any of the display methods just as fillscreen(COLO
 
 ## Commands/Data need to be atomic without DC pin
 
-Since this 4 wire SPI has no Data Command pin, the data should follow the command in a single transaction, it cannot be sent in a transaction followed by a next one with data. As an example this is how the initial commands are sent:
+Since this 4 wire SPI has no Data Command pin, the data should follow the command in a single transaction, it cannot be sent in a transaction followed by a next one with data. As an example this is how the initial commands are sent.
 ![MOSI wakeup](https://user-images.githubusercontent.com/2692928/89092570-45b02580-d3b3-11ea-9df4-4fd29dba4a18.png)
 
-And this is temperature query, data incoming via MISO pin:
+And this is temperature query, data incoming via MISO pin, 31° C
 ![MISO read temperature](https://user-images.githubusercontent.com/2692928/89092600-6ed0b600-d3b3-11ea-9367-7ea77ec1131d.png)
 
 This should work both on ESP32 and esp32S2 provided you are on IDF Version >= 4.0
