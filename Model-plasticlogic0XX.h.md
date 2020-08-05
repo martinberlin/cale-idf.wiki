@@ -1,12 +1,19 @@
 PlasticLogic has 3 different classes
 * **plasticlogic011.h** size: 148 * 72, 1.1" -> Tested and working. Merged in master
-* **plasticlogic021.h** size: 240 * 146, 2.1" -> Tested (Not merged in master, on **refactor/oop** dev branch)
+* **plasticlogic014.h** size: 180 * 100, 1.4" -> Tested and working. Merged in master
+* **plasticlogic021.h** size: 240 * 146, 2.1" -> Tested with issues on Partial updates (Read NOTE below)
   setRotation() & partial-update still not working as they should (NOTE)
 * **plasticlogic031.h** size: 312 * 76  -> Untested
 
 ![PlasticLogic.com flexible epapers](https://user-images.githubusercontent.com/2692928/89180072-49010800-d591-11ea-8c9e-cb86dcc2a7b0.jpg)
 
-NOTE: Epapers >= 2.1 inches from PlasticLogic need something that is called "Buffer scrambling" that I still need to understand. Basically is about updating pixel buffer before sending it to the peripheral.
+NOTE: Epapers >= 2.1 inches from PlasticLogic need something that is called "Buffer scrambling" that I still need to understand. Basically is about updating pixel buffer before sending it to the peripheral. It takes one pixel from one part and moves it to the other in 2 Operations: 
+
+```
+    1 ¹> . . . . | . . . . . . ²>  Sends the pixel to the beginning (mirrors it)
+    2 ²< . . . . |>¹ . . . . . 2nd half taken --> Goes to 1st half
+```
+We should find a way to do this smarter since is not rotation aware and is also bringing issues with partial refresh. This happens only for epapers >= 2.1 inches. Full update works great same as in the others. Only limitation is that you cannot use setRotation() and should only use full updates until is fixed.
 
 ### Technical information
 * Buffer size in bytes: width * height / 4. every pixel has 2 bits
