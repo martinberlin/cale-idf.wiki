@@ -4,8 +4,10 @@
 
 ## Latest news
 
+- [Model plasticlogic021.h](https://github.com/martinberlin/cale-idf/wiki/Model-plasticlogic0XX.h) (2.1 inch) Epaper added. Partial update issues
+- Model plasticlogic014.h (1.4 inch) Epaper added. All 3 update forms work great in 1.4 & 1.1" from this manufacturer.
 - Model plasticlogic011.h (1.1 inch) Epaper added. Manufacturer is [plasticlogic.com](https://plasticlogic.com)
-- New class gdew075T8 (640*384) is added to the supported epaper displays
+- [New class gdew075T8](https://github.com/martinberlin/cale-idf/wiki/Model-gdew0583t7.h) (640*384) is added to the supported epaper displays
 
 ![CalEPD first tests](https://user-images.githubusercontent.com/2692928/88662140-d0ee9a00-d0d9-11ea-9803-284ee6d559d9.jpeg)
 
