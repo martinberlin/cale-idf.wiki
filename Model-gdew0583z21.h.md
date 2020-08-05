@@ -2,7 +2,7 @@
 * Manufacturer: Good display
 * Inches: 5.83
 * Controller: **IL0371**
-* Status: _Implemented in refactor/oop (not merged in master)
+* Status: _Implemented in refactor/584 (not merged in master yet)
 * Partial update: not tested
 
 This display communication is [not optimized](https://github.com/martinberlin/cale-idf/wiki/About-SPI-optimization). So statistics are truly slow:
