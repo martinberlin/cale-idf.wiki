@@ -12,21 +12,23 @@ STATS (ms)
 5 update 
 41028 total time in millis
 
-This display uses a special function that is called _send8pixel and sends each bit per SPI IO.data(bit) which makes this particularly slow. It's still pending to research if we can send a full X line in a single transaction provided that the IL0371 IC controller can handle this. 
+This display uses a special function that is called _send8pixel and sends each byte per SPI IO.data(2 pixels per byte) which makes this particularly slow. It's still pending to research if we can send a full X line in a single transaction provided that the IL0371 IC controller can handle this. Waiting also feedback from Good Display technical team.
+
+![First successful test](https://user-images.githubusercontent.com/2692928/89409901-1850d800-d723-11ea-933a-18f71dc7b92b.jpg)
 
 To test it, in cale.cpp:
 
 ```c++
-#include <gdew0583t7.h>
+#include <gdew0583z21.h>
 #include <Fonts/FreeSerif12pt7b.h> // Optionally include a font from Adafruit GFX
 EpdSpi io;
-Gdew0583T7 display(io);
+Gdew0583z21 display(io);
 
 void app_main(void)
 {
    display.init(true);     // Activate debug
    display.setRotation(0); // Optionally change rotation
-   display.setTextColor(EPD_BLACK);
+   display.setTextColor(EPD_RED);
 
    // Draw a line of 2 pix height
    for (int i = 0; i < display.width(); i++) {
@@ -37,7 +39,7 @@ void app_main(void)
    // Write something
    display.setCursor(10,100);
    display.setFont(&FreeSerif12pt7b);
-   display.println("Hello Samuel");
+   display.println("CalEPD the epaper component you can trust");
 
    // Type display.* to discover more of the inherited GFX functions fillCircle, fillTriangle, etc
 }
