@@ -1,4 +1,4 @@
-* Size: 600 * 448 Colors: B/W
+* Size: 600 * 448 Colors: B/W/RED
 * Manufacturer: Good display
 * Inches: 5.83
 * Controller: **IL0371**
