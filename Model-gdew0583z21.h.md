@@ -5,9 +5,8 @@
 * Status: _Implemented in refactor/oop (not merged in master yet)
 * Partial update: Not supported by the controller (Most color epapers do not support partial refresh)
 
-This display communication is [not optimized](https://github.com/martinberlin/cale-idf/wiki/About-SPI-optimization). But is still fast when out of debug mode:
+Statistics in milliseconds:
 ```
-STATS (ms)
 2712 _wakeUp settings+send Buffer
 ```
 
