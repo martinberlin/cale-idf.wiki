@@ -10,7 +10,30 @@ Statistics in milliseconds:
 2712 _wakeUp settings+send Buffer
 ```
 
-This display uses a special function that is called _send8pixel and sends each byte per SPI IO.data(2 pixels per byte) which makes this particularly slow. It's still pending to research if we can send a full X line in a single transaction provided that the IL0371 IC controller can handle this. Waiting also feedback from Good Display technical team.
+This display uses a special function that is called _send8pixel and per SPI IO.data(2 pixels per byte) in 4 rounds per byte which makes this class a bit slower than the others. It's still pending to research if we can send a full X line in a single transaction provided that the IL0371 IC controller can handle this. Waiting also feedback from Good Display technical team.
+
+## A byte in the Pixel buffer looks like
+
+Each pixel has 4 bits. A transaction sends one byte with 2 pixels at a time until reaches the end of the buffer.
+
+```
+Ex1: Two white pixels
+|¹ 0|² 0| 1 | 0|¹ 0|² 0| 0 | 1|
+0x3            |  0x3  2 white pixels will set this byte to 0x33
+
+Ex2: Two red pixels
+|¹ 0|² 1| 0 | 0|¹ 0|² 1| 0 | 0|
+0x4            |  0x4  2 red pixels will set this byte to 0x44
+
+Ex3: One white and a second red pixel
+|¹ 0|² 0| 1 | 0|¹ 0|² 1| 0 | 0|
+0x3            |  0x4   will set the byte to 0x34
+```              
+Being:
+0x00 Black
+0x03 White 
+0x04 Red
+
 
 ![First successful test](https://user-images.githubusercontent.com/2692928/89409901-1850d800-d723-11ea-933a-18f71dc7b92b.jpg)
 
