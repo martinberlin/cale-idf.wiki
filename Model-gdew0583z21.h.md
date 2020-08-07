@@ -7,9 +7,11 @@
 
 Statistics in milliseconds:
 ```
-2712 _wakeUp settings+send Buffer
+2822 _wakeUp settings+send Buffer
+2009 update 
+4832 total time in milli
 ```
-
+Takes less than 3 seconds to send the data and 2 seconds more waiting for BUSY till the update is released. 
 This display uses a special function that is called _send8pixel and per SPI IO.data(2 pixels per byte) in 4 rounds per byte which makes this class a bit slower than the others. It's still pending to research if we can send a full X line in a single transaction provided that the IL0371 IC controller can handle this. Waiting also feedback from Good Display technical team.
 
 ## A byte in the Pixel buffer looks like
