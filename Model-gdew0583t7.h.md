@@ -7,8 +7,9 @@
 
 This display communication is [not optimized](https://github.com/martinberlin/cale-idf/wiki/About-SPI-optimization). But is still fast when out of debug mode:
 ```
-STATS (ms)
-2712 _wakeUp settings+send Buffer
+2822 _wakeUp settings+send Buffer
+2009 update 
+4832 total time in milli
 ```
 
 The master SPI driver uses a special function that is called _send8pixel and sends each byte per SPI IO.data(2 pixels per byte) which makes this particularly slow. It's still pending to research if we can send a full X line in a single transaction provided that the IL0371 IC controller can handle this. Waiting also feedback from Good Display technical team.
