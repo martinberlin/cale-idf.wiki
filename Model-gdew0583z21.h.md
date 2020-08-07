@@ -2,7 +2,7 @@
 * Manufacturer: Good display
 * Inches: 5.83
 * Controller: **IL0371**
-* Status: _Implemented in refactor/oop (not merged in master yet)
+* Status: **Implemented**. Tests passed (merged in master)
 * Partial update: Not supported by the controller (Most color epapers do not support partial refresh)
 
 Statistics in milliseconds with SPI clocked at 4 Mhz and ESP32 at max CPU speed:
