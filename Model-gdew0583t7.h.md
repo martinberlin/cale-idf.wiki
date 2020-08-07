@@ -2,7 +2,7 @@
 * Manufacturer: Good display
 * Inches: 5.83
 * Controller: **IL0371**
-* Status: _Implemented in refactor/oop (not merged in master)
+* Status: **Implemented**. Tests passed (merged in master)
 * Partial update: not tested
 
 This display communication is [not optimized](https://github.com/martinberlin/cale-idf/wiki/About-SPI-optimization). But is still fast when out of debug mode:
