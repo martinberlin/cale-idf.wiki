@@ -3,7 +3,7 @@
 * Buffer size: 5808
 * Controller: **IL91874**
 * Status: **Working** 
-* Partial update: not tested
+* Partial update: Works great
 
 ![Test in main.cpp](https://user-images.githubusercontent.com/2692928/83935803-6007c180-a7bd-11ea-94b0-34f8b97cbde7.jpeg)
 
