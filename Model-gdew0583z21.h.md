@@ -5,11 +5,11 @@
 * Status: _Implemented in refactor/oop (not merged in master yet)
 * Partial update: Not supported by the controller (Most color epapers do not support partial refresh)
 
-Statistics in milliseconds:
+Statistics in milliseconds with SPI clocked at 4 Mhz and ESP32 at max CPU speed:
 ```
-2822 _wakeUp settings+send Buffer
-2009 update 
-4832 total time in milli
+2334 _wakeUp settings+send Buffer
+2003 update 
+4338 total time in millis
 ```
 Takes less than 3 seconds to send the data and 2 seconds more waiting for BUSY till the update is released. 
 This display uses a special function that is called _send8pixel and per SPI IO.data(2 pixels per byte) in 4 rounds per byte which makes this class a bit slower than the others. It's still pending to research if we can send a full X line in a single transaction provided that the IL0371 IC controller can handle this. Waiting also feedback from Good Display technical team.
