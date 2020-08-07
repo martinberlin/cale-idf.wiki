@@ -21,15 +21,15 @@ Each pixel has 4 bits. A transaction sends one byte with 2 pixels at a time unti
 ```
 Ex1: Two white pixels
 |¹ 0|² 0| 1 | 1|¹ 0|² 0| 1 | 1|
-0x3            |  0x3  2 white pixels will set this byte to 0x33
+0x03           |  0x03  2 white pixels will set this byte to 0x33
 
 Ex2: Two red pixels
 |¹ 0|² 1| 0 | 0|¹ 0|² 1| 0 | 0|
-0x4            |  0x4  2 red pixels will set this byte to 0x44
+0x04           |  0x04  2 red pixels will set this byte to 0x44
 
 Ex3: One white and a second red pixel
 |¹ 0|² 0| 1 | 1|¹ 0|² 1| 0 | 0|
-0x3            |  0x4   will set the byte to 0x34
+0x03           |  0x04   will set the byte to 0x34
 ```              
 Being:
 0x00 Black
