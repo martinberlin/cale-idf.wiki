@@ -85,3 +85,5 @@ CONFIG_EINK_M2S2_DC  =17    27
 
 To make it more clear, from ESP32 Firmware, this are the new pins 21 and 27, but as their signals will be now going from 21 (ESP32) -> 16 in Epaper PCB and from 27 (ESP32) -> 17 in Epaper PCB.
 It's not the most beautiful hack. But it works fine and provided you do it with care, you are not modifying Waveshare's PCB in any way, just minimally combing the connector 10° in order to connect the upgraded board.
+
+[1 minute video demo after the upgrade](https://twitter.com/martinfasani/status/1292466855991545856)
