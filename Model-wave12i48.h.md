@@ -10,7 +10,7 @@ This is an 12.48 inch 4 Grayscale E ink E paper display panel with two FPC inter
 
 **_Note:** Discovered in Good Display product page since Waveshare won't provide it. I guess has more than one IL0326 internally but check on Good Display PDF since they document things and attach all the PDF tech specs.
 
-**Important:** This big display uses a buffer of 160 Kb of DRAM. Dynamic Random Access Memory. So if you will add more things that use DRAM then you will be out very shortly. Hint: Use external PSRAM to do something with this display or a very short and simple program. If you want to add an ESP32 WROOVER with SPI Ram, check my hack at the end of this page.
+**Important:** This big display uses a buffer of 160 Kb of DRAM. Dynamic Random Access Memory. So if you will add more things that use DRAM then you will be out very shortly. Hint: Use external PSRAM to do something with this display or a very short and simple program. If you want to add an ESP32 WROOVER with SPI Ram, check my [hack at the end of this page](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h#esp32-wroover-hack-for-this-epaper).
 
 ### Stats
 
