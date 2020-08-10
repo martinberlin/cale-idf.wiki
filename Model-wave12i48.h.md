@@ -69,7 +69,7 @@ External connections can be made to any GPIO except for GPIOs in the range 6-11,
 1. Recommended board is an [ESP32 Wrover B](https://www.espressif.com/en/taxonomy/term/400) This board is one pin row too big, so you need to comb with care, the legs about 10 degrees inside (See picture 1)
 ![Picture 1 - Comb the Wrover B pins inside against a flat surface](https://user-images.githubusercontent.com/2692928/89795487-c1833e00-db28-11ea-94f4-9b0e2011a6c1.jpg)
 
-**Remove or comb pins 16 & 17 from ESP32 board** since they should not connect to Waveshare's PCB. Comb pins 21 and 27 inside.
+**Remove or comb pins 16 & 17 from ESP32 board** since they should not connect to Waveshare's PCB. Comb pins 21 and 27 inside, so you can soldier in a nice way the wires 16 -> 21 and 17 -> 27 down the board nicely.
 
 2. Make an adapter like you see in Picture 2 to rewire Waveshare pins 16 & 17 to pins 21 & 27 in the ESP32 board:
 ![Picture 2 - Route Waveshare pins 16->21 and 17->27](https://user-images.githubusercontent.com/2692928/89795504-c516c500-db28-11ea-92b0-f37d80e41e14.jpg)
@@ -78,9 +78,10 @@ External connections can be made to any GPIO except for GPIOs in the range 6-11,
 
 Basically it's updating this GPIOs:
 ```
-Original WaveI48          | Updated Firmware Pins
+Original WaveI48 Board   | Updated Firmware Pins in ESP32
 CONFIG_EINK_SPI_M2_CS=16    21    
 CONFIG_EINK_M2S2_DC  =17    27
 ```
 
+To make it more clear, from ESP32 Firmware, this are the new pins 21 and 27, but as their signals will be now going from 21 (ESP32) -> 16 in Epaper PCB and from 27 (ESP32) -> 17 in Epaper PCB.
 It's not the most beautiful hack. But it works fine and provided you do it with care, you are not modifying Waveshare's PCB in any way, just minimally combing the connector 10° in order to connect the upgraded board.
