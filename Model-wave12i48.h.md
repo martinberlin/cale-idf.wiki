@@ -59,7 +59,7 @@ This display it's a quite complex construct and it holds also an impressive pixe
 
 ## ESP32 WROOVER hack for this epaper
 
-As our dear friends of Waveshare used an ESP32-DevKit-C that does not have PSRAM, making this ESP32 implementation quite useless, since you cannot really do an interesting Firmware in C++. The reason is that a 160 Kb pixel buffer leaves virtually not enough memory for anything (Even adding WiFi it just won't compile)
+As our dear friends of Waveshare used an ESP32-DevKit-C that does not have PSRAM, making this ESP32 implementation quite useless, since you cannot really do an interesting program in C++ due to lack of memory we decided to take action. The reason is that a 160 Kb pixel buffer leaves virtually not enough memory for anything so even adding WiFi it just won't compile, rendering ESP32 implemention good to try the manufacturer demo, but not any other complex Firmware.
 We found a hack that is not the cleanest thing to do and it's just a suggestion that works without rewiring all 16 cables. And it's to remap the pins 16 & 17 to other pins (Dear manufacturers can you please think that these PINs are reserved for internal use of the PSRAM?)
 esp32 Wrover specs say clearly:
 External connections can be made to any GPIO except for GPIOs in the range 6-11, 16, or 17. GPIOs 6-11 are connected to the module’s integrated SPI flash and PSRAM. GPIOs 16 and 17 are connected to the module’s integrated PSRAM.
