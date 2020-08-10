@@ -10,7 +10,7 @@ This is an 12.48 inch 4 Grayscale E ink E paper display panel with two FPC inter
 
 **_Note:** Discovered in Good Display product page since Waveshare won't provide it. I guess has more than one IL0326 internally but check on Good Display PDF since they document things and attach all the PDF tech specs.
 
-**Important:** This big display uses a buffer of 160 Kb of DRAM. Dynamic Random Access Memory. So if you will add more things that use DRAM then you will be out very shortly. Hint: Use external PSRAM to do something with this display or a very short and simple program.
+**Important:** This big display uses a buffer of 160 Kb of DRAM. Dynamic Random Access Memory. So if you will add more things that use DRAM then you will be out very shortly. Hint: Use external PSRAM to do something with this display or a very short and simple program. If you want to add an ESP32 WROOVER with SPI Ram, check my hack at the end of this page.
 
 ### Stats
 
@@ -56,3 +56,29 @@ This display it's a quite complex construct and it holds also an impressive pixe
 ![Waveshare 12.48" Epaper display wiring](https://storage.luckycloud.de/thumbnail/3d3bfde36f7744cb90d5/1024/Waveshare/12_48_waveshare_wiring.png)
 
 [Good display sample code for GDEW1248T3](http://www.e-paper-display.com/download_detail/downloadsId%3d695.html)
+
+## ESP32 WROOVER hack for this epaper
+
+As our dear friends of Waveshare used an ESP32-DevKit-C that does not have PSRAM, making this ESP32 implementation quite useless, since you cannot really do an interesting Firmware in C++. The reason is that a 160 Kb pixel buffer leaves virtually not enough memory for anything (Even adding WiFi it just won't compile)
+We found a hack that is not the cleanest thing to do and it's just a suggestion that works without rewiring all 16 cables. And it's to remap the pins 16 & 17 to other pins (Dear manufacturers can you please think that these PINs are reserved for internal use of the PSRAM?)
+esp32 Wrover specs say clearly:
+External connections can be made to any GPIO except for GPIOs in the range 6-11, 16, or 17. GPIOs 6-11 are connected to the module’s integrated SPI flash and PSRAM. GPIOs 16 and 17 are connected to the module’s integrated PSRAM.
+
+**To summarize:**
+
+1. Recommended board is an [ESP32 Wrover B](https://www.espressif.com/en/taxonomy/term/400) This board is one pin row too big, so you need to comb with care, the legs about 10 degrees inside (See picture 1)
+![Picture 1 - Comb the Wrover B pins inside against a flat surface](https://user-images.githubusercontent.com/2692928/89795487-c1833e00-db28-11ea-94f4-9b0e2011a6c1.jpg) Remove or comb pins 16 & 17, they should not connect to Waveshare's PCB. Comb pins 21 and 27 inside.
+
+2. Make an adapter like you see in Picture 2 to take out Waveshare pins 16 & 17 and re-route them with wires to pins 21 & 27 respectively
+![Picture 2 - Route Waveshare pins 16->21 and 17->27](https://user-images.githubusercontent.com/2692928/89795504-c516c500-db28-11ea-92b0-f37d80e41e14.jpg)
+
+3. Update this pins in your menuconfig - Display configuration. [Sample provided in config-examples](https://github.com/martinberlin/cale-idf/blob/refactor/oop/config-examples/sdkconfig_Wave12I48_PSRAM_active)
+
+Basically it's updating this GPIOs:
+```
+Original WaveI48          | Updated Firmware Pins
+CONFIG_EINK_SPI_M2_CS=16    21    
+CONFIG_EINK_M2S2_DC  =17    27
+```
+
+It's not the most beautiful hack. But it works fine and provided you do it with care, you are not modifying Waveshare's PCB in any way, just minimally combing the connector 10° in order to connect the upgraded board.
