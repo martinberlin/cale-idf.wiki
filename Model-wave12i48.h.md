@@ -69,7 +69,7 @@ External connections can be made to any GPIO except for GPIOs in the range 6-11,
 1. Recommended board is an [ESP32 Wrover B](https://www.espressif.com/en/taxonomy/term/400) This board is one pin row too big, so you need to comb with care, the legs about 10 degrees inside (See picture 1)
 ![Picture 1 - Comb the Wrover B pins inside against a flat surface](https://user-images.githubusercontent.com/2692928/89795487-c1833e00-db28-11ea-94f4-9b0e2011a6c1.jpg) Remove or comb pins 16 & 17, they should not connect to Waveshare's PCB. Comb pins 21 and 27 inside.
 
-2. Make an adapter like you see in Picture 2 to take out Waveshare pins 16 & 17 and re-route them with wires to pins 21 & 27 respectively
+2. Make an adapter like you see in Picture 2 to take out Waveshare pins 16 & 17 and re-route them with wires to pins 21 & 27:
 ![Picture 2 - Route Waveshare pins 16->21 and 17->27](https://user-images.githubusercontent.com/2692928/89795504-c516c500-db28-11ea-92b0-f37d80e41e14.jpg)
 
 3. Update this pins in your menuconfig - Display configuration. [Sample provided in config-examples](https://github.com/martinberlin/cale-idf/blob/refactor/oop/config-examples/sdkconfig_Wave12I48_PSRAM_active)
