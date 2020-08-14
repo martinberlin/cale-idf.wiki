@@ -9,7 +9,7 @@
 
 ### Comments
 
-This is the epaper that TTGO T5S models use.
+This is the epaper that the Lilygo TTGO T5S models use.
 The  2.7” active area contains 264×176 pixels, 4 Grayscale, and has 1-bit white/black full display capabilities. It needs help with fixing/testing if you want to collaborate.
 Being tested in branch: **refactor/oop**
 
