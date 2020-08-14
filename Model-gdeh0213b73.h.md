@@ -3,14 +3,14 @@
 * Buffer size: 2756
 * Controller: SSD1675B
 * Status: Working
-* Partial update: Working - But needs more testing
+* Partial update: Working
 
 Xcel with analysis of SPI communications (Carlos Fasani)
 https://storage.luckycloud.de/d/3d3bfde36f7744cb90d5/?p=/Models&mode=list
 
 ### More information
 
-This 2.13" small epapers from Good display are used in TTGO T5 models. I like the fact that refreshes are quite fast and also partial update that is hard to get working seems to be doing its job here. Only tested a few times, needs more real testing, so if you have one around please try it out.
+This 2.13" small epapers from Good display are used in the Lilygo TTGO T5 models. I like the fact that refreshes are quite fast and also partial update that is hard to get working seems to be doing its job here. Only tested a few times, needs more real testing, so if you have one around please try it out.
 
 Implementation example:
 
