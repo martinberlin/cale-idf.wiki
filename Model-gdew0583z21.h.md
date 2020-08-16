@@ -16,30 +16,36 @@ This display uses a special function that is called _send8pixel and per SPI IO.d
 
 ## A byte in the Pixel buffer looks like
 
-Each pixel has 4 bits. A transaction sends one byte with 2 pixels at a time until reaches the end of the buffer.
+Each pixel has 4 bits. A transaction sends one byte with 2 pixels at a time until reaches the end of the buffer. Note that small ¹ is used only to mark where each pixel starts.
 
 ```
 Ex1: Two white pixels
 |¹ 0|² 0| 1 | 1|¹ 0|² 0| 1 | 1|
 0x03           |  0x03  2 white pixels will set this byte to 0x33
 
+00110011 Byte (51 in decimal)
+
 Ex2: Two red pixels
 |¹ 0|² 1| 0 | 0|¹ 0|² 1| 0 | 0|
 0x04           |  0x04  2 red pixels will set this byte to 0x44
 
+01000100 Byte (68)
+
 Ex3: One white and a second red pixel
 |¹ 0|² 0| 1 | 1|¹ 0|² 1| 0 | 0|
 0x03           |  0x04   will set the byte to 0x34
-```              
-Being:
+
+00110100 Byte (52)
+
+Color index:
 0x00 Black
 0x03 White 
 0x04 Red
 
-
+```
 ![First successful test](https://user-images.githubusercontent.com/2692928/89409901-1850d800-d723-11ea-933a-18f71dc7b92b.jpg)
 
-To test it, in cale.cpp:
+To test it, in your C++ example of choice:
 
 ```c++
 #include <gdew0583z21.h>
