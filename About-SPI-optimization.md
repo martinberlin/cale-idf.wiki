@@ -37,5 +37,7 @@ In the programming world there is a phrase that says that "Premature optimizatio
 
 Check [Wave12I48 stats section](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h#stats) to see the optimization gain.
 
-More reads about SPI optimization 
+### Another interesting reads about SPI optimization 
+
+[Official ESP-IDF documentation](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/spi_master.html)
 https://github.com/krzychb/esp-epaper-29-ws
