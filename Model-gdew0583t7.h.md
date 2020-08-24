@@ -14,8 +14,6 @@ This display communication is [not optimized](https://github.com/martinberlin/ca
 
 The master SPI driver uses a special function that is called _send8pixel and sends each byte per SPI IO.data(2 pixels per byte) which makes this particularly slow. It's still pending to research if we can send a full X line in a single transaction provided that the IL0371 IC controller can handle this. Waiting also feedback from Good Display technical team.
 
-![First successful test](https://user-images.githubusercontent.com/2692928/89409901-1850d800-d723-11ea-933a-18f71dc7b92b.jpg)
-
 To test it, in cale.cpp:
 
 ```c++
