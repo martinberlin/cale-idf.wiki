@@ -7,8 +7,8 @@ It's open for collaboration so feel free to add Issues and suggest a push reques
 
 ## Team
 
-Martin Fasani, C++ programming
-Carlos Fasani, electronics, testing and SPI optimization
+**Martin Fasani**, C++ programming      
+**Carlos Fasani**, electronics, testing and SPI optimization
 
 ## Latest news
 
