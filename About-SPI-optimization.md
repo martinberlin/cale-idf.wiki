@@ -40,4 +40,5 @@ Check [Wave12I48 stats section](https://github.com/martinberlin/cale-idf/wiki/Mo
 ### Another interesting reads about SPI optimization 
 
 [Official ESP-IDF documentation](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/spi_master.html)
+
 https://github.com/krzychb/esp-epaper-29-ws
