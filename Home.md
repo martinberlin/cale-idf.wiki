@@ -2,8 +2,8 @@
 
 **E-paper component driver for the ESP-IDF framework and compatible with ESP32 / ESP32S2**
 
-[CalEPD](https://github.com/martinberlin/CalEPD) is the name of the epaper component and has it's own repository. This component supports 12 epapers, 1 of them with 3 colors, and till now only the PlasticLogic manufacturer has 4 grays support. I'm planning to add gray support for others but there are also DRAM memory restrictions so many will require an ESP32 with PSRAM capabilities for grayscale support.
-It's open for collaboration so feel free to add Issues and suggest a push request in case you want to make a correction or add a new modeel that we don't have. I will only add models that I have, so if you really need to add a new epaper, you need to add it yourself or send to me the epaper and the SPI interface. Please open an Issue so we can track the implementation and testing of new models.
+[CalEPD](https://github.com/martinberlin/CalEPD) is the name of the epaper component and has it's own repository. This component supports 12 epapers, 1 of them with 3 colors, and till now only the PlasticLogic manufacturer has 4 grays support. It also the only known ESP-IDF component that supports big multi-SPI epapers like Waveshare/Goodisplay 12.48 inches. I'm planning to add gray support for other einks but there are also DRAM memory restrictions so many will require an ESP32 with PSRAM capabilities for grayscale support.
+It's open for collaboration so feel free to add Issues and suggest a push request in case you want to make a correction or add a new model that we don't have. I will only add models that I have, so if you really need to add a new epaper, you need to add it yourself or send to me the epaper and the SPI interface. Please open an Issue so we can track the implementation and testing of new models.
 
 ## Latest news
 
