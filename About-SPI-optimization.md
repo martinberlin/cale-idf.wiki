@@ -36,3 +36,6 @@ Since we have a complex grid structure in this epaper, it's enough to reduce the
 In the programming world there is a phrase that says that "Premature optimization is the root of all evil". But this was not premature, it was obvious optimization. Optimizing too much specially in smaller epapers where the buffer is small won't make a noticiable difference, but in this big ones, it does and it can be done. So it will be aplied everywhere it's doable on every single new model Class. 
 
 Check [Wave12I48 stats section](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h#stats) to see the optimization gain.
+
+More reads about SPI optimization 
+https://github.com/krzychb/esp-epaper-29-ws
