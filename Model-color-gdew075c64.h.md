@@ -13,5 +13,11 @@ STATS (ms)
 2008 update 
 5500 total time in millis
 ```
+After sending full X line buffers in a single SPI transaction
+```
+2251 _wakeUp settings+send Buffer
+2003 update 
+4255 total time in millis
+```
 
 Note: Working. Still some strange effect on the right of the epaper, yellow is kind of desbording from the edge, strange effect. Other than that seems to be working correctly.
