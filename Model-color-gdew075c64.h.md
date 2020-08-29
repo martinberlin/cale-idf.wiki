@@ -1,6 +1,17 @@
 * Size: 800 * 480 7.5 inches. Colors: B/W/YELLOW
 * Manufacturer: Good display
 * Controller: GD7965 (EK79655)
-* Status: **Working on it**
+* Status: Working (See note below)
 * Active Size: 163.2 x 97.92 mm / Pixel pitch: 0.205 x 0.204
 * Power consumption of the refresh: 26.4 mW
+
+Stats before optimization:
+```
+Sending a 48000 bytes buffer via SPI
+STATS (ms)
+3492 _wakeUp settings+send Buffer
+2008 update 
+5500 total time in millis
+```
+
+Note: Working. Still some strange effect on the right of the epaper, yellow is kind of desbording from the edge, strange effect. Other than that seems to be working correctly.
