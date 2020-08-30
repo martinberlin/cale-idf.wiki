@@ -1,4 +1,5 @@
 * Size: 800 * 480 7.5 inches. Colors: B/W/YELLOW
+* Class compatible with: GDEW075Z09   B/W/RED
 * Manufacturer: Good display
 * Controller: GD7965 (EK79655)
 * Status: Working (See note below)
