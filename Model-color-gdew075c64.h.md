@@ -6,6 +6,8 @@
 * Active Size: 163.2 x 97.92 mm / Pixel pitch: 0.205 x 0.204
 * Power consumption of the refresh: 26.4 mW
 
+![gdew075c64 Yellow 3 color. Z9 is the Red version, same controller](https://user-images.githubusercontent.com/2692928/91653066-4cf34d80-ea9d-11ea-984f-2ed177f87bcb.jpg)
+
 Stats before optimization:
 ```
 Sending a 48000 bytes buffer via SPI
