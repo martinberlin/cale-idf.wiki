@@ -1,12 +1,12 @@
 * Size: 800 * 480 Colors: B/W
-* Manufacturer: Good display / Waveshare
+* Manufacturer: Good display
 * Inches: 7.5
 * Controller: **[GD7965](http://www.good-display.com/comp/xcompanyFile/downloadNew.do?appId=24&fid=217&id=204) (EK79655)** 
 * Status: **Implemented and tested**
 * Partial update: Working but with remarks
 * [Waveshare code example](https://github.com/waveshare/e-Paper/blob/master/Arduino/epd7in5_V2/epd7in5_V2.cpp)
 
-Not confirmed -> Note that in many cases, Waveshare does not reveal what IC Controllers they use
+Could not get partial update working correctly so far.
 
 ### Stats
 
