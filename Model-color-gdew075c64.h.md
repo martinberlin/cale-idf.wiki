@@ -2,6 +2,7 @@
 * Class compatible with: GDEW075Z09   B/W/RED
 * Manufacturer: Good display
 * Controller: GD7965 (EK79655)
+* [Technical documentation PDF](https://storage.luckycloud.de/d/3d3bfde36f7744cb90d5/?p=/GoodDisplay/GDEW075C64&mode=list)
 * Status: Working (See note below)
 * Full update time: About 15 seconds (Is super slow)
 * Active Size: 163.2 x 97.92 mm / Pixel pitch: 0.205 x 0.204
