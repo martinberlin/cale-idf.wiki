@@ -1,7 +1,7 @@
 * Size: 400 * 300 4.2"  Black/Red
 * Controller: [SSD1619](https://v4.cecdn.yun300.cn/100001_1909185148/SSD1619A.pdf)
 * [Product page](https://www.good-display.com/product/214.html)
-* Status: Implemented and pushed to branch refactor/oop
+* Status: Implemented and pushed to branch **refactor/oop**
 * Refresh time: 15 seconds (measured until last red flash)
 
 ## Statistics in milliseconds
@@ -13,6 +13,8 @@ This is a fast controller, it receives the full buffer, sending the whole X line
 2004 _powerOn
 2113 total time in millis
 ```
+
+![400*300 Good display Gdeh042Z96](https://user-images.githubusercontent.com/2692928/93762187-5d679580-fc0f-11ea-9d29-97b0b8242736.jpg)
 
 ## Curiosities of this display
 
