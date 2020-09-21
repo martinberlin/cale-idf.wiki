@@ -18,7 +18,7 @@ This is a fast controller, it receives the full buffer, sending the whole X line
 
 ## Curiosities of this display
 
-**First detail** is that for some reason that is out of my scope sending the buffer progressively from start to end (SPI optimized from start in this model) rendered everything correctly but mirrored. So I had to invert the X axis in the drawPixel method:
+**First detail** is that for some reason that is out of my scope sending the buffer progressively from start to end, [SPI optimized](https://github.com/martinberlin/cale-idf/wiki/About-SPI-optimization) from the start in this model, rendered everything correctly but mirrored. So I had to invert the X axis in the drawPixel method:
 
 ```C++
   x = width()-x;
