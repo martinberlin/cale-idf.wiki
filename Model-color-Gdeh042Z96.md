@@ -6,7 +6,7 @@
 
 ## Statistics in milliseconds
 
-This is a fast controller, it receives the full buffer, sending the whole X lines in each transaction in 2 seconds.
+This is a fast controller, it receives the full buffer in 108 millis, powers up and starts rendering in 2 seconds.
 
 ```
 108 _wakeUp settings+send Buffer
