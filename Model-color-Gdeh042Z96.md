@@ -31,15 +31,19 @@ A White pixel in RAM(BW) = 1
 A Black pixel in RAM(BW) = 0
 
 So 8 white pixels in the black part of the RAM will be: 0xFF (In most displays is 0x00)
-| 1 | 1 | 1 | 1 | 1 | 1 |² 1 |¹ 1 |
+```
+| 1 | 1 | 1 | 1 | 1 | 1 |² 1 |¹ 1 |       1 byte 0xFF
+```
 
 But Red is not the same. For the red buffer that is sent after SPI command 0x26, things look back to normal:
 
 A Red   pixel in RAM(RED) = 1
 A White pixel in RAM(RED) = 0
 
-Same as in other models a 0xFF will make 8 red pixels and a: 
-| 0 | 0 | 0 | 0 | 0 | 0 |² 0 |¹ 0 | 0x00 will render 8 white pixels.
+Same as in other models a 0xFF will make 8 red pixels and a byte like this: 
+```
+| 0 | 0 | 0 | 0 | 0 | 0 |² 0 |¹ 0 |        0x00 will render 8 white pixels.
+```
 
 It's a pity this is not kind of a standard across models. It will make my life more relaxing, but the cool thing, is that once the CalEPD class is made you can just implement it and will abstract all this oddities for you.
 
