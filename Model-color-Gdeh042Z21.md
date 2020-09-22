@@ -1,18 +1,29 @@
 * Size: 400 * 300 4.2"  Black/Red
 * Controller: UC8276
-* Status: Implemented in branch **refactor/oop** but it needs corrections
+* Status: Implemented in branch **refactor/oop** (Not tested extensively)
 * [Product page](http://www.e-paper-display.com/products_detail/productId%3D543.html)
 * Refresh time: 14 seconds
+* Partial update: Not supported as in most of the 3 color epapers.
 
-Like it is this cannot be used. When mixing red close to black it makes a strange effect and black is like "washed out".
+![Gdeh042Z21](https://user-images.githubusercontent.com/2692928/93895064-b149ab80-fcef-11ea-9368-ad7dd15b6b7e.jpg)
+
+### Problems already solved
+
+When mixing red close to black it makes a strange effect and black is like "washed out".
 Please use [Gdeh042Z96](https://github.com/martinberlin/cale-idf/wiki/Model-color-Gdeh042Z96) model with the same resolution and render speed. 
-
 I coded this following Good diplay Arduino example that uses the default LUT initialization tables that come in UC8276. It seems not to work correctly for me, so I will contact them and ask if they can send another example. 
 
-![Gdeh042Z21](https://user-images.githubusercontent.com/2692928/93889525-95430b80-fce9-11ea-92f9-a4cc8933785e.jpg)
+[Check image before this fix for Gdeh042Z21](https://github.com/martinberlin/cale-idf/issues/16#issuecomment-696727636)
 
-Where it says BLACK on first red square should be printed in black. Same with the square below that is rendered black in GFX. As mentioned, black color appears like washed out below (or above) the red. 
+Square below initial red is rendered black in GFX. As mentioned, black color appears like washed out below (or above) the red. 
 
+## Solution
+
+When something like this happens check in the PDF specifications for "Boost start" usually sending a different settings than default is possible to make it better. In this case what worked is: 
+
+```
+
+```
 This is the result of this GFX demo:
 
 ```c
