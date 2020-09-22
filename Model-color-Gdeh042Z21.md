@@ -54,6 +54,10 @@ This is the result of this GFX demo:
    uint8_t rectW = display.width()/4;
    uint16_t firstBlock = display.width()/4;  
    display.fillRect(    1,1,rectW, firstBlock,foregroundColor);
+   display.fillRect(rectW,1,rectW, firstBlock,EPD_WHITE);
+   display.fillRect(rectW*2,1,rectW,firstBlock,foregroundColor); 
+   display.fillRect(rectW*3,1,rectW-2,firstBlock,EPD_WHITE);
+
    display.fillRect(    1,firstBlock,rectW,firstBlock,EPD_BLACK);
    display.fillRect(rectW,firstBlock,rectW,firstBlock,foregroundColor);
    display.fillRect(rectW*2,firstBlock,rectW,firstBlock,EPD_BLACK); 
@@ -62,10 +66,10 @@ This is the result of this GFX demo:
    display.setTextColor(EPD_WHITE);
    display.println("WHI");
    display.setCursor(firstBlock*1.5,firstBlock/2);
-   display.setTextColor(EPD_WHITE);
-   display.println("BLACK BLACK BLACK");
-   display.setCursor(display.width()/2-100,display.height()-108);
+   display.setCursor(firstBlock*1.5,firstBlock/2);
    display.setTextColor(EPD_BLACK);
+   display.println("BLACK");
+   display.setCursor(display.width()/2-100,display.height()-108);
    display.println("BLA");
    display.setTextColor(EPD_RED);
    display.println("RED");
