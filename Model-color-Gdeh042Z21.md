@@ -1,4 +1,10 @@
 * Size: 400 * 300 4.2"  Black/Red
 * Controller: UC8276
-* Status: Being implemented and mounted
-* Refresh time: 15 seconds
+* Status: Implemented in branch **refactor/oop** but it needs corrections
+* [Product page](http://www.e-paper-display.com/products_detail/productId%3D543.html)
+* Refresh time: 14 seconds
+
+Like it is this cannot be used. When mixing red close to black it makes a strange effect and black is like "sucked out".
+Please use [Gdeh042Z96](https://github.com/martinberlin/cale-idf/wiki/Model-color-Gdeh042Z96) model with the same resolution and render speed. 
+
+I coded this following Good diplay Arduino example that uses the default LUT initialization tables that come in UC8276. It seems not to work correctly for me, so I will contact them and ask if they can send another example. 
