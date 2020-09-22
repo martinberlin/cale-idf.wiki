@@ -7,6 +7,15 @@
 
 ![Gdeh042Z21](https://user-images.githubusercontent.com/2692928/93895064-b149ab80-fcef-11ea-9368-ad7dd15b6b7e.jpg)
 
+### Statistics (ms)
+
+```
+280 _wakeUp settings+send Buffer
+2004 _powerOn
+2284 total time in millis -> starts rendering after 2.2 seconds
+```
+Please note that all the statistics shown here are using SPI on the ESP32 at max CPU speed ( 260 Mhz )
+
 ### Problems already solved
 
 When mixing red close to black it makes a strange effect and black is like "washed out".
