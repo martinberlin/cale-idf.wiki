@@ -19,7 +19,7 @@ It's open for collaboration so feel free to add Issues and suggest a push reques
 
 ![CalEPD first tests](https://user-images.githubusercontent.com/2692928/88662140-d0ee9a00-d0d9-11ea-9803-284ee6d559d9.jpeg)
 
-_Eureka moment when the 2.13" Flex display class got my Buffer filled and GFX displayed_
+Eureka moment when the 2.13" Flex display class got his RAM Buffer filled and GFX displayed_
 
 This repository is the start of a new CALE Firmware for ESP-IDF and it's also where **CalEPD**, a component to drive epapers, is built and tested before landing in the [it's own repository](https://github.com/martinberlin/CalEPD). 
 
