@@ -49,7 +49,7 @@ void Gdeh042Z21::_wakeUp(){
 
 This is the result of this GFX demo:
 
-```c
+```c++
    display.setFont(&Ubuntu_M18pt8b);
    uint8_t rectW = display.width()/4;
    uint16_t firstBlock = display.width()/4;  
