@@ -30,9 +30,23 @@ Square below initial red is rendered black in GFX. As mentioned, black color app
 
 When something like this happens check in the PDF specifications for "Boost start" usually sending a different settings than default is possible to make it better. In this case what worked is: 
 
+```c++
+void Gdeh042Z21::_wakeUp(){
+  IO.reset(10);
+  IO.cmd(0x04);  
+  _waitBusy("epd_wakeup");; //waiting for the electronic paper IC to release the idle signal
+    
+  IO.cmd(0x00);  //panel setting
+  IO.data(0x0f); // LUT from OTP 400x300: No large initialization commands with this IC driver
+
+  // Override bost soft start:  Without this Black appeared washed out near RED
+  IO.cmd(0x06);  // Boost soft start setting
+  IO.data(0x17); 
+  IO.data(0x18);
+  IO.data(0x18);
+}
 ```
 
-```
 This is the result of this GFX demo:
 
 ```c
