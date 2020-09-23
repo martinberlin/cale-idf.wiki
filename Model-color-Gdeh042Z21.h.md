@@ -7,6 +7,11 @@
 
 ![Gdeh042Z21](https://user-images.githubusercontent.com/2692928/93895064-b149ab80-fcef-11ea-9368-ad7dd15b6b7e.jpg)
 
+## Compatible with models: 
+
+* [Gdew042C37](http://www.e-paper-display.com/download_detail/downloadsId%3d571.html)   Black/Yellow Controller: UC8176 / also called IL0389
+* [Gdew042Z15](http://www.e-paper-display.com/download_detail/downloadsId%3D455.html)   Black/Red    Controller: IL0398
+
 ### Statistics (ms)
 
 ```
