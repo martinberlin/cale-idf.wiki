@@ -9,8 +9,10 @@
 
 ## Compatible with models: 
 
-* [Gdew042C37](http://www.e-paper-display.com/download_detail/downloadsId%3d571.html)   Black/Yellow Controller: UC8176 / also called IL0389
 * [Gdew042Z15](http://www.e-paper-display.com/download_detail/downloadsId%3D455.html)   Black/Red    Controller: IL0398
+* [Gdew042C37](http://www.e-paper-display.com/download_detail/downloadsId%3d571.html)   Black/Yellow Controller: UC8176 / also called IL0389
+
+![Gdew042C37](https://user-images.githubusercontent.com/2692928/93989489-400b0680-fd8a-11ea-9b20-62422e45eb18.jpg)
 
 ### Statistics (ms)
 
