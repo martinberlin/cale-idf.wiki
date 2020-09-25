@@ -16,5 +16,11 @@ Being tested in branch: **refactor/oop**
 ### Tech specs
 
 [Check Good Display product page](http://www.good-display.com/products_detail/productId=319.html)
-
 [IC Driver IL91874 v0.3 (pdf)](https://storage.luckycloud.de/d/3d3bfde36f7744cb90d5/files/?p=/IL91874_V0.3.pdf)
+
+### Aditional information about 2.7 inch with touch display
+
+RES in the SPI interface should be switched to 3 Ohm for this panel.
+[SPI interface with touch specifications](http://www.e-paper-display.com/DESPI-V3.0%20Specification288f.pdf?method=picker&flag=all&id=16d1f900-f95a-4fe3-afc4-f0e67dc5301b&fileId=850&v=1.zip)
+
+If you want to use the touch function, you need to dial P8 to the TP position. It is plugged in with the touch ribbon facing up.
