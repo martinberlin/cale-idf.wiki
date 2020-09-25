@@ -23,15 +23,12 @@
 ```
 Please note that all the statistics shown here are using SPI on the ESP32 at max CPU speed ( 260 Mhz )
 
-### Problems already solved
+### Problems that I encountered implementing this
 
-When mixing red close to black it makes a strange effect and black is like "washed out".
-Please use [Gdeh042Z96](https://github.com/martinberlin/cale-idf/wiki/Model-color-Gdeh042Z96) model with the same resolution and render speed. 
-I coded this following Good diplay Arduino example that uses the default LUT initialization tables that come in UC8276. It seems not to work correctly for me, so I will contact them and ask if they can send another example. 
+_Initial aproach copying provided example_
+When mixing red close to black it makes a strange effect and black is like "washed out". I coded this following Good display Arduino example that uses the default LUT initialization tables that come in UC8276. It seems not to work correctly for me, so I will contact them and ask if they can send another example. 
 
 [Check image before this fix for Gdeh042Z21](https://github.com/martinberlin/cale-idf/issues/16#issuecomment-696727636)
-
-Square below initial red is rendered black in GFX. As mentioned, black color appears like washed out below (or above) the red. 
 
 ## Solution
 
