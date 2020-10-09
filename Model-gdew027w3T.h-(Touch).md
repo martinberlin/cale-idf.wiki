@@ -59,6 +59,7 @@ void Gdew027w3T::displayRotation(uint8_t rotation) {
 
 ### Classmap
 
-![CalEPD Classmap](/assets/CalEPD_flow.svg)
+![CalEPD Classmap including touch](https://user-images.githubusercontent.com/2692928/95635805-c6636000-0a8d-11eb-80aa-8aea531adeed.png)
+
 
 FT6X36 is very similar as EpdSpi since it get's "injected" into the Epd class itself
