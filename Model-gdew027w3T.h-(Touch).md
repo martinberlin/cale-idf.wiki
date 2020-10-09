@@ -1,6 +1,53 @@
-This epaper has the same characteristics than [https://github.com/martinberlin/cale-idf/wiki/Model-gdew027w3.h](gdew027w3) with an added Touch screen from FocalTech systems. This touch layer, that is added on the top of the epaper, has I2C communication and an extra INT pin that is turn low on each touch event. That allows to read from the controlling master board, the touch event ID and also the X and Y coordinates, this makes it a great device to make UX in ESP32.
+This epaper has the same characteristics than [gdew027w3](https://github.com/martinberlin/cale-idf/wiki/Model-gdew027w3.h) with an added Touch screen from FocalTech systems. This touch layer, that is added on the top of the epaper, has I2C communication and an extra INT pin that is turn low on each touch event. That allows to read from the controlling master board, the touch event ID and also the X and Y coordinates, this makes it a great device to make UX in ESP32.
 
 Size: 176 * 264, 2.7 inches
 Controller: IL91874
 
 ![2.7 Good Display capacitive Touch screen](https://user-images.githubusercontent.com/2692928/95632912-ed6a6380-0a86-11eb-99e9-8231d09f5ad8.jpg)
+
+To try this there is an example in [main/demos/demo-touch-epd-implemented.cpp](https://github.com/martinberlin/cale-idf/blob/master/main/demos/demo-touch-epd-implemented.cpp). Make sure to uncomment this in [main/CMakeLists.txt](https://github.com/martinberlin/cale-idf/blob/master/main/CMakeLists.txt) and to run:
+
+    idf.py menuconfig
+
+![FT6X36 touch configuration](https://raw.githubusercontent.com/martinberlin/cale-idf/master/config-examples/assets/menuconfig-touch.png)
+
+And configure your SDA, SCL and INT pins so the program knows about your hardware configuration.
+
+This demo draws four buttons on screen and it let's you rotate the display, at the same rotating the touch, so you can experience how to implement this in your own Firmware.
+As a base example, this is what is added, to inject Touch in the epaper C++ class
+
+```c++
+#include "FT6X36.h"
+#include <gdew027w3T.h>
+
+// INTGPIO is touch interrupt, goes low when it detects a touch, which coordinates are read by I2C
+FT6X36 ts(CONFIG_TOUCH_INT);
+EpdSpi io;
+Gdew027w3T display(io, ts);
+
+// Note that due to the touch integration this epaper uses a special method to rotate
+void app_main(void)
+{
+   printf("CalEPD version: %s\n", CALEPD_VERSION);
+   //        on true for debug
+   display.init(false);
+   // displayRotation includes both epaper + touch rotation
+   display.displayRotation(display_rotation);
+}
+```
+
+Feel free to explore more taking a look in the gdew027w3T class where the method displayRotation looks like this
+
+```c++
+/**
+ * Helper method to set both epaper and touch rotation
+ */
+void Gdew027w3T::displayRotation(uint8_t rotation) {
+  if (rotation>3) {
+    printf("INVALID rotation value (valid: 0 to 3, got %d) rotation*90\n",rotation);
+    return;
+  }
+  setRotation(rotation);
+  Touch.setRotation(rotation);
+}
+```
