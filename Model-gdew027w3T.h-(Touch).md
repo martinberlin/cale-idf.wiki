@@ -51,3 +51,14 @@ void Gdew027w3T::displayRotation(uint8_t rotation) {
   Touch.setRotation(rotation);
 }
 ```
+
+### Demo videos
+
+[Rotation example](https://twitter.com/martinfasani/status/1312877893001895943)
+[Drawing example](https://twitter.com/martinfasani/status/1313811924522536960)
+
+### Classmap
+
+![CalEPD Classmap](/assets/CalEPD_flow.svg)
+
+FT6X36 is very similar as EpdSpi since it get's "injected" into the Epd class itself
