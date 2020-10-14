@@ -5,6 +5,7 @@
 * Status: **Implemented and tested**
 * Partial update: Working but with remarks
 * [Waveshare code example](https://github.com/waveshare/e-Paper/blob/master/Arduino/epd7in5_V2/epd7in5_V2.cpp)
+* Grayscale support planned in [Issue #14](https://github.com/martinberlin/cale-idf/issues/14)
 
 Could not get partial update working correctly so far.
 
