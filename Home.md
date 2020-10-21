@@ -1,8 +1,14 @@
 ## CALE-IDF wiki
 
-**E-paper component driver for the ESP-IDF framework and compatible with ESP32 / ESP32S2**
+**E-paper component driver for the ESP-IDF v4.0 framework and compatible with ESP32 / ESP32S2**
 
 **[CalEPD](https://github.com/martinberlin/CalEPD) is the name of the epaper component and has it's own repository. This component supports 12 epapers, three models with 3 colors, and PlasticLogic models with 4 grays support. It also the only known ESP-IDF component that supports big multi-SPI epapers like [Waveshare/Goodisplay 12.48 inches](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h) and [touch panel interfaces](https://github.com/martinberlin/cale-idf/wiki/Model-gdew027w3T.h-(Touch)).**
+
+Requirements:
+
+ - ESP-IDF v4 or higher. At the time of programming this components it is 4.3
+ - ESP32 test boards. For bigger Epapers like 12.48 inches a WROOVER-B with PSRAM
+ - Epapers, SPI adapters, and some patience to connect this elements together
 
 We are planning to add gray support for other einks but there are also DRAM memory restrictions so many will require an ESP32 with PSRAM capabilities for grayscale support.
 It's open for collaboration so feel free to add Issues and suggest a push request in case you want to make a correction or add a new model that we don't have. We will only add models that we have in our workbench, so if you really need to add a new epaper, you need to add it yourself or send to me the epaper and the SPI interface. Please open an Issue so we can track the implementation and testing of new models.
