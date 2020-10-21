@@ -55,7 +55,10 @@ void Gdew027w3T::displayRotation(uint8_t rotation) {
 ### Demo videos
 
 [Rotation example](https://twitter.com/martinfasani/status/1312877893001895943)
+
 [Drawing example](https://twitter.com/martinfasani/status/1313811924522536960)
+
+[Touch Keyboard demo](https://twitter.com/martinfasani/status/1318850669525274626)
 
 ### Classmap
 
