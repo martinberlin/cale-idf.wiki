@@ -5,6 +5,9 @@ This epaper has the same characteristics than [gdew027w3](https://github.com/mar
 
 ![2.7 Good Display capacitive Touch screen](https://user-images.githubusercontent.com/2692928/95632912-ed6a6380-0a86-11eb-99e9-8231d09f5ad8.jpg)
 
+Schematics
+![Touch & SPI Wiring](https://user-images.githubusercontent.com/2692928/98484845-80c3bf80-2212-11eb-89cf-cf7a0d873a40.png)
+
 To try this there is an example in [main/demos/demo-touch-epd-implemented.cpp](https://github.com/martinberlin/cale-idf/blob/master/main/demos/demo-touch-epd-implemented.cpp). Make sure to uncomment this in [main/CMakeLists.txt](https://github.com/martinberlin/cale-idf/blob/master/main/CMakeLists.txt) and to run:
 
     idf.py menuconfig
