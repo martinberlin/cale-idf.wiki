@@ -13,3 +13,5 @@ Pending to be received
 ```
 
 Check model [gdew0583z21](https://github.com/martinberlin/cale-idf/wiki/Model-color-gdew0583z21.h) based on same IC controller to see how a pixel in the Buffer looks like.
+
+![gdew075z09](https://user-images.githubusercontent.com/2692928/100661350-a34d8200-3353-11eb-9bc8-f86af358b1d4.jpg)
