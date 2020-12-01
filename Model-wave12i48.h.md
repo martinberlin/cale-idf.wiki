@@ -3,7 +3,7 @@
 * **Controller:** IL0326 (_Note below)
 * **Status:** Implemented. Works stable, tests passed,  merged in [CalEPD in version>=0.9.2](https://github.com/martinberlin/CalEPD)
 * **Partial update:** Not sure if it can be done, and even if it could, it will be a hard mission considering that the areas need to be calculated in the 4 areas of the display.
-* **Requires:** An ESP32 board with PSRAM [Ex. Is tested with an ESP-WROVER B: Check details](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h#esp32-wroover-hack-for-this-epaper) 
+* **Requires:** An ESP32 board with PSRAM like [ESP-WROVER B: Check details](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h#esp32-wroover-hack-for-this-epaper) 
 
 UPDATE: The 3 colors **Black/Red** model wave12i48BR.h is currently being implemented in [Issue 22](https://github.com/martinberlin/cale-idf/issues/22) Follow this to be aware of the beta testing day. 
 
