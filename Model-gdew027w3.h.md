@@ -24,5 +24,4 @@ RES in the SPI interface should be switched to 3 Ohm for this panel.
 [SPI interface with touch specifications](http://www.e-paper-display.com/DESPI-V3.0%20Specification288f.pdf?method=picker&flag=all&id=16d1f900-f95a-4fe3-afc4-f0e67dc5301b&fileId=850&v=1.zip)
 
 If you want to use the touch function, you need to dial P8 to the TP position. It is plugged in with the touch ribbon facing up.
-Library for ESP32:
-https://github.com/strange-v/FT6X36 (Non tested)
+For more information please check the [2.7 Touch version](https://github.com/martinberlin/cale-idf/wiki/Model-gdew027w3T.h-(Touch))
