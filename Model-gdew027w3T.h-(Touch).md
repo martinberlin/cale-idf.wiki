@@ -7,13 +7,15 @@ This epaper has the same characteristics than [gdew027w3](https://github.com/mar
 
 The FPC touch cables are like the following table describes
 
-| PIN | Description |
-| 1 | GND |
-| 2 | INT |
-| 3 | RST non-used |
-| 4 | VDD 3.3v |
-| 5 | SCL |
-| 6 | SDA |
+```
+| PIN Description
+| 1 | GND
+| 2 | INT
+| 3 | RST non-used
+| 4 | VDD 3.3v
+| 5 | SCL
+| 6 | SDA
+```
 
 To ensure you have the flat cable in the right position, check that under the Focal Tech micro, down there is a Ground surface. If you check with the tester that pin 1 is connected to ground, then you have the cable in the right position. Take extreme care with this FPC cables they should not be bended with force, at the end everything is connected on the top of the epaper, and it's sensible. If one of this cracks then touch won't work (It happened to me once and the epaper was only usable to display)
 
