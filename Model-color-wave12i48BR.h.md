@@ -16,5 +16,7 @@ As I don't own one of this Red/Black epapers this is being developed and tested 
 Commands guide PDF is here for the [GDEW1248Z95 3 color epaper](https://www.e-paper-display.com/GDEW1248Z95%20V1.1%20Specification11a8.pdf?method=picker&flag=all&id=de105ef3-31d1-4ef1-b6a8-9b63cd4a2652&fileId=679&v=0.zip)
 
 There it specifies the commands to initialize data transfer:
+
 **0x10** is DTM1, White/Black Data
+
 **0x13** is DTM2, White/Red Data
