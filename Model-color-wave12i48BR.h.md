@@ -42,3 +42,10 @@ cale-epd.elf section `.dram0.bss' will not fit in region `dram0_0_seg'
 ```
 That's right. It's impossible to fit 320 Kb in ESP32 DRAM. We should declare both of this pixel buffers in the PSRAM directly.
 
+Experimental test in branch: **epaper/22-ext-ram**
+Added the Black / Red support but is very possible does not work. I'm assigning both buffers directly in PSRAM on the class. Also updated the method drawPixel so it supports red and the update so it sends the buffer.
+
+```c
+    uint8_t* _buffer_black = (uint8_t*)heap_caps_malloc(WAVE12I48_BUFFER_SIZE, MALLOC_CAP_SPIRAM);
+    uint8_t* _buffer_red = (uint8_t*)heap_caps_malloc(WAVE12I48_BUFFER_SIZE, MALLOC_CAP_SPIRAM);
+```
