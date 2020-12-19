@@ -1,7 +1,7 @@
 * **Size:** 1304 * 984, 12.48 inches **Colors:** RED/B/W
 * **Manufacturer:** Waveshare (Added electronics/ESP32 support) / Good Display ([GDEW1248Z95](https://www.e-paper-display.com/products_detail/productId%3d408.html) epaper)
 * **Controller:** IL0326 
-* **Status:** Implemented. Working on it so far printing only one color, will be merged in [CalEPD in version>=0.9.4](https://github.com/martinberlin/CalEPD)
+* **Status:** Implemented. Working on it so far printing only one color, will be merged in [CalEPD in version>=0.9.8](https://github.com/martinberlin/CalEPD)
 * **Partial update:** Color epapers from Goodisplay do not support partial update
 * **Requires:** An ESP32 board with PSRAM like [ESP-WROVER B: Check details](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h#esp32-wroover-hack-for-this-epaper)
 
@@ -20,3 +20,25 @@ There it specifies the commands to initialize data transfer:
 **0x10** is DTM1, White/Black Data
 
 **0x13** is DTM2, White/Red Data
+
+## DRAM challenge
+
+The goal now is to save the two array buffers (Red/Black) in PSRAM. The buffer calculation formula, same as for all other epapers, is the following:
+
+WAVE12I48_WIDTH * WAVE12I48_HEIGHT / 8
+
+1304*984/8 = 160392 bytes
+
+```c
+    uint8_t _buffer_black[WAVE12I48_BUFFER_SIZE];
+    uint8_t _buffer_red[WAVE12I48_BUFFER_SIZE];
+```
+
+This will simply not work. To test it, we add the array in the header declaration, and build: 
+
+```
+cale-epd.elf section `.dram0.bss' will not fit in region `dram0_0_seg'
+             DRAM segment data does not fit.
+```
+That's right. It's impossible to fit 320 Kb in ESP32 DRAM. We should declare both of this pixel buffers in the PSRAM directly.
+
