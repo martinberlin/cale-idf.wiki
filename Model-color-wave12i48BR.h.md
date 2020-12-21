@@ -9,7 +9,7 @@
 
 As I don't own one of this Red/Black epapers this is being developed and tested [in Issue 22](https://github.com/martinberlin/cale-idf/issues/22) with the help of [Xeijin](https://github.com/xeijin)
 
-First try looked like:
+First try looked like this, after realizing I was updating only the red buffer:
 ![12.48 epaper Reb/Black](https://user-images.githubusercontent.com/291385/102565237-f43fd300-40d4-11eb-956d-62d4f0a865eb.png)
 
 After some days of teamwork with Xeijin we added the pixel buffers in the ESP32 PSRAM and finally after many corrections
@@ -45,11 +45,12 @@ cale-epd.elf section `.dram0.bss' will not fit in region `dram0_0_seg'
              DRAM segment data does not fit.
 ```
 That's right. It's impossible to fit 320 Kb in ESP32 DRAM. We should declare both of this pixel buffers in the PSRAM directly.
-
-Experimental test in branch: **epaper/22-ext-ram**
-Added the Black / Red support but is very possible does not work. I'm assigning both buffers directly in PSRAM on the class. Also updated the method drawPixel so it supports red and the update so it sends the buffer.
+Update after assigning both buffers directly in PSRAM on the class. Also updated the method drawPixel so it supports red and the update so it sends the buffer.
 
 ```c
     uint8_t* _buffer_black = (uint8_t*)heap_caps_malloc(WAVE12I48_BUFFER_SIZE, MALLOC_CAP_SPIRAM);
     uint8_t* _buffer_red = (uint8_t*)heap_caps_malloc(WAVE12I48_BUFFER_SIZE, MALLOC_CAP_SPIRAM);
 ```
+
+I wanted to thank [Espressif/arduino-esp32 Gitter channel](https://gitter.im/espressif/arduino-esp32) for the guidance on how to initialize this array buffers directly in PSRAM. 
+This is the way to go to handle bigger screens than 800*480 and it just opens a world of possibilities otherwise you are always limited to the DRAM capacity of the ESP32. Like this, having at least 2 Megabytes of RAM available, much bigger screens could be handled.
