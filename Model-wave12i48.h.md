@@ -1,11 +1,11 @@
-* **Size:** 1304 * 984, 12.48 inches **Colors:** B/W
+* **Size:** 1304 * 984, 12.48 inches **Colors:** B/W for 3 color version check [wave12i48BR.h](https://github.com/martinberlin/cale-idf/wiki/Model-color-wave12i48BR.h)
 * **Manufacturer:** Waveshare (Added electronics/ESP32 support) / Good Display ([GDEW1248T3](http://www.e-paper-display.com/products_detail/productId=414.html) epaper)
 * **Controller:** IL0326 (_Note below)
 * **Status:** Implemented. Works stable, tests passed,  merged in [CalEPD in version>=0.9.2](https://github.com/martinberlin/CalEPD)
 * **Partial update:** Not sure if it can be done, and even if it could, it will be a hard mission considering that the areas need to be calculated in the 4 areas of the display.
 * **Requires:** An ESP32 board with PSRAM like [ESP-WROVER B: Check details](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h#esp32-wroover-hack-for-this-epaper) 
 
-UPDATE: The 3 colors **Black/Red** model wave12i48BR.h is currently being implemented in [Issue 22](https://github.com/martinberlin/cale-idf/issues/22) Follow this to be aware of the beta testing day. 
+UPDATE: The 3 colors **Black/Red** model wave12i48BR.h is currently implemented in [Issue 22](https://github.com/martinberlin/cale-idf/issues/22) and merged in master.
 
 ![12.38 inches epaper display](https://storage.luckycloud.de/thumbnail/3d3bfde36f7744cb90d5/1024/Waveshare/12.48/Waveshare-12.jpg)
 
