@@ -1,9 +1,29 @@
 * **Size:** 1304 * 984, 12.48 inches **Colors:** RED/B/W
 * **Manufacturer:** Waveshare (Added electronics/ESP32 support) / Good Display ([GDEW1248Z95](https://www.e-paper-display.com/products_detail/productId%3d408.html) epaper)
 * **Controller:** IL0326 
-* **Status:** Implemented. Working on it so far printing only one color, will be merged in [CalEPD in version>=0.9.8](https://github.com/martinberlin/CalEPD)
+* **Status:** Implemented and tested. Merged in master, coming in new [CalEPD release>=0.9.8](https://github.com/martinberlin/CalEPD)
 * **Partial update:** Color epapers from Goodisplay do not support partial update
 * **Requires:** An ESP32 board with PSRAM like [ESP-WROVER B: Check details](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h#esp32-wroover-hack-for-this-epaper)
+
+## Using it in your Firmware
+
+
+```c
+// Waveshare/Goodisplay 12.48" Color version
+#include "wave12i48BR.h" // Only to use with Edp4Spi IO
+Epd4Spi io;
+Wave12I48RB display(io);
+
+void app_main()
+{
+   display.setCursor(10,40);
+   display.setTextColor(EPD_BLACK);
+   display.println("This is BLACK");
+   display.setTextColor(EPD_RED);
+   display.println("This is RED");
+   display.update();
+}
+```
 
 ## Merged in master
 
