@@ -5,11 +5,15 @@
 * **Partial update:** Color epapers from Goodisplay do not support partial update
 * **Requires:** An ESP32 board with PSRAM like [ESP-WROVER B: Check details](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h#esp32-wroover-hack-for-this-epaper)
 
-## In development
+## Merged in master
 
 As I don't own one of this Red/Black epapers this is being developed and tested [in Issue 22](https://github.com/martinberlin/cale-idf/issues/22) with the help of [Xeijin](https://github.com/xeijin)
 
+First try looked like:
 ![12.48 epaper Reb/Black](https://user-images.githubusercontent.com/291385/102565237-f43fd300-40d4-11eb-956d-62d4f0a865eb.png)
+
+After some days of teamwork with Xeijin we added the pixel buffers in the ESP32 PSRAM and finally after many corrections
+![12.48 epaper success](https://user-images.githubusercontent.com/291385/102812867-bfc36400-43bf-11eb-87a1-a03da2011edb.png)
 
 ## SPI commands specification
 
