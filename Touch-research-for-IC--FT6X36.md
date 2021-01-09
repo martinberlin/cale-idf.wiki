@@ -11,6 +11,7 @@ The touch component is not fully implemented so this Wiki entry will be kind of 
 This is what comes via I2C read when a touch event fires. When that happens INT pin goes LOW and there is a callback function that reads the Touch information. The important details so far is to gather:
 
 ```
+0x01 GEST_ID Gesture ID. Not relevant in this model from Goodisplay (Comes always 0, no matter what is done)
 0x02 TD_STATUS Number of touch points (Taping with two fingers sometimes returns a 2) Does not seem relevant
 0x03 P1_XH 1st X (High part)
 0x04 P1_XL 1st X (Low part)
