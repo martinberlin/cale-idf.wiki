@@ -57,7 +57,7 @@ X: 22, Y: 114, E: Tap  (Only if there are less than 300 milliseconds of differen
 NOTE: Not always comes PressDown (0) as the initial event. Sometimes comes Contact (2) as 1st. I really don't understand what is the difference between both except that contact seems to be fired when the touch panel is not pressed strongly. And PressDown only fired when it's more pressure. 
 So ideally the Tap detection should happen if first event is 0 OR 2 (Measure timestamp), followed by a 1 LiftUp event. If the difference between the touch and lift up is less than 300 millis then it should fire a TAP event.
 
-Since we are not having Gestures returned in this Model, we have to make them up, another interesting ones that are already in Strange-v esp32 library are this ones:
+Since we are not having Gestures returned in this Model, we have to make them up, another interesting ones that are already in [Strange-v FT6X36 esp32 library](https://github.com/strange-v/FT6X36) are this ones:
 
 * Tap
 * DragStart
