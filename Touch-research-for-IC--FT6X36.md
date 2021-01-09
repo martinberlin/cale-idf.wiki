@@ -20,8 +20,8 @@ This is what comes via I2C read when a touch event fires. When that happens INT 
 0x08 P1_MISC  Does not seem relevant in this model 
 0x09 P2_XH 2nd X (High part)
 0x0A P2_XL 2nd X (Low part)
-0x0B P2_YH 2nd Touch ID + First Y (High part)
-0x0C P2_YL 2nd First Y (Low part)
+0x0B P2_YH 2nd Touch ID + 2nd Y (High part)
+0x0C P2_YL 2nd 2nd Y (Low part)
 0x0D P2_WEIGHT Touch weight for point 2
 0x0E P2_MISC
 ```
