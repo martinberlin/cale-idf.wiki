@@ -1,6 +1,7 @@
 The touch component is not fully implemented so this Wiki entry will be kind of a Backlog behind the thinking process that may help others to understand how touch is implemented.
 
 * Branch: **feature/17-touch**  [Issue 17](https://github.com/martinberlin/cale-idf/issues/17)
+* Epaper model: Used on the 2.7 inches Goodisplay **gdew027w3T** (Check Wiki page for demos)
 
 
 ### I2C commands reference
