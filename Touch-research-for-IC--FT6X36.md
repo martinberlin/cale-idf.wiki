@@ -32,3 +32,23 @@ The issue that needs analysis and cannot be used RAW. Because tapping fast deliv
 The Press down event and the Lift up event. So if we would react per event, on a single Tapping, we will press the Key twice. This should be analyzed by software and only if the Lift up event comes with a 300 ms difference then should fire a TAP event. 
 
 That explained this needs an analysis to bring Raw events into processed events.
+
+### How a typical TAP event looks like on the registers
+
+```
+Tr is Touch RAW.
+REGISTERS: Press event
+0:0 1:0 2:1 3:0 4:16 5:0 6:72 7:0 8:0 9:ff a:ff b:ff c:ff d:ff e:ff f:ff 
+TOUCHES: 1  -> 1 single point touched
+Tr[0]=0 1st -> PressDown
+Tr[1]=3 2nd -> NoEvent (True since there is only 1 pressed point)
+
+REGISTERS: Release event
+0:0 1:0 2:0 3:40 4:16 5:0 6:72 7:0 8:0 9:ff a:ff b:ff c:ff d:ff e:ff f:ff 
+TOUCHES: 0  -> We release hence there is no touches count
+Tr[0]=1 1st -> LiftUp
+Tr[1]=3 2nd -> NoEvent
+
+RESULT AFTER PROCESSING:
+X: 22, Y: 114, E: Tap  (Only if there are less than 300 milliseconds of difference between press/release)
+```
