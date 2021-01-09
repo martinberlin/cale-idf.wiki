@@ -1,0 +1,33 @@
+The touch component is not fully implemented so this Wiki entry will be kind of a Backlog behind the thinking process that may help others to understand how touch is implemented.
+
+* Branch: **feature/17-touch**  [Issue 17](https://github.com/martinberlin/cale-idf/issues/17)
+
+
+### I2C commands reference
+
+![FocalTech I2C command reference](https://user-images.githubusercontent.com/2692928/95206713-4ddb7580-07e7-11eb-9921-1bdbeec4e152.png)
+
+This is what comes via I2C read when a touch event fires. When that happens INT pin goes LOW and there is a callback function that reads the Touch information. The important details so far is to gather:
+
+```
+0x02 TD_STATUS Number of touch points (Taping with two fingers sometimes returns a 2) Does not seem relevant
+0x03 P1_XH 1st X (High part)
+0x04 P1_XL 1st X (Low part)
+0x05 P1_YH 1st Touch ID + First Y (High part)
+0x06 P1_YL 1st Y (Low part)
+0x07 P1_WEIGHT Touch weight. Does not interest me so far comes either 0x00 or 0xFF (When a strong press)
+0x08 P1_MISC  Does not seem relevant in this model 
+0x09 P2_XH 2nd X (High part)
+0x0A P2_XL 2nd X (Low part)
+0x0B P2_YH 2nd Touch ID + First Y (High part)
+0x0C P2_YL 2nd First Y (Low part)
+0x0D P2_WEIGHT Touch weight for point 2
+0x0E P2_MISC
+```
+
+In total there are 13 interesting Bytes returning per I2C to analyze the touch information. 
+The issue that needs analysis and cannot be used RAW. Because tapping fast delivers two events:
+
+The Press down event and the Lift up event. So if we would react per event, on a single Tapping, we will press the Key twice. This should be analyzed by software and only if the Lift up event comes with a 300 ms difference then should fire a TAP event. 
+
+That explained this needs an analysis to bring Raw events into processed events.
