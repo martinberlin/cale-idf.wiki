@@ -6,7 +6,7 @@
 
 Requirements:
 
- - ESP-IDF v4 or higher. At the time of programming this components it is 4.3
+ - ESP-IDF v4.3 or higher.
  - ESP32 test boards. For bigger Epapers like 12.48 inches a WROOVER-B with PSRAM
  - Epapers, SPI adapters, and some patience to connect this elements together
 
