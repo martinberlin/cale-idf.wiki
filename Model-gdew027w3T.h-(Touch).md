@@ -5,6 +5,8 @@ This epaper has the same characteristics than [gdew027w3](https://github.com/mar
 
 ![2.7 Good Display capacitive Touch screen](https://user-images.githubusercontent.com/2692928/95632912-ed6a6380-0a86-11eb-99e9-8231d09f5ad8.jpg)
 
+IMPORT: Touch is being implemented and the process behind it is documented [in this Wiki page](https://github.com/martinberlin/cale-idf/wiki/Touch-research-for-IC--FT6X36). Is still not ready for production, please keep track of Issue 17 to know when it's ready for production.
+
 The FPC touch cables are like the following table describes
 
 ```
