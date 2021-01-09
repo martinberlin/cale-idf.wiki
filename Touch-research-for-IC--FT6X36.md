@@ -53,3 +53,20 @@ Tr[1]=3 2nd -> NoEvent
 RESULT AFTER PROCESSING:
 X: 22, Y: 114, E: Tap  (Only if there are less than 300 milliseconds of difference between press/release)
 ```
+
+NOTE: Not always comes PressDown (0) as the initial event. Sometimes comes Contact (2) as 1st. I really don't understand what is the difference between both except that contact seems to be fired when the touch panel is not pressed strongly. And PressDown only fired when it's more pressure. 
+So ideally the Tap detection should happen if first event is 0 OR 2 (Measure timestamp), followed by a 1 LiftUp event. If the difference between the touch and lift up is less than 300 millis then it should fire a TAP event.
+
+Since we are not having Gestures returned in this Model, we have to make them up, another interesting ones that are already in Strange-v esp32 library are this ones:
+
+* Tap
+* DragStart
+* TouchMove
+* DragEnd
+
+It would be nice to have based on the double lecture of the X, Y & Event points:
+
+* Zoom IN 
+* Zoom OUT
+
+If the X & Y are expanding on the second lecture of the points then we have a Zoom in otherwise is a Zoom out event. This along with Dragging could be very useful when showing a map in the small epaper. 
