@@ -1,4 +1,4 @@
-* **Size:** 1304 * 984, 12.48 inches **Colors:** RED/B/W
+* **Size:** 1304 * 984, 12.48 inches **Colors:** B/W/RED
 * **Manufacturer:** Waveshare (Added electronics/ESP32 support) / Good Display ([GDEW1248Z95](https://www.e-paper-display.com/products_detail/productId%3d408.html) epaper)
 * **Controller:** IL0326 
 * **Status:** Implemented and tested. Merged in master, coming in new [CalEPD release>=0.9.8](https://github.com/martinberlin/CalEPD)
