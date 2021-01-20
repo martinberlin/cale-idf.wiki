@@ -30,7 +30,7 @@ It's still on development, it will take a while to have all the methods wrapped,
 // Display type: LILIGO 4.7 ED047TC1
 // Board: LILIGO T5-4.7 Epaper
 // In the same section Component Config -> ESP32 Specifics -> Enable PSRAM
-#include "ED047TC1.h"
+#include "parallel/ED047TC1.h"
 Ed047TC1 display;
 
 // Include a font header
