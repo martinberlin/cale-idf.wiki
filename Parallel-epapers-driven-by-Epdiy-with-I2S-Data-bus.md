@@ -19,7 +19,7 @@ My first impulse on integrating this went bad. I tried to encapsulate all in [C+
 With the experience learned I took a different direction. I will leave Epdiy "as is" and just make C++ wrappers around it, same as [my existing models](https://github.com/martinberlin/cale-idf/tree/feature/27-i2s-data-bus/components/CalEPD/models), but using Epdiy functions directly for IO communication.
 
 That way we could have the best of both worlds, a linked and working Epdiy, but with out C++ object oriented approach so we keep the same way and similar implementation examples as for the SPI existing models. It turns out this was the right approach and so far is working great. The first implemented models are in development branch [feature/27-i2s-data-bus](https://github.com/martinberlin/cale-idf/tree/feature/27-i2s-data-bus/components/CalEPD/models/parallel)
-
+https://twitter.com/martinfasani/status/1351855551534260225
 ## A working example
 
 In the File: main/demos/demo-epaper-parallel.cpp we left a working example.
@@ -81,3 +81,7 @@ GFXfontDiy
 It's not the most charming idea since that forces me to have a copy of the library that is exactly what I want to avoid doing. When it's fully implemented maybe the best road to take will be just to rename Adafruit GFX, or better, to let it live "as is" and make an install_epdiy.sh shell script that will rename this automatically after adding the repository with git submodules.
 
 The ideal way to link this is just to add it as a submodule in the **components** directory.
+
+### Proof of concept
+
+[Flashing and rendering a Bitmap downloaded using ESP32 WiFi](https://twitter.com/martinfasani/status/1351855551534260225)
