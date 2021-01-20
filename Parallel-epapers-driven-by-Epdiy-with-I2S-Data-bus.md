@@ -6,7 +6,8 @@ This Lilygo Model comes with all the wiring done in a nice PCB that we can see h
 
 ## Epdiy E-Paper Driver component
 
-Valentin Roland, a programmer from Germany, made an awesome component to drive this epapers [called Epdiy](https://github.com/vroland/epdiy)
+Valentin Roland, a programmer from Germany, made an awesome component to drive this epapers [called Epdiy](https://github.com/vroland/epdiy).
+
 A part of the Firmware that works in C he also made the BOM design/PCB to drive this Kindle replacement screens, which are available for 20$ (small) / 30$ (large) on ebay!
 The interesting thing, is that this epaper data protocol, is at least 8 times faster than SPI. Over SPI protocol bits travel by only one cable (3 Pins SPI) but here we have a whole byte, 8 bits, send on each clock tick. 
 The EPDiy driver board targets multiple E-Paper displays. As the driving method for all matrix-based E-ink displays seems to be more or less the same, only the right connector and timings are needed. The EPDiy PCB v4 features a 33pin and a 39pin connector, which allow to drive the following display types: ED097OC4, ED060SC4, ED097TC2. With the upcoming revision v5, even more display types will be supported! For more details please check the supported epapers on [@vroland repository](https://github.com/vroland/epdiy).
