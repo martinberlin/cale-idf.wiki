@@ -67,3 +67,17 @@ void app_main(void)
 }
 
 ```
+
+## Existing conflicts with Adafruit GFX
+
+The only small conflict at doing this is that in Epdiy the font structs are named like this: 
+GFXglyph
+GFXfont
+
+This collades with Adafruit own names. So for development purpouses I renamed them appending Diy at the end:
+GFXglyphDiy
+GFXfontDiy
+
+It's not the most charming idea since that forces me to have a copy of the library that is exactly what I want to avoid doing. When it's fully implemented maybe the best road to take will be just to rename Adafruit GFX, or better, to let it live "as is" and make an install_epdiy.sh shell script that will rename this automatically after adding the repository with git submodules.
+
+The ideal way to link this is just to add it as a submodule in the **components** directory.
