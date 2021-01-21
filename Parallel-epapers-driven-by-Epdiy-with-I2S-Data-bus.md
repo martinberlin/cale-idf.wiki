@@ -19,7 +19,9 @@ My first impulse on integrating this went bad. I tried to encapsulate all in [C+
 With the experience learned I took a different direction. I will leave Epdiy "as is" and just make C++ wrappers around it, same as [my existing models](https://github.com/martinberlin/cale-idf/tree/feature/27-i2s-data-bus/components/CalEPD/models), but using Epdiy functions directly for IO communication.
 
 That way we could have the best of both worlds, a linked and working Epdiy, but with out C++ object oriented approach so we keep the same way and similar implementation examples as for the SPI existing models. It turns out this was the right approach and so far is working great. The first implemented models are in development branch [feature/27-i2s-data-bus](https://github.com/martinberlin/cale-idf/tree/feature/27-i2s-data-bus/components/CalEPD/models/parallel)
-https://twitter.com/martinfasani/status/1351855551534260225
+
+[First proof of concept Firmware](https://twitter.com/martinfasani/status/1351672576708325377)
+
 ## A working example
 
 In the File: main/demos/demo-epaper-parallel.cpp we left a working example.
