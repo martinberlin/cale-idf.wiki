@@ -43,9 +43,9 @@ void app_main(void)
 #define EPD_ORANGE    0xFD20 // 255, 165,   0
 ```
 
-Timings
+## Statistics
 
-Before SPI optimization
+Timing before SPI optimization
 
 ```
 STATS (ms)
