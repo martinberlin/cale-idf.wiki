@@ -1,0 +1,44 @@
+* Size: 600 * 448 5.6"  Black/Red/Yellow/Blue/Green/Orange (7 colors considering white)
+* Controller: Unknown because Waveshare does not want to share this 
+* Status: Implemented in branch **feature/29-wave7color** (Not tested extensively)
+* [Product page](https://www.waveshare.com/product/displays/e-paper/5.65inch-e-paper-module-f.htm)
+* Refresh time: 12 seconds
+* Partial update: Not supported as in most of the color epapers.
+
+Implemented. Will take some days to be merged in a new release.
+
+![IMG_20210130_174355_8469](https://user-images.githubusercontent.com/2692928/106363485-23c73980-6329-11eb-8b3a-e2a07a77f9de.JPG)
+
+
+Test code:
+
+```c++
+#include <stdio.h>
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
+#include "color/wave5i7Color.h"
+
+// Single SPI EPD
+EpdSpi io;
+Wave5i7Color display(io);
+
+extern "C" { void app_main(); }
+
+void app_main(void)
+{
+   printf("CalEPD version: %s\n", CALEPD_VERSION);
+   // Do things with the epaper
+   display.init(false);
+}
+```
+
+## Colors definition
+
+```
+#define EPD_BLACK     0x0000
+#define EPD_RED       0xF800 // 255,   0,   0
+#define EPD_YELLOW    0xFFE0 // 255, 255,   0
+#define EPD_BLUE      0x001F //   0,   0, 255
+#define EPD_GREEN     0x07E0 //   0, 255,   0
+#define EPD_ORANGE    0xFD20 // 255, 165,   0
+```
