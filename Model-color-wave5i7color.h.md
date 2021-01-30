@@ -42,3 +42,14 @@ void app_main(void)
 #define EPD_GREEN     0x07E0 //   0, 255,   0
 #define EPD_ORANGE    0xFD20 // 255, 165,   0
 ```
+
+Timings
+
+```
+STATS (ms)
+2287 _wakeUp settings+send Buffer
+2002 _powerOn
+4289 total time in millis
+```
+
+This 4.2 seconds total are measured with ESP32 running at max speed. The SPI data sending is still not optimized (Check section on the right about SPI Optimization)
