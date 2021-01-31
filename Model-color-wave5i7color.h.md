@@ -65,3 +65,55 @@ STATS (ms)
 ```
 
 This 4.2 seconds total are measured with ESP32 running at max speed. The SPI data optimization is by default on. It's a public property of the Wave5i7Color class so it can be disabled.
+
+## Known issues
+
+This epaper is leaving always a ghost of last refresh. I tried different initialization commands, like the ones proposed from GxEPD2 against the original Waveshare example, it does not make any difference. Unless the screen is cleaned out 2 times in white, it leaves the last ghost, that affects the new printed image. 
+
+Initialization commands from the manufacturer (Extracted from File: epd5in65f.cpp printed in our style)
+
+```c++
+ // Comments according to what is read in GxEPD2 since there is no controller PDF
+    IO.cmd(0x00); //PANNEL SETTING
+    IO.data(0xEF);
+    IO.data(0x08);
+
+    IO.cmd(0x01); //POWER SETTING
+    IO.data(0x37);
+    IO.data(0x00);
+    IO.data(0x23);
+    IO.data(0x23);
+
+    IO.cmd(0x03); // Unknown (?)
+    IO.data(0x00);
+    
+    IO.cmd(0x06); // Boost
+    IO.data(0xC7);
+    IO.data(0xC7);
+    IO.data(0x1D);
+
+    IO.cmd(0x30); //PLL:   0-15:0x3C, 15+:0x3A
+    IO.data(0x3C);
+
+    IO.cmd(0x40); // Unknown (?)
+    IO.data(0x00);
+
+    IO.cmd(0x50); //VCOM AND DATA INTERVAL SETTING
+    IO.data(0x37);
+
+    IO.cmd(0x60); //TCON SETTING
+    IO.data(0x22);
+
+    IO.cmd(0x61); // Resolution setting 600*448
+    IO.data(0x02);//source 600
+    IO.data(0x58);
+    IO.data(0x01);//gate 448
+    IO.data(0xC0);
+
+    IO.cmd(0xE3); // Unknown (?)
+    IO.data(0xAA);
+	
+    vTaskDelay(100 / portTICK_PERIOD_MS);
+    IO.cmd(0x50); //VCOM Again. Why?
+    IO.data(0x37);
+```
