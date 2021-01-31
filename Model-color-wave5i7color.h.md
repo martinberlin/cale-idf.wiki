@@ -68,8 +68,8 @@ This 4.2 seconds total are measured with ESP32 running at max speed. The SPI dat
 
 ## Known issues
 
-This epaper is leaving always a ghost of last refresh. I tried different initialization commands, like the ones proposed from GxEPD2 against the original Waveshare example, it does not make any difference. Unless the screen is cleaned out 2 times in white, it leaves the last ghost, that affects the new printed image. 
-This happens mostly when the last image is left for some minutes on the screen. 
+This epaper is leaving always a ghost of last refresh. I tried different initialization commands, like the ones proposed from GxEPD2 against the original Waveshare example, it does not make any difference. Unless the screen is cleaned out 2 times in white, it leaves the last ghost, that affects the new printed image. This happens mostly when the last image is left for some minutes on the screen.  All epapers can have a bit of ghosting but in this one it pretty intense and it's not cool to see last image blended with the new one.
+
 
 Initialization commands from the manufacturer (Extracted from File: epd5in65f.cpp printed in our style)
 
