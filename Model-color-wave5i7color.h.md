@@ -27,8 +27,13 @@ extern "C" { void app_main(); }
 void app_main(void)
 {
    printf("CalEPD version: %s\n", CALEPD_VERSION);
-   // Do things with the epaper
+   // Initialize class
+   display.spi_optimized = true;
    display.init(false);
+   // Fill pixel buffer
+   display.fillScreen(EPD_YELLOW);
+   // Refresh epaper
+   display.update(); 
 }
 ```
 
@@ -59,4 +64,4 @@ STATS (ms)
 2412 total time in millis (1.8 seconds gained)
 ```
 
-This 4.2 seconds total are measured with ESP32 running at max speed. The SPI data sending is still not optimized (Check section on the right about SPI Optimization)
+This 4.2 seconds total are measured with ESP32 running at max speed. The SPI data optimization is by default on. It's a public property of the Wave5i7Color class so it can be disabled.
