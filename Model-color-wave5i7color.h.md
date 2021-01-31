@@ -54,10 +54,9 @@ STATS (ms)
 4289 total time in millis
 
 // After sending full X lines without toggling CS high / low per byte
-STATS (ms)
-168 _wakeUp settings+send Buffer
+410 _wakeUp settings+send Buffer
 2001 _powerOn
-2169 total time in millis (2.1 seconds gained)
+2412 total time in millis (1.8 seconds gained)
 ```
 
 This 4.2 seconds total are measured with ESP32 running at max speed. The SPI data sending is still not optimized (Check section on the right about SPI Optimization)
