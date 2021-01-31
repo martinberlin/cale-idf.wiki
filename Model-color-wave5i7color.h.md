@@ -117,3 +117,5 @@ Initialization commands from the manufacturer (Extracted from File: epd5in65f.cp
     IO.cmd(0x50); //VCOM Again. Why?
     IO.data(0x37);
 ```
+
+[Video demo showing the issue](https://twitter.com/martinfasani/status/1355860888776044546)
