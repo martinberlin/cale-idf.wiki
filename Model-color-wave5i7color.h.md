@@ -41,7 +41,7 @@ void app_main(void)
 ## Colors definition
 
 ```
-#define EPD_BLACK     0x0000
+#define EPD_BLACK     0x0000 // RED,   G, BLUE
 #define EPD_RED       0xF800 // 255,   0,   0
 #define EPD_YELLOW    0xFFE0 // 255, 255,   0
 #define EPD_BLUE      0x001F //   0,   0, 255
