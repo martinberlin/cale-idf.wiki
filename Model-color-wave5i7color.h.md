@@ -4,6 +4,7 @@
 * [Product page](https://www.waveshare.com/product/displays/e-paper/5.65inch-e-paper-module-f.htm)
 * Refresh time: 12 seconds
 * Partial update: Not supported as in most of the color epapers.
+* Development branch: **[feature/29-wave7color](https://github.com/martinberlin/cale-idf/tree/feature/29-wave7color)** (status: In development, not merged in a new release) / Issue: [29](https://github.com/martinberlin/cale-idf/issues/29)
 
 Implemented. Will take some days to be merged in a new release.
 
