@@ -123,3 +123,7 @@ Initialization commands from the manufacturer (Extracted from File: epd5in65f.cp
 [Video demo showing the issue](https://twitter.com/martinfasani/status/1355860888776044546)
 
 The known workaround, but away from ideal solution, just print a full white screen and refresh before printing your own image. It will make everything 12 seconds slower, but is the only way I found so far, to avoid seeing the last image ghost on a newly printed image.
+
+## Update
+
+It turns out that after sending same sketch of a twitter contact with the same epaper, mines are defective. You can see the color intensity difference in this [tweet](https://twitter.com/martinfasani/status/1356268514559090688). So actually the SPI commands are not the issue. It seems that they are some epapers that do not have the same color intensity so I will give back the order and hopefully receive one that is tested.
