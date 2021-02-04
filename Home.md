@@ -46,15 +46,7 @@ The goal is to support most [Epaper displays](https://cale.es/eink-displays) tha
 * [Good Display >= 4.2"](http://www.good-display.com/products_list/pmcId%3d29.html)
 * [Waveshare >= 4.2"](https://www.waveshare.com/product/displays/e-paper/epaper-1.htm)  
 
-Both in b/w and with their Black/Red Black/Yellow variants. A little note about this two.
-
-It come my attention that I asked for the Controller for a 12.48 inches epaper to Waveshare and I got the following response: 
-
-"We are unable to offer you data about the IC controller of the e-paper, according to our engineer."
-
-**A bit more research confirmed why:** 
-And of course I found what controller it uses. But I also realized that Waveshare, apart of making great hardware in the Eink division is mostly an agent reselling Good display epapers, and adds electronics on top to make our lives easier. That's the reason that GxEPD classnames all start with GDEW*. So it's useless to write an email to Waveshare asking for support with epaper Controllers, just check the Good Display page and download the examples provided for different platforms. Good Display has a very nice and helpful support that heavily contrasts what I experienced trying to ask questions to Waveshare. Note: This applies to most of their epapers but not all of them, some like the 7 colors is for sure from another manufacturer. As always, they won't reveal what Controller it has, so I'm not going to loose my time fighting with the unknown when that are the preambles </rant ends>
-
+Both in b/w and with their Black/Red Black/Yellow variants.
 If this sparks your interest you can read more about this EPD driver in the [CALE-IDF section](https://github.com/martinberlin/cale-idf/wiki/CALE-IDF). 
 
 Please note this is meant to work only with ESP-IDF if you are using Espressif32-Arduino framework just check out [GxEPD](https://github.com/ZinggJM/GxEPD) library that has many good examples and supports most common Eink displays.
