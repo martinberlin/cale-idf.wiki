@@ -1,4 +1,4 @@
-* Size: 960 * 540 4.7"  6 levels of gray
+* Size: **960 * 540** 4.7"  6 levels of gray
 * Controller: Unknown
 * [Product page](https://www.aliexpress.com/item/1005002006058892.html)
 * Status: Implemented and merged in master
@@ -9,6 +9,10 @@ This super fast parallel epaper was sent to our studio by [LILYGO](http://www.li
 The implementation is done using as a base [EPDiy component](https://github.com/martinberlin/cale-idf/wiki/Parallel-epapers-driven-by-Epdiy-with-I2S-Data-bus).
 
 ## Product description and internal GPIOs
+
+This 4.7-inch version continues the low-power design, the sleep mode current is about 170uA, and two optional battery modes are designed on the back. A 6pin touch screen interface is reserved as an optional accessory to facilitate your application. The touch screen is coming so it will take some weeks to implement it in the class like we already did with [2.7" from Goodisplay](https://github.com/martinberlin/cale-idf/wiki/Model-gdew027w3T.h-(Touch)).
+
+There are 5 buttons reserved on the side, 3 of which are custom buttons, which can define functions flexibly. One is the reset button.
 
 ![Product schematic](https://user-images.githubusercontent.com/2692928/104806606-18c4c300-57d9-11eb-8f84-9ed9f3218db4.jpeg)
 
