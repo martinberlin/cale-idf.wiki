@@ -36,3 +36,9 @@ void app_main(void) {
 }
   
 ```
+
+## Analysis of pixel buffer
+
+The challenge that is still pending is to implement partial update. For that we need to crop and extract a small buffer area from the big buffer. The image below is the start of the analysis to implement this:
+
+![parallel_buffer](https://user-images.githubusercontent.com/2692928/107199615-f5b3ba80-69f6-11eb-85f7-cffbd43fdbe4.png)
