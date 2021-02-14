@@ -2,6 +2,8 @@
 * Controller: SSD1681
 * Status: Working, not merged in master. Use branch **refactor/oop**
 * Partial update: Working - Needs more testing
+* Requested in [Issue 31](https://github.com/martinberlin/cale-idf/issues/31)
+* Similar model to [gped015OC1](https://github.com/martinberlin/cale-idf/wiki/Model-gdep015OC1.h) (OC1 is older and with IL3829 controller)
 
 ### Stats
 
