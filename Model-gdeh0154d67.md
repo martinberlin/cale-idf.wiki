@@ -23,6 +23,14 @@ clean_buffer:88
 965 total time in millis
 ```
 
+Same partial update after optimizing SPI data transmission
+
+```
+211 _wakeUp settings+send Buffer
+645 update 
+clean_buffer:13
+871 total time in millis
+```
 It was hard to get working correctly the partial update. We noticed that a bug triggers on the second partial update unless you do a full buffer update. That we execute with the following code:
 
 
