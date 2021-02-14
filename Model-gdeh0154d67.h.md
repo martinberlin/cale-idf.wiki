@@ -45,3 +45,7 @@ It was hard to get working correctly the partial update. We noticed that a bug t
 ```
 
 Without doing that the second partial update black color comes as Black with small white dots (Kind of reads of the raw RAM or has a non-clean buffer)
+
+## Demos
+
+[Bouncing ball partial refresh example](https://twitter.com/martinfasani/status/1360990514238095368)
