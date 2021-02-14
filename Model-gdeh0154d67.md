@@ -1,6 +1,6 @@
 * Size: 200 * 200, 1.54 inches
-* Controller: ? (coming soon)
-* Status: Working
+* Controller: SSD1681
+* Status: Working, not merged in master. Use branch **refactor/oop**
 * Partial update: Working - Needs more testing
 
 ### Stats
