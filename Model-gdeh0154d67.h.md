@@ -35,6 +35,7 @@ clean_buffer:13
 ```
 It was hard to get working correctly the partial update. We noticed that a bug triggers on the second partial update unless you do a full buffer update. That we execute with the following code:
 
+![The 1.54 inches epaper is nice to make a digital wristwatch](https://user-images.githubusercontent.com/2692928/108049232-4acf7c00-7048-11eb-87a4-2d0946d9d851.JPG)
 
 ```cpp
   // Clean buffer: 0x01 is essential
