@@ -5,6 +5,8 @@
 * Requested in [Issue 31](https://github.com/martinberlin/cale-idf/issues/31)
 * Similar model to [gped015OC1](https://github.com/martinberlin/cale-idf/wiki/Model-gdep015OC1.h) (OC1 is older and with IL3829 controller)
 
+![The 1.54 inches epaper is nice to make a digital wristwatch](https://user-images.githubusercontent.com/2692928/108049232-4acf7c00-7048-11eb-87a4-2d0946d9d851.JPG)
+
 ### Stats
 
 Full update - non SPI optimized
@@ -34,8 +36,6 @@ clean_buffer:13
 871 total time in millis
 ```
 It was hard to get working correctly the partial update. We noticed that a bug triggers on the second partial update unless you do a full buffer update. That we execute with the following code:
-
-![The 1.54 inches epaper is nice to make a digital wristwatch](https://user-images.githubusercontent.com/2692928/108049232-4acf7c00-7048-11eb-87a4-2d0946d9d851.JPG)
 
 ```cpp
   // Clean buffer: 0x01 is essential
