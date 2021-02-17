@@ -7,8 +7,6 @@
 * Partial update: Not supported as in most of the color epapers.
 * Development branch: **[feature/29-wave7color](https://github.com/martinberlin/cale-idf/tree/feature/29-wave7color)** (status: In development, merged in master & refactor/oop) / Issue: [29](https://github.com/martinberlin/cale-idf/issues/29)
 
-Implemented. Will take some days to be merged in a new release.
-
 ![IMG_20210130_174355_8469](https://user-images.githubusercontent.com/2692928/106363485-23c73980-6329-11eb-8b3a-e2a07a77f9de.JPG)
 
 
