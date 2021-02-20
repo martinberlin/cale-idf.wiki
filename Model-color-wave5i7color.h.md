@@ -1,5 +1,5 @@
 * Size: 600 * 448 5.6"  Black/Red/Yellow/Blue/Green/Orange (7 colors considering white)
-* Controller: Unknown because Waveshare does not want to share this 
+* Controller: [SPD1656](https://www.waveshare.com/w/upload/b/bf/SPD1656_1.1.pdf)
 * Status: Implemented in branch **feature/29-wave7color** (Not tested extensively)
 * [Product page](https://www.waveshare.com/product/displays/e-paper/5.65inch-e-paper-module-f.htm)
 * <b>Important before buying:</b> This epaper colors are very washed out if it's used in a low temperature environment. It should be only used in places that have warm temperatures (18°C and above)
@@ -9,6 +9,7 @@
 
 ![IMG_20210130_174355_8469](https://user-images.githubusercontent.com/2692928/106363485-23c73980-6329-11eb-8b3a-e2a07a77f9de.JPG)
 
+NEWS: Class for the 4.01 inches is also completed but only on branch **feature/29-wave7color** for now (Needs more testing before merge)
 
 Test code:
 
