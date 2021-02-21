@@ -29,9 +29,8 @@ void app_main(void)
    // Initialize class
    display.init(false);
    // Draw some colorful squares
-   uint8_t rectW = display.width()/4; // For 640 = 160 pix width
+   uint16_t rectW = display.width()/4; // For 640 = 160 pix width
   
-   uint16_t firstBlock = display.width()/4;
    display.fillRect(    1,1,rectW, rectW,EPD_RED);
    display.fillRect(rectW,1,rectW, rectW,EPD_GREEN);
    display.fillRect(rectW*2,1,rectW,rectW,EPD_YELLOW); 
