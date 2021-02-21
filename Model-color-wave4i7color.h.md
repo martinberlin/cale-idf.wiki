@@ -40,3 +40,28 @@ void app_main(void)
    display.update(); 
 }
 ```
+
+## More information and technical details
+
+Please check the [Wave5i7color class](https://github.com/martinberlin/cale-idf/wiki/Model-color-wave5i7color.h) to read more technical details about colors and how GFX / epaper buffer work together. 
+
+## Color reference
+
+Color 	BIN 	HEX
+Black 	0b0000 	0x0 	
+White 	0b0001 	0x1 	
+Green 	0b0010 	0x2 	
+Blue 	0b0011 	0x3 	
+Red 	0b0100 	0x4 	
+Yellow 	0b0101 	0x5 	
+Orange 	0b0110 	0x6
+
+Every pixel in the epaper buffer takes 4 bits. Technically 3 will be enough but they make it 4 so it's easier for programming. So every byte holds 2 pixels.
+
+**Example 2 bytes of color**
+
+```
+Data 	0 0 1 0 | 0 1 0 1   0 1 0 0 | 0 1 1 0 				
+Colors  Green     Yellow    Red       Orange       
+Byte 	0x25 	            0x46
+```   
