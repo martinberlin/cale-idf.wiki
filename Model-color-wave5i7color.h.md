@@ -1,9 +1,9 @@
 * Size: 600 * 448 5.6"  Black/Red/Yellow/Blue/Green/Orange (7 colors considering white)
 * Controller: [SPD1656](https://www.waveshare.com/w/upload/b/bf/SPD1656_1.1.pdf)
-* Status: Implemented in branch **feature/29-wave7color** (Not tested extensively)
+* Status: Implemented in branch **feature/29-wave7color** / Merged in master (Tested and working)
 * [Product page](https://www.waveshare.com/product/displays/e-paper/5.65inch-e-paper-module-f.htm)
 * <b>Important before buying:</b> This epaper colors are very washed out if it's used in a low temperature environment. It should be only used in places that have warm temperatures (18°C and above)
-* Refresh time: 12 seconds
+* Refresh time: 14 seconds
 * Partial update: Not supported as in most of the color epapers.
 * Development branch: **[feature/29-wave7color](https://github.com/martinberlin/cale-idf/tree/feature/29-wave7color)** (status: In development, merged in master & refactor/oop) / Issue: [29](https://github.com/martinberlin/cale-idf/issues/29)
 
