@@ -1,0 +1,42 @@
+* Size: 640 * 400 4.01"  Black/Red/Yellow/Blue/Green/Orange (7 colors)
+* Controller: [SPD1656](https://www.waveshare.com/w/upload/b/bf/SPD1656_1.1.pdf)
+* Status: Implemented in branch **feature/29-wave7color** (Not yet properly tested)
+* [Product page](https://www.waveshare.com/4.01inch-e-paper-hat-f.htm)
+* <b>Important before buying:</b> This epaper colors are very washed out if it's used in a low temperature environment. It should be only used in places that have warm temperatures (18°C and above)
+* Refresh time: 12 seconds
+* For the same technology bigger 5.65 inches check the [Wave517color class](https://github.com/martinberlin/cale-idf/wiki/Model-color-wave5i7color.h)
+
+![4 01inch-e-Paper-HAT](https://user-images.githubusercontent.com/2692928/108618834-9061bf80-7421-11eb-9d15-8520fff757b2.jpg)
+
+
+Test code:
+
+```c++
+#include <stdio.h>
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
+#include "color/wave5i7Color.h"
+
+// Single SPI EPD
+EpdSpi io;
+Wave4i7Color display(io);
+
+extern "C" { void app_main(); }
+
+void app_main(void)
+{
+   printf("CalEPD version: %s\n", CALEPD_VERSION);
+   // Initialize class
+   display.init(false);
+   // Draw some colorful squares
+   uint8_t rectW = display.width()/4; // For 11 is 37.
+  
+   uint16_t firstBlock = display.width()/4;
+   display.fillRect(    1,1,rectW, rectW,EPD_RED);
+   display.fillRect(rectW,1,rectW, rectW,EPD_GREEN);
+   display.fillRect(rectW*2,1,rectW,rectW,EPD_YELLOW); 
+   display.fillRect(rectW*3,1,rectW-2,rectW,EPD_BLUE);
+   // Refresh epaper
+   display.update(); 
+}
+```
