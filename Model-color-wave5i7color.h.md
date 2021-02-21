@@ -93,7 +93,7 @@ Initialization commands from the manufacturer (Extracted from File: epd5in65f.cp
     IO.data(0x23);
     IO.data(0x23);
 
-    IO.cmd(0x03); // Unknown (?)
+    IO.cmd(0x03); // PFS
     IO.data(0x00);
     
     IO.cmd(0x06); // Boost
@@ -104,7 +104,7 @@ Initialization commands from the manufacturer (Extracted from File: epd5in65f.cp
     IO.cmd(0x30); //PLL:   0-15:0x3C, 15+:0x3A
     IO.data(0x3C);
 
-    IO.cmd(0x40); // Unknown (?)
+    IO.cmd(0x40); // Temperature Sensor Command
     IO.data(0x00);
 
     IO.cmd(0x50); //VCOM AND DATA INTERVAL SETTING
@@ -119,12 +119,12 @@ Initialization commands from the manufacturer (Extracted from File: epd5in65f.cp
     IO.data(0x01);//gate 448
     IO.data(0xC0);
 
-    IO.cmd(0xE3); // Unknown (?)
+    IO.cmd(0xE3); //PWS
     IO.data(0xAA);
 	
     vTaskDelay(100 / portTICK_PERIOD_MS);
-    IO.cmd(0x50); //VCOM Again. Why?
-    IO.data(0x37);
+    IO.cmd(0x50);  // VCOM Again. Why?
+    IO.data(0x37); // When I disable this and restart epaper does strange noise colors, so leaving it on
 ```
 
 [Video demo showing the issue](https://twitter.com/martinfasani/status/1355860888776044546)
