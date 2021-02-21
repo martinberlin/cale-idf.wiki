@@ -53,6 +53,9 @@ Is important to understand that [Adafruit GFX uses 16 bit colors](https://learn.
 ![16 bit GFX colorpack](https://user-images.githubusercontent.com/2692928/108618470-f00a9b80-741e-11eb-8195-b476549eedd4.png)
 
 >For color-capable displays, colors are represented as unsigned 16-bit values. Some displays may physically be capable of more or fewer bits than this, but the library operates with 16-bit values. The primary color components — red, green and blue — are all “packed” into a single 16-bit variable, with the most significant 5 bits conveying red, middle 6 bits conveying green, and least significant 5 bits conveying blue. That extra bit is assigned to green because our eyes are most sensitive to green light.
+
+This conversion from the GFX buffer to the epaper 7 colors (0x00 to 0x06) happens in the baseclass method [epd7color::_color7](https://github.com/martinberlin/cale-idf/blob/master/components/CalEPD/epd7color.cpp#L103) that will be extended from every Acep 7 color epaper. All credits for this conversion go to Jean Marc from GxEPD2 library.
+
 ## Statistics
 
 Timing before SPI optimization
@@ -73,8 +76,8 @@ This 4.2 seconds total are measured with ESP32 running at max speed. The SPI dat
 
 ## Known issues
 
-This epaper is leaving always a ghost of last refresh. I tried different initialization commands, like the ones proposed from GxEPD2 against the original Waveshare example, it does not make any difference. Unless the screen is cleaned out 2 times in white, it leaves the last ghost, that affects the new printed image. This happens mostly when the last image is left for some minutes on the screen.  All epapers can have a bit of ghosting but in this one it pretty intense and it's not cool to see last image blended with the new one.
-
+This epaper is leaving always a ghost of last refresh. I tried different initialization commands, like the ones proposed from GxEPD2 against the original Waveshare example, it does not make any difference. Unless the screen is cleaned out at the beginning to full white, it leaves the last ghost, that affects the new printed image. This happens mostly when the last image is left for some minutes on the screen.  All epapers can have a bit of ghosting but in this one it pretty intense and it's not cool to see last image blended with the new one.
+Also it works pretty bad in low temperatures, leaving a color of low intensity and washed out, so it's not appropriate for winter ambients with temperatures lower than 18 C.  
 
 Initialization commands from the manufacturer (Extracted from File: epd5in65f.cpp printed in our style)
 
