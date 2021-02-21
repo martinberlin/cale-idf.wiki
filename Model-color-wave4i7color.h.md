@@ -15,7 +15,7 @@ Test code:
 #include <stdio.h>
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
-#include "color/wave5i7Color.h"
+#include "color/wave4i7Color.h"
 
 // Single SPI EPD
 EpdSpi io;
