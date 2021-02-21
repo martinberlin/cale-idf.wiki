@@ -49,6 +49,10 @@ void app_main(void)
 #define EPD_ORANGE    0xFD20 // 255, 165,   0
 ```
 
+Is important to understand that [Adafruit GFX uses 16 bit colors](https://learn.adafruit.com/adafruit-gfx-graphics-library/coordinate-system-and-units):
+![16 bit GFX colorpack](https://user-images.githubusercontent.com/2692928/108618470-f00a9b80-741e-11eb-8195-b476549eedd4.png)
+
+>For color-capable displays, colors are represented as unsigned 16-bit values. Some displays may physically be capable of more or fewer bits than this, but the library operates with 16-bit values. The primary color components — red, green and blue — are all “packed” into a single 16-bit variable, with the most significant 5 bits conveying red, middle 6 bits conveying green, and least significant 5 bits conveying blue. That extra bit is assigned to green because our eyes are most sensitive to green light.
 ## Statistics
 
 Timing before SPI optimization
