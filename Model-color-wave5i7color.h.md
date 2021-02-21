@@ -54,7 +54,7 @@ Is important to understand that [Adafruit GFX uses 16 bit colors](https://learn.
 
 >For color-capable displays, colors are represented as unsigned 16-bit values. Some displays may physically be capable of more or fewer bits than this, but the library operates with 16-bit values. The primary color components — red, green and blue — are all “packed” into a single 16-bit variable, with the most significant 5 bits conveying red, middle 6 bits conveying green, and least significant 5 bits conveying blue. That extra bit is assigned to green because our eyes are most sensitive to green light.
 
-This conversion from the GFX buffer to the epaper 7 colors (0x00 to 0x06) happens in the baseclass method [epd7color::_color7](https://github.com/martinberlin/cale-idf/blob/master/components/CalEPD/epd7color.cpp#L103) that will be extended from every Acep 7 color epaper. All credits for this conversion go to Jean Marc from GxEPD2 library.
+This conversion from the GFX buffer to the epaper 7 colors (0x00 to 0x06) happens in the baseclass method [epd7color::_color7](https://github.com/martinberlin/cale-idf/blob/master/components/CalEPD/epd7color.cpp#L103) that will be inherited from every other 7 color epaper. All credits for this conversion go to Jean Marc from GxEPD2 library.
 
 ## Statistics
 
