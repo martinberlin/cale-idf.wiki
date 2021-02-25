@@ -9,7 +9,7 @@
 
 ![IMG_20210130_174355_8469](https://user-images.githubusercontent.com/2692928/106363485-23c73980-6329-11eb-8b3a-e2a07a77f9de.JPG)
 
-NEWS: Class for the 4.01 inches is also completed but only on branch **feature/29-wave7color** for now (Needs more testing before merge)
+NEWS: Class for the [4.01 inches 7 color epaper with the same SPD1656 controller](https://github.com/martinberlin/cale-idf/wiki/Model-color-wave5i7color.h) is also completed and merged in latest release.
 
 Test code:
 
@@ -133,4 +133,7 @@ The known workaround, but away from ideal solution, just print a full white scre
 
 ## Update
 
-It turns out that after sending same sketch of a twitter contact with the same epaper, mines are defective. You can see the color intensity difference in this [tweet](https://twitter.com/martinfasani/status/1356268514559090688). So actually the SPI commands are not the issue. It seems that they are some epapers that do not have the same color intensity so I will give back the order and hopefully receive one that is tested.
+It turns out that after sending same sketch of a twitter contact with the same epaper, mines are defective. You can see the color intensity difference in this [tweet](https://twitter.com/martinfasani/status/1356268514559090688). 
+The intensity color problem was just because of the temperature. If you want to reproduce this, you just need to leave your epaper in the fridge for 20 minutes, and then you will experience the same. So it needs to be placed in a warm ambient to work properly. 
+I wanted to thank Waveshare for giving me the opportunity to test the [4.01 inches version of the 7 color epaper](https://github.com/martinberlin/cale-idf/wiki/Model-color-wave5i7color.h)
+I like the smaller better than the bigger version and it's compact with a similar resolution and in my experience the colors looked a bit more intense. 
