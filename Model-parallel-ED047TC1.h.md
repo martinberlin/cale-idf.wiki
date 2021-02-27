@@ -2,9 +2,11 @@
 * Controller: Unknown
 * Dimensions: 11.4 * 6.3 CM (About 4 mm height including epaper)
 * [Product page](https://www.aliexpress.com/item/1005002006058892.html)
-* Status: Implemented and merged in master
+* Status: Implemented and merged in master (Check note below about partial update)
 * Refresh time: 600 milliseconds
 * Communication protocol: Parallel with 8 data lines
+* Partial update is still being tested and only added in **feature/27-i2s-data-bus** branch
+* Touch interface is still in development
 
 This super fast parallel epaper was sent to our studio by [LILYGO](http://www.lilygo.cn/products.aspx?TypeId=50031&fid=t3:50031:3).
 The implementation is done using as a base [EPDiy component](https://github.com/martinberlin/cale-idf/wiki/Parallel-epapers-driven-by-Epdiy-with-I2S-Data-bus).
