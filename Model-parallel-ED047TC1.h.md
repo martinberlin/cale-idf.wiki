@@ -87,7 +87,7 @@ Note: Doing it this way is over engineered if you want to print just a small bal
 
 ### Touch research
 
-There is no documentation available about the I2C touch controller. This makes it not a good candidate for now to use it n a firmware. Only name we found in the [Aliexpress product page](https://www.aliexpress.com/item/1005002006389042.html) is: 
+There is no documentation available about the I2C touch controller. This makes it not a good candidate at this time to use it in an UX firmware. Only name we found in the [Aliexpress product page](https://www.aliexpress.com/item/1005002006389042.html) is: 
 Touch chip: L58 - Support multi-touch
 
 We started the implementation based on Lilygo example but is still very raw due to the lack of documentation. To make a good touch implementation we need to know what events are send. It’s not about simply to read X and Y coordinates.
