@@ -53,15 +53,6 @@ The challenge that is still pending is to implement partial update. For that we 
 
 void Ed047TC1::updateWindow(uint16_t x, uint16_t y, uint16_t w, uint16_t h, enum DrawMode mode, bool using_rotation)
 {
-  if (using_rotation) _rotate(x, y, w, h);
-  if (x >= ED047TC1_WIDTH) {
-    printf("Will not update. x position:%d  is major than display max width:%d\n", x, ED047TC1_WIDTH);
-    return;
-  }
-  if (y >= ED047TC1_HEIGHT) {
-    printf("Will not update. y position:%d  is major than display max height:%d\n", y, ED047TC1_HEIGHT);
-    return;
-  }
   Rect_t area = {
     .x = x,
     .y = y,
@@ -78,7 +69,6 @@ void Ed047TC1::updateWindow(uint16_t x, uint16_t y, uint16_t w, uint16_t h, enum
   {
     for (int16_t x1 = x; x1 < x+w; x1=x1+2)
     {
-      // 0xf0 fixed -> square with light gray. Issue is when trying to read the pixel
       buffer[i] = framebuffer[y1 *ED047TC1_WIDTH / 2 + x1/2];
       i++;
     }
