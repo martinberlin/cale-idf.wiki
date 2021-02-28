@@ -7,6 +7,8 @@
 * Communication protocol: Parallel with 8 data lines
 * Partial update is still being tested and only added in **feature/27-i2s-data-bus** branch
 * Touch interface is still in development ([Reference from Lilygo demo here](https://github.com/Xinyuan-LilyGO/LilyGo-EPD47/blob/master/examples/touchtest/touchtest.ino))
+Touch is being implemented in branch: [feature/34-touch](https://github.com/martinberlin/cale-idf/tree/feature/34-touch)
+Still some edges to clean up. Specially Tapping since we have no documented events or tech specs of this controller. How it is now a Tap in the screen will be transmitted as multiple presses. 
 
 This super fast parallel epaper was sent to our studio by [LILYGO](http://www.lilygo.cn/products.aspx?TypeId=50031&fid=t3:50031:3).
 The implementation is done using as a base [EPDiy component](https://github.com/martinberlin/cale-idf/wiki/Parallel-epapers-driven-by-Epdiy-with-I2S-Data-bus).
