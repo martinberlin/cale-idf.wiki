@@ -1,5 +1,5 @@
 * Size: **960 * 540** 4.7"  6 levels of gray
-* Controller: Unknown
+* Epaper model: ED047C1
 * Dimensions: 11.4 * 6.3 CM (About 4 mm height including epaper)
 * [Product page](https://www.aliexpress.com/item/1005002006058892.html)
 * Status: Implemented and merged in master (Check note below about partial update)
