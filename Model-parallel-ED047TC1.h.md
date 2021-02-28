@@ -44,3 +44,52 @@ void app_main(void) {
 The challenge that is still pending is to implement partial update. For that we need to crop and extract a small buffer area from the big buffer. The image below is the start of the analysis to implement this:
 
 ![parallel_buffer](https://user-images.githubusercontent.com/2692928/107199615-f5b3ba80-69f6-11eb-85f7-cffbd43fdbe4.png)
+
+### First approach to partial update
+
+```c++
+
+void Ed047TC1::updateWindow(uint16_t x, uint16_t y, uint16_t w, uint16_t h, enum DrawMode mode, bool using_rotation)
+{
+  if (using_rotation) _rotate(x, y, w, h);
+  if (x >= ED047TC1_WIDTH) {
+    printf("Will not update. x position:%d  is major than display max width:%d\n", x, ED047TC1_WIDTH);
+    return;
+  }
+  if (y >= ED047TC1_HEIGHT) {
+    printf("Will not update. y position:%d  is major than display max height:%d\n", y, ED047TC1_HEIGHT);
+    return;
+  }
+  Rect_t area = {
+    .x = x,
+    .y = y,
+    .width = w,
+    .height = h,
+  };
+
+  uint8_t *buffer = (uint8_t *)heap_caps_malloc(w*h/2,MALLOC_CAP_SPIRAM);
+  memset(buffer, 0xFF, w*h/2);
+
+  uint32_t i = 0;
+  // Crop only this square from the big framebuffer
+  for (int16_t y1 = y; y1 < y+h; y1++)
+  {
+    for (int16_t x1 = x; x1 < x+w; x1=x1+2)
+    {
+      // 0xf0 fixed -> square with light gray. Issue is when trying to read the pixel
+      buffer[i] = framebuffer[y1 *ED047TC1_WIDTH / 2 + x1/2];
+      i++;
+    }
+    //printf("buffer y: %d line: %d\n",y1,i);
+  }
+
+  epd_draw_image(area, buffer, mode);
+}
+```
+
+Check the demo over here to see a bouncing ball example:
+
+https://github.com/martinberlin/cale-idf/blob/feature/27-i2s-data-bus/main/demos/demo-epaper-parallel-partial.cpp
+
+Note: Doing it this way is over engineered if you want to print just a small ball. In that case it will be better to draw the ball itself in a small buffer. But for bigger sections where speed in not crucial, this can work well, and you can use the full inherited Adafruit GFX geometric functions.
+
