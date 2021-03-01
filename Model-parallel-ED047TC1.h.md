@@ -144,3 +144,12 @@ void app_main(void) {
 There is an **sdkconfig** ready with the correct settings to flash the epaper ESP32 in the config-examples directory:
 
     cale-idf$ cp config-examples/ttgo-EPD47-touch sdkconfig
+
+### Touch demos
+
+They are located on **main/demos/parallel/** you can select between: 
+
+1. demo-touch-parallel: Draw example with rotation aware touch
+2. demo-touch-keyboard: Keyboard example
+
+Next step would be to adapt [LittlevGL or μGFX](https://www.espressif.com/en/news/ESP32_Modules_Now_Support_LittlevGL_and_%CE%BCGFX) and make it work on epaper just for basic button widgets using partial refresh.
