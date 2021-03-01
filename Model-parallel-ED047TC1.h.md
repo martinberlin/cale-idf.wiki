@@ -122,10 +122,9 @@ void touchEvent(TPoint p, TEvent e)
 
 void app_main(void) {
    display.init(true);
-   // displayRotation includes both epaper + touch rotation. Do not use rotation from Adafruit GFX when using touch!
+   // Includes both epaper + touch rotation. Do not use rotation from Adafruit GFX when using touch!
    display.displayRotation(0);
 
-   display.setRot
    display.setCursor(50,100);
    display.println("Try to tap the screen!");
    display.update();
