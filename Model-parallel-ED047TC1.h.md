@@ -10,6 +10,9 @@
 Touch is being implemented in branch: [feature/34-touch](https://github.com/martinberlin/cale-idf/tree/feature/34-touch)
 Still some edges to clean up. Specially Tapping since we have no documented events or tech specs of this controller. How it is now a Tap in the screen will be transmitted as multiple presses. 
 
+**NEWS:** Touch class is called L58Touch and passed first round of tests. It's now merged also in branch: refactor/oop
+It implements a virtual "tapping detection" since we still could not read proper touch events but is at least usable to press buttons. Enable the **demos/parallel/demo-touch-keyboard.cpp** in CMakeLists to see it in action.
+
 This super fast parallel epaper was sent to our studio by [LILYGO](http://www.lilygo.cn/products.aspx?TypeId=50031&fid=t3:50031:3).
 The implementation is done using as a base [EPDiy component](https://github.com/martinberlin/cale-idf/wiki/Parallel-epapers-driven-by-Epdiy-with-I2S-Data-bus).
 
