@@ -107,7 +107,7 @@ To test the class for this epaper and insert touch capabilities, instantiate it 
 // This is the I2C component to read touch with I2C: 
 #include "L58Touch.h"
 
-// INTGPIO is touch interrupt, goes HI when it detects a touch, so coordinates can be read using I2C
+// TOUCH_INT is touch interrupt, goes HI when it detects a touch, so coordinates can be read using I2C
 L58Touch ts(CONFIG_TOUCH_INT);
 #include "parallel/ED047TC1touch.h"
 Ed047TC1t display(ts);
