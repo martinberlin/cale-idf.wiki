@@ -82,7 +82,7 @@ void Ed047TC1::updateWindow(uint16_t x, uint16_t y, uint16_t w, uint16_t h, enum
 }
 ```
 
-Check the demo over here to see a bouncing ball example:
+Check the demo over here to see a [bouncing ball example](https://twitter.com/martinfasani/status/1359393297651884033):
 
 https://github.com/martinberlin/cale-idf/blob/feature/27-i2s-data-bus/main/demos/demo-epaper-parallel-partial.cpp
 
@@ -98,3 +98,46 @@ We started the implementation based on Lilygo example but is still very raw due 
 Proof of concept video here in Twitter:
 https://twitter.com/martinfasani/status/1366074023176765442
 
+To test the class for this epaper and insert touch capabilities, instantiate it like this:
+
+
+```c++
+// Run idf.py menuconfig-> Component Config -> E-Paper driver and select:
+// Display type: LILIGO 4.7 ED047TC1 | Board: LILIGO T5-4.7 Epaper (enable PSRAM!)
+// menuconfig-> Touch configuration -> 15 SDA, 14 SDL, 13 Touch interrupt (INT)
+// This is the I2C component to read touch with I2C: 
+#include "L58Touch.h"
+
+// INTGPIO is touch interrupt, goes HI when it detects a touch, so coordinates can be read using I2C
+L58Touch ts(CONFIG_TOUCH_INT);
+#include "parallel/ED047TC1touch.h"
+Ed047TC1t display(ts);
+uint16_t t_counter = 0;
+
+void touchEvent(TPoint p, TEvent e)
+{
+    ++t_counter; // Touch triggered, print the coordinates:
+    printf("X: %d Y: %d count:%d\n", p.x, p.y, t_counter);
+}
+
+void app_main(void) {
+   display.init(true);
+   // displayRotation includes both epaper + touch rotation. Do not use rotation from Adafruit GFX when using touch!
+   display.displayRotation(0);
+
+   display.setRot
+   display.setCursor(50,100);
+   display.println("Try to tap the screen!");
+   display.update();
+
+   // Register the callback function that will receive the touch events
+   display.registerTouchHandler(touchEvent);
+
+   // The ESP-IDF way to do what in arduino-esp32 is loop() function
+   for (;;) {
+     display.touchLoop();
+   }
+
+}
+
+```
