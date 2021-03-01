@@ -137,5 +137,8 @@ void app_main(void) {
    }
 
 }
-
 ```
+
+There is an **sdkconfig** ready with the correct settings to flash the epaper ESP32 in the config-examples directory:
+
+    cale-idf$ cp config-examples/ttgo-EPD47-touch sdkconfig
