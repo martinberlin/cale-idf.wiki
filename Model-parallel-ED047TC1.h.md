@@ -92,7 +92,7 @@ Note: Doing it this way is over engineered if you want to print just a small bal
 There is no documentation available about the I2C touch controller. This makes it not a good candidate at this time to use it in an UX firmware. Only name we found in the [Aliexpress product page](https://www.aliexpress.com/item/1005002006389042.html) is: 
 Touch chip: L58 - Support multi-touch
 
-We started the implementation based on Lilygo example but is still very raw due to the lack of documentation. To make a good touch implementation we need to know what events are send. It’s not about simply to read X and Y coordinates.
+We started the implementation based on Lilygo example but is still very raw due to the lack of documentation. To make a good touch implementation we need to know what events are send. It’s not about simply to read X and Y coordinates. Lewis from Lilygo posted a [L58 PDF](https://github.com/Xinyuan-LilyGO/LilyGo-EPD47/files/6059098/L58.V1.0.pdf) but is in chinese and does not seem to have an "Events table". We need to research more and sniff all what is coming per I2C, it would really surprise me that this is a mobile touch overlay, and has no events. Will update this when I get more useful information.
 
 Proof of concept video here in Twitter:
 https://twitter.com/martinfasani/status/1366074023176765442
