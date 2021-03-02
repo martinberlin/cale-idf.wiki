@@ -2,9 +2,9 @@
 
 **E-paper component driver for the ESP-IDF v4.3 framework and compatible with ESP32 / ESP32S2**
 
-**[CalEPD](https://github.com/martinberlin/CalEPD) is the name of the epaper component and has it's own repository. This component supports more than 12 epapers, both monochrome and color versions, and PlasticLogic models with 4 grays support. It also the only known ESP-IDF component that supports big multi-SPI epapers like [Waveshare/Goodisplay 12.48 inches](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h) and [touch panel interfaces](https://github.com/martinberlin/cale-idf/wiki/Model-gdew027w3T.h-(Touch)).**
+**[CalEPD](https://github.com/martinberlin/CalEPD) is the name of the epaper component and has it's own repository. This component supports more than 22 epaper models, both monochrome and color versions, including well known Goodisplay/Waveshare brands. Also PlasticLogic, a german innovative epaper manufacturer, models with 4 grays support and partial update. It is also the only known **ESP-IDF component that supports big multi-SPI epapers** like [Waveshare/Goodisplay 12.48 inches](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h) and [touch panel interfaces](https://github.com/martinberlin/cale-idf/wiki/Model-gdew027w3T.h-(Touch)).** including FocalTech and another touch chip controller called L58 (Lilygo T5S EPD47).
 
-Requirements:
+### Requirements:
 
  - ESP-IDF v4.3 or higher.
  - ESP32 test boards. For bigger Epapers like 12.48 inches a WROOVER-B with PSRAM
@@ -17,6 +17,10 @@ It's open for collaboration so feel free to add Issues and suggest a push reques
 
 **Martin Fasani**, C++ programming      
 **Carlos Fasani**, electronics, testing and SPI optimization
+
+There are external collaborators and people that have contributed with testing or adding new models and they are proudly referenced on the models they added. We try to add a new page documenting each model behaviour, statistics like how long it takes to receive the pixel buffer (Before and after optimization).
+We would like to be a good alternative to GxEPD for those that use Espressif IDF framework. We owe credit for many color functions and understanding how the buffer of many epapers work to Jean-Marc, so credits for being the first doing a library that supports so many models.
+We aim to make the SPI communication as fast as possible by sending whole X lines on every Chip select toogle. Other libraries do that byte per byte toggling the CS Gpio everytime. Check our statistics to see how faster it is optimizing this. Faster means better response rates but also means less time on if you just refresh and go to deepsleep.
 
 ## Latest news
 
