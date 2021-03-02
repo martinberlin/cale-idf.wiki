@@ -20,7 +20,7 @@ It's open for collaboration so feel free to add Issues and suggest a push reques
 
 There are external collaborators and people that have contributed with testing or adding new models and they are proudly referenced on the models they added. We try to add a new page documenting each model behaviour, statistics like how long it takes to receive the pixel buffer (Before and after optimization).
 We would like to be a good alternative to GxEPD for those that use Espressif IDF framework. We owe credit for many color functions and understanding how the buffer of many epapers work to Jean-Marc, so credits for being the first doing a library that supports so many models.
-We aim to make the [SPI communication as fast as possible](https://github.com/martinberlin/cale-idf/wiki/About-SPI-optimization) by sending whole X lines on every Chip select toogle. Other libraries do that byte per byte toggling the CS Gpio everytime. Check our statistics to see how faster it is optimizing this. Faster means better response rates but also means less time on if you just refresh and go to deepsleep.
+We aim to make the [SPI communication as fast as possible](https://github.com/martinberlin/cale-idf/wiki/About-SPI-optimization) by sending whole X lines on every Chip select toogle. Other libraries do that byte per byte toggling the CS Gpio everytime. Check our statistics to see how faster it is optimizing this. Faster means better response rates but also means less battery consumption if you just refresh and go to deepsleep.
 
 ## Latest news
 
