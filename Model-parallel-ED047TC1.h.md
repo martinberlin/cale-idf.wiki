@@ -98,6 +98,10 @@ We started the implementation based on Lilygo example but is still very raw due 
 
 **Warning:** If you assemble the touch take great are when connecting the small flat cable. The connector in the Lilygo PCB is not meant to open and close many times. I got one broken just by trying to get it inside the 3D printed housing.
 
+#### Touch V2 will come after one month
+
+My Tap simulation works quite good and is enough to make buttons and alike. When it's fully working with last information that [Lilygo sent me](https://github.com/martinberlin/cale-idf/issues/34#issuecomment-788676858) I will try to add Gestures, such as "Drag start", "Drag end", "Zoom in"/out etc. and of course real Tap detection, that is when pressDown and liftUp are less than aprox 200/300 millis.
+
 Proof of concept video here in Twitter:
 https://twitter.com/martinfasani/status/1366074023176765442
 
