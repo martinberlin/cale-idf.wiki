@@ -38,7 +38,8 @@ That way it can be used for another projects as a submodule.
 
 ### CalEPD requires
 
-[Adafruit GFX](https://github.com/martinberlin/Adafruit-GFX-Library-ESP-IDF) as a component.
+[Adafruit GFX](https://github.com/martinberlin/Adafruit-GFX-Library-ESP-IDF) as a **required component**.
+[FT6X36-IDF](https://github.com/martinberlin/FT6X36-IDF) as an optional component only if you use Touch (FocalTech and L58 are the only 2 controllers supported)
 
 ### Development is still in course
 
