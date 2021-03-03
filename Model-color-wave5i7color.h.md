@@ -5,7 +5,7 @@
 * <b>Important before buying:</b> This epaper colors are very washed out if it's used in a low temperature environment. It should be only used in places that have warm temperatures (18°C and above)
 * Refresh time: 14 seconds
 * Partial update: Not supported as in most of the color epapers.
-* Development branch: **[feature/29-wave7color](https://github.com/martinberlin/cale-idf/tree/feature/29-wave7color)** (status: In development, merged in master & refactor/oop) / Issue: [29](https://github.com/martinberlin/cale-idf/issues/29)
+* Development status: Merged in master & refactor/oop / Issue: [29](https://github.com/martinberlin/cale-idf/issues/29)
 
 ![IMG_20210130_174355_8469](https://user-images.githubusercontent.com/2692928/106363485-23c73980-6329-11eb-8b3a-e2a07a77f9de.JPG)
 
