@@ -90,7 +90,7 @@ The ideal way to link this is just to add it as a submodule in the **components*
 
 ### Where to buy the hardware
 
-[LILYGO Aliexpres store: epapers section](https://lilygo.aliexpress.com/store/group/TTGO-E-Paper-Display/2090076_513596996.html?spm=2114.12010612.pcShopHead_11037743.1_0_2&spm=a2g0o.store_home.hotSpots_237780704.0)
+[LILYGO Aliexpress store: epapers section](https://lilygo.aliexpress.com/store/group/TTGO-E-Paper-Display/2090076_513596996.html?spm=2114.12010612.pcShopHead_11037743.1_0_2&spm=a2g0o.store_home.hotSpots_237780704.0)
 
 T5-4.7 inch E-paper ESP32 V3 version 16MB FLASH 8MB PSRAM  | 22€ (Price lookup at the time of writing this)
 Related product:
