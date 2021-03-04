@@ -1,6 +1,6 @@
 * Size: 640 * 400 4.01"  Black/Red/Yellow/Blue/Green/Orange (7 colors)
 * Controller: [SPD1656](https://www.waveshare.com/w/upload/b/bf/SPD1656_1.1.pdf)
-* Status: Implemented in branch **feature/29-wave7color** (Not yet properly tested)
+* Status: Implemented, tested and merged in master
 * [Product page](https://www.waveshare.com/4.01inch-e-paper-hat-f.htm)
 * <b>Important before buying:</b> This epaper colors are very washed out if it's used in a low temperature environment. It should be only used in places that have warm temperatures (18°C and above)
 * Refresh time: 12 seconds
