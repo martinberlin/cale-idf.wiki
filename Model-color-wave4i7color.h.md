@@ -59,7 +59,7 @@ Yellow 	0b0101 	0x5
 Orange 	0b0110 	0x6
 ```
 
-**Example 2 bytes of color**
+**Example 2 bytes: 4 color pixels**
 
 ```
 Data 	0 0 1 0 | 0 1 0 1   0 1 0 0 | 0 1 1 0 				
