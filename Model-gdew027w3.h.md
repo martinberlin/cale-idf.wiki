@@ -20,7 +20,7 @@ Being tested in branch: **refactor/oop**
 
 ### Aditional information about 2.7 inch for models with touch display
 
-RES in the SPI interface should be switched to 3 Ohm for this panel.
-[SPI interface with touch specifications](http://www.e-paper-display.com/DESPI-V3.0%20Specification288f.pdf?method=picker&flag=all&id=16d1f900-f95a-4fe3-afc4-f0e67dc5301b&fileId=850&v=1.zip)
+One option is to use the DESPI-V3 small PCB adapter from Goodisplay. But be aware that is only for touch or for SPI. Not for both!
+[SPI interface with touch specifications](http://www.e-paper-display.com/DESPI-V3.0%20Specification288f.pdf?method=picker&flag=all&id=16d1f900-f95a-4fe3-afc4-f0e67dc5301b&fileId=850&v=1.zip) A better option is just to get a 6 wire FPC adapter to pins and wire it yourself.
 
 If you want to use the touch function please check the [2.7 Touch version](https://github.com/martinberlin/cale-idf/wiki/Model-gdew027w3T.h-(Touch))
