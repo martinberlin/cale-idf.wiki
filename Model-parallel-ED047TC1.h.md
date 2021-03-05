@@ -9,6 +9,8 @@
 * Touch interface is still in development ([Reference from Lilygo demo here](https://github.com/Xinyuan-LilyGO/LilyGo-EPD47/blob/master/examples/touchtest/touchtest.ino))
 Touch is being implemented in branch: [feature/34-touch](https://github.com/martinberlin/cale-idf/tree/feature/34-touch)
 
+The idea to support this displays is documented in the [WiKi section "Parallel epapers driven by EPDiy"](https://github.com/martinberlin/cale-idf/wiki/Parallel-epapers-driven-by-Epdiy-with-I2S-Data-bus)
+
 **NEWS:** Touch class is called L58Touch and passed first round of tests. It's now merged also in branch: refactor/oop
 It implements a virtual "tapping detection" since we still could not read proper touch events but is at least usable to press buttons. Enable the **demos/parallel/demo-touch-keyboard.cpp** in CMakeLists to see it in action.
 
