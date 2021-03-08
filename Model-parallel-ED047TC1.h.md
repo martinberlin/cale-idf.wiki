@@ -87,7 +87,8 @@ Warning: If he X or Width is impair sometimes crash and I don't really know why.
 
 Check the demo over here to see a [bouncing ball example](https://twitter.com/martinfasani/status/1359393297651884033):
 
-https://github.com/martinberlin/cale-idf/blob/feature/27-i2s-data-bus/main/demos/demo-epaper-parallel-partial.cpp
+https://github.com/martinberlin/cale-idf/tree/refactor/oop/main/demos/parallel - 
+demo-epaper-parallel-partial.cpp
 
 Note: Doing it this way is over engineered if you want to print just a small ball. In that case it will be better to draw the ball itself in a small buffer. But for bigger sections where speed in not crucial, this can work well, and you can use the full inherited Adafruit GFX geometric functions.
 
