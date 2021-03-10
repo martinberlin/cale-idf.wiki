@@ -7,6 +7,17 @@
 
 ![gdew075HD](https://user-images.githubusercontent.com/2692928/110679768-221a4c80-81d8-11eb-907d-8f1a485b3929.jpeg)
 
+### Buffer size and statistics
+
+```
+Sending a 58080 bytes buffer via SPI
+
+STATS (ms)
+572 _wakeUp settings+send Buffer
+2201 update 
+2774 total time in millis
+```
+
 ### Comments
 
 Tracked in [Issue 35](https://github.com/martinberlin/cale-idf/issues/35) this epaper took some trial and error to get it running since the Waveshare demo file did not have the right SPI commands.
