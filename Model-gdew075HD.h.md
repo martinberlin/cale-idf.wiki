@@ -24,3 +24,7 @@ STATS (ms)
 
 Tracked in [Issue 35](https://github.com/martinberlin/cale-idf/issues/35) this epaper took some trial and error to get it running since the Waveshare demo file did not have the right SPI commands.
 Only the black version is implemented but it won’t be hard to get the red/black working. It has a very nice resolution, costs almost the same as the V2 version 800*480, having 10% more resolution. Fonts render very nice using Adafruit GFX and our class.
+
+### How the pixel buffer looks in this display
+
+![Epaper buffer](https://user-images.githubusercontent.com/2692928/110684093-05344800-81dd-11eb-88e5-9524d8b96c22.png)
