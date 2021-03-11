@@ -27,3 +27,27 @@ Only the black version is implemented but it won’t be hard to get the red/blac
 ### How the pixel buffer looks in this display
 
 ![Epaper buffer](https://user-images.githubusercontent.com/2692928/110684093-05344800-81dd-11eb-88e5-9524d8b96c22.png)
+
+### Implementation test
+
+```c
+#include <gdew075HD.h>
+EpdSpi io;
+Gdew075HD display(io);
+
+extern "C" {
+    void app_main();
+}
+
+void app_main(void)
+{
+   display.init(true);     // Activate debug
+   display.setRotation(0); // Optionally change rotation
+
+   // Write something
+   display.setCursor(10,100);
+   display.println("CalEPD the epaper component you can trust");
+
+   // Type display.* to discover more of the inherited GFX functions fillCircle, fillTriangle, etc
+}
+```
