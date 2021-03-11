@@ -64,8 +64,9 @@ void app_main(void)
 
    // Draw some text using Ubuntu Font
    display.setCursor(30,200);
-   display.setFont(&Ubuntu_M36pt7b);
+   display.setFont(&Ubuntu_M24pt8b);
    display.println("Hello world");
+   display.update();
 }
 
 ```
