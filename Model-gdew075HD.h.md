@@ -2,8 +2,7 @@
 * Manufacturer: Waveshare
 * Inches: 7.5
 * Controller: Unknown
-* [SPI commands PDF](https://www.waveshare.com/w/upload/2/27/7inch_HD_e-Paper_Specification.pdf)
-* [Driver board schematic](https://www.waveshare.com/w/upload/8/87/E-Paper-Driver-HAT-Schematic.pdf)
+* [Specifications and SPI commands Reference (pdf)](https://www.waveshare.com/w/upload/2/27/7inch_HD_e-Paper_Specification.pdf)
 * Partial update: Not implemented (we didn’t see any example)
 * Status: **Implemented and tested**
 
