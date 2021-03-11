@@ -25,5 +25,5 @@ After sending full X line buffers in a single SPI transaction
 4255 total time in millis
 ```
 
-Note: Working. Still some strange effect on the right of the epaper, yellow is kind of desbording from the edge, strange effect. Other than that seems to be working correctly.
+Note: Working. Still some strange effect on the right of the epaper, yellow is kind of desbording from the edge, like if had too much yellow ink. Other than that seems to be working correctly.
 [Proof of concept video](https://twitter.com/martinfasani/status/1299963031305236481)
