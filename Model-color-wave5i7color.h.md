@@ -7,7 +7,7 @@
 * Partial update: Not supported as in most of the color epapers.
 * Development status: Merged in master & refactor/oop / Issue: [29](https://github.com/martinberlin/cale-idf/issues/29)
 
-![IMG_20210130_174355_8469](https://user-images.githubusercontent.com/2692928/106363485-23c73980-6329-11eb-8b3a-e2a07a77f9de.JPG)
+![5.65 inches 7 Color epaper from Waveshare wave5i7color](https://user-images.githubusercontent.com/2692928/106363485-23c73980-6329-11eb-8b3a-e2a07a77f9de.JPG)
 
 NEWS: Class for the [4.01 inches 7 color epaper with the same SPD1656 controller](https://github.com/martinberlin/cale-idf/wiki/Model-color-wave5i7color.h) is also completed and merged in latest release.
 
