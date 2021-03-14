@@ -55,7 +55,8 @@ Run:
 
 **idf.py menuconfig**
 
-In CALE configuration make sure to add your WIFI name and password so the ESP32 can connect to your network and the URL of a valid BMP file of 4 bits depth. If you create an account in [Cale.es](https://cale.es) you can simply use a **Content->Image gallery** element and add it as a content partial to your screen.
+First of all check in **Display configuration** to enter your SPI pin configuration with the GPIOs you use to communicate with the eink.
+In **CALE configuration** make sure to add your WIFI name and password so the ESP32 can connect to your network and the URL of a valid BMP file of 4 bits depth. If you create an account in [Cale.es](https://cale.es) you can simply use a **Content->Image gallery** element and add it as a content partial to your screen.
 After uploading the Firmware with:
 
 **idf.py flash monitor**
