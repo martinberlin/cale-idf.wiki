@@ -5,6 +5,7 @@
 * <b>Important before buying:</b> This epaper colors are very washed out if it's used in a low temperature environment. It should be only used in places that have warm temperatures (18°C and above)
 * Refresh time: 12 seconds
 * For the same technology bigger 5.65 inches check the [Wave517color class](https://github.com/martinberlin/cale-idf/wiki/Model-color-wave5i7color.h)
+* [Render a color photo in this eink display](https://github.com/martinberlin/cale-idf/wiki/Model-color-wave5i7color.h#rendering-a-4-bit-per-pixel-bitmap)
 
 ![4 01inch-e-Paper-HAT](https://user-images.githubusercontent.com/2692928/108618834-9061bf80-7421-11eb-9d15-8520fff757b2.jpg)
 
