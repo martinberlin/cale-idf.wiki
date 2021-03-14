@@ -38,6 +38,35 @@ void app_main(void)
 }
 ```
 
+## Rendering a 4 bit per pixel Bitmap
+
+Uncomment the right SRC file in CMakeLists.txt 
+
+```
+idf_component_register(
+    # CALE official ESP-IDF Firmware 
+    #SRCS "cale.cpp"
+    SRCS "cale-7-color.cpp"
+)
+```
+
+In the cale-7-color.cpp make sure to use the right Wave5i7Color class for this epaper.
+Run:
+
+**idf.py menuconfig**
+
+In CALE configuration make sure to add your WIFI name and password so the ESP32 can connect to your network and the URL of a valid BMP file of 4 bits depth. If you create an account in [Cale.es](https://cale.es) you can simply use a **Content->Image gallery** element and add it as a content partial to your screen.
+After uploading the Firmware with:
+
+**idf.py flash monitor**
+
+If everything is rightly configured your ESP32 controller will connect and download an image to render it in your eink display:
+
+[!CALE image](http://img.cale.es/bmp/fasani/603fcbb59bff8)
+
+Note that 4 bits per pixel can have up to 16 colors and the epaper only has 8. So of course is not photo quality and the best settings we found to simulate more colors is to use as Screen render options:
+Dithering active -> 2x2 or 3x3 ordered dither
+
 ## Colors definition
 
 ```
