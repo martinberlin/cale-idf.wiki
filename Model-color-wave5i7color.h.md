@@ -66,7 +66,10 @@ If everything is rightly configured your ESP32 controller will connect and downl
 ![CALE image](http://img.cale.es/bmp/fasani/603fcbb59bff8)
 
 Note that 4 bits per pixel can have up to 16 colors and the epaper only has 8. So of course is not photo quality and the best settings we found to simulate more colors is to use as Screen render options:
-Dithering active -> 2x2 or 3x3 ordered dither
+
+**Dithering active:** 2x2 or 3x3 ordered dither  **Bitsdepth:** 24
+
+Image is rendered first in 24 bpp but the dithering filter is converting it to 4 bitsdepth giving 16 colors output as you can see in the example image above.
 
 ## Colors definition
 
