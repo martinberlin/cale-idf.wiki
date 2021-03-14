@@ -80,6 +80,9 @@ Image is rendered first in 24 bpp but the dithering filter is converting it to 4
 #define EPD_BLUE      0x001F //   0,   0, 255
 #define EPD_GREEN     0x07E0 //   0, 255,   0
 #define EPD_ORANGE    0xFD20 // 255, 165,   0
+
+// Non-official extra color (Light purple)
+#define EPD_PURPLE    0x41E8 //  67,  61,  68
 ```
 
 Is important to understand that [Adafruit GFX uses 16 bit colors](https://learn.adafruit.com/adafruit-gfx-graphics-library/coordinate-system-and-units):
@@ -164,8 +167,8 @@ Initialization commands from the manufacturer (Extracted from File: epd5in65f.cp
 
 The known workaround, but away from ideal solution, just print a full white screen and refresh before printing your own image. It will make everything 12 seconds slower, but is the only way I found so far, to avoid seeing the last image ghost on a newly printed image.
 
-## Update
+## Updates
 
-My last comment proved to be wrong. The [intensity color problem](https://twitter.com/martinfasani/status/1356268514559090688) was because of the ambient temperature. If you want to reproduce this, you just need to leave your epaper in the fridge for 20 minutes, and then you will experience the same. So it needs to be placed in a warm ambient to work properly. 
+The [intensity color problem](https://twitter.com/martinfasani/status/1356268514559090688) is because of the ambient temperature. If you want to reproduce this, you just need to leave your epaper in the fridge for 20 minutes, and then you will experience the same. So it needs to be placed in a warm ambient to work properly. 
 I wanted to thank Waveshare for giving me the opportunity to test the [4.01 inches version of the 7 color epaper](https://github.com/martinberlin/cale-idf/wiki/Model-color-wave5i7color.h)
 I like the smaller better than the bigger version and it's compact with a similar resolution and in my experience the colors looked a bit more intense. 
