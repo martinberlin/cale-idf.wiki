@@ -12,8 +12,6 @@ A part of the Firmware that works in C he also made the BOM design/PCB to drive 
 The interesting thing, is that this epaper data protocol, is at least 8 times faster than SPI. Over SPI protocol bits travel by only one cable (3 Pins SPI) but here we have a whole byte, 8 bits, send on each clock tick. 
 The EPDiy driver board targets multiple E-Paper displays. As the driving method for all matrix-based E-ink displays seems to be more or less the same, only the right connector and timings are needed. The EPDiy PCB v4 features a 33pin and a 39pin connector, which allow to drive the following display types: ED097OC4, ED060SC4, ED097TC2. With the upcoming revision v5, even more display types will be supported! For more details please check the supported epapers on [@vroland repository](https://github.com/vroland/epdiy).
 
-17.03.2021 UPDATE: https://github.com/vroland/epdiy/search?q=GFXglyph Valentin has informed me that this is already addressed. Now this structs have been renamed to **EpdGlyph** so it will be possible to use this component as a git submodule instead of copying it in the Repository.
- 
 ## Integrating this on Cale-idf
 
 My first impulse on integrating this went bad. I tried to encapsulate all in [C++ object oriented classes](https://github.com/martinberlin/cpp-utils/tree/master/epdiy_oop_discarded). It turns out that after reviewing the architecture it's not an easy task. Epdiy is exceptionally nicely built, using 2 "data sinks" that are looping in the background, and are triggered by DMA semaphores from the draw functions. This was not going to be easy to encapsulate. As a second reason to look in another direction is that Valentin is adding more models every month, since it turns out that the controllers driving this, are relatively similar compared to their SPI counterparts (That need specific wakeUp commands). So after loosing two days and giving it a second though decided to go another way.
@@ -83,9 +81,10 @@ This collades with Adafruit own names. So for development purpouses I renamed th
 GFXglyphDiy
 GFXfontDiy
 
-It's not the most charming idea since that forces me to have a copy of the library that is exactly what I want to avoid doing. When it's fully implemented maybe the best road to take will be just to rename Adafruit GFX, or better, to let it live "as is" and make an install_epdiy.sh shell script that will rename this automatically after adding the repository with git submodules.
+It's not the most charming idea since that forces me to have a copy of the library that is exactly what I want to avoid doing. When it's fully implemented maybe the best road to take will be just to rename Adafruit GFX, or better, to let it live "as is" and make an install_epdiy.sh shell script that will rename this automatically after adding the repository with git submodule. The ideal way to link this is just to add it as a submodule in the **components** directory.
 
-The ideal way to link this is just to add it as a submodule in the **components** directory.
+
+>17.03.2021 UPDATE: https://github.com/vroland/epdiy/search?q=GFXglyph Valentin has informed me that this is already addressed. Now this structs have been renamed to **EpdGlyph** so it will be possible to use this component as a git submodule instead of copying it in the Repository.
 
 ### Proof of concept
 
