@@ -4,6 +4,7 @@
 * Partial update: Working - But needs more testing and makes ghosts in second update (Don't use till is fixed)
 * Touch: For this epaper size there is a [touch panel from Good Display](https://www.good-display.com/product/1.54-inch-touch-screen,-for-1.54-inch-e-paper-display-258.html)
 * Similar model to [gdeh0154d67](https://github.com/martinberlin/cale-idf/wiki/Model-gdeh0154d67.h) (d67 is newer and with SSD1681 controller)
+* For the [Heltec automation model include heltec0151.h](https://github.com/martinberlin/cale-idf/blob/master/components/CalEPD/include/heltec0151.h)
 
 ### More information
 
