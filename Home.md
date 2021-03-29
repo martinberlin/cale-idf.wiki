@@ -6,12 +6,13 @@
 
 ### Requirements:
 
- - ESP-IDF v4.3 or higher.
+ - ESP-IDF v4.3 or higher. Tested with 4.2-dev and 4.4 (master branch)
  - ESP32 test boards. For bigger Epapers like 12.48 inches a WROOVER-B with PSRAM
  - Epapers, SPI adapters, and some patience to connect this elements together
 
 We are planning to add gray support for other einks but there are also DRAM memory restrictions so many will require an ESP32 with PSRAM capabilities for grayscale support.
 It's open for collaboration so feel free to add Issues and suggest a push request in case you want to make a correction or add a new model that we don't have. We will only add models that we have in our workbench, so if you really need to add a new epaper, you need to add it yourself or send to me the epaper and the SPI interface. Please open an Issue so we can track the implementation and testing of new models.
+In the last version also 2 parallel epapers are supported: Lilygo EPD47 and the 6 inches models listed on [EPDiy component](https://github.com/vroland/epdiy). We do not have a parallel library ourselves, we hook EPDiy using C++ wrappers so you can treat this einks the same way as the others. 
 
 ## Team
 
@@ -19,7 +20,7 @@ It's open for collaboration so feel free to add Issues and suggest a push reques
 **Carlos Fasani**, electronics, testing and SPI optimization
 
 There are external collaborators and people that have contributed with testing or adding new models and they are proudly referenced on the models they added. We try to add a new page documenting each model behaviour, statistics like how long it takes to receive the pixel buffer (Before and after optimization).
-We would like to be a good alternative to GxEPD for those that use Espressif IDF framework. We owe credit for many color functions and understanding how the buffer of many epapers work to Jean-Marc, so credits for being the first doing a library that supports so many models.
+We would like to be a good alternative to GxEPD for those that use Espressif IDF framework. We owe credit for many color functions and understanding how the buffer of many epapers work to Jean-Marc, so all my respect for him being the first doing a library that supports so many models and has nicely color conversion functions that work very well.
 We aim to make the [SPI communication as fast as possible](https://github.com/martinberlin/cale-idf/wiki/About-SPI-optimization) by sending whole X lines on every Chip select toogle. Other libraries do that byte per byte toggling the CS Gpio everytime. Check our statistics to see how faster it is optimizing this. Faster means better response rates but also means less battery consumption if you just refresh and go to deepsleep.
 
 ## Latest news
@@ -41,6 +42,8 @@ That way it can be used for another projects as a submodule.
 [Adafruit GFX](https://github.com/martinberlin/Adafruit-GFX-Library-ESP-IDF) as a **required component**
 
 [FT6X36-IDF](https://github.com/martinberlin/FT6X36-IDF) as an optional component only if you use Touch (FocalTech and L58 are the only 2 controllers supported)
+
+[EPDiy component](https://github.com/vroland/epdiy) optionally if you use the supported parallel epapers. The directory **epd_driver** should be copied in the components folder such as you can see in this repository.
 
 ### Development is still in course
 
