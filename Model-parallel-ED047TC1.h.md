@@ -5,7 +5,6 @@
 * Status: Implemented and merged in master (Check note below about partial update)
 * Refresh time: 600 milliseconds
 * Communication protocol: Parallel with 8 data lines
-* Partial update is still being tested and only added in **feature/34-touch** branch
 * Touch interface is still in development ([Reference from Lilygo demo here](https://github.com/Xinyuan-LilyGO/LilyGo-EPD47/blob/master/examples/touchtest/touchtest.ino))
 Touch is being implemented in branch: [feature/34-touch](https://github.com/martinberlin/cale-idf/tree/feature/34-touch)
 
