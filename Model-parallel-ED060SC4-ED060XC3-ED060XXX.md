@@ -10,5 +10,5 @@
 
 ## Requirements:
 
-EPDiy in the components folder
-One of the [EPDiy PCBs or similar clone](https://hackaday.io/project/168193-epdiy-976-e-paper-controller) to connect the epaper display. 
+* EPDiy in the components folder
+* One of the [EPDiy PCBs or similar clone](https://hackaday.io/project/168193-epdiy-976-e-paper-controller) to connect the epaper display (Check the right part of the picture)
