@@ -1,4 +1,4 @@
-The touch component is not fully implemented so this Wiki entry will be kind of a Backlog behind the thinking process that may help others to understand how touch is implemented.
+The touch component for FocalTech is fully implemented so this Wiki entry will be kind of a Backlog behind the thinking process that may help others to understand how touch is done.
 
 * Branch: **feature/17-touch**  [Issue 17](https://github.com/martinberlin/cale-idf/issues/17)
 * Epaper model: Used on the [2.7 inches Goodisplay **gdew027w3T**](https://github.com/martinberlin/cale-idf/wiki/Model-gdew027w3T.h-(Touch)) (Check Wiki page for demos)
