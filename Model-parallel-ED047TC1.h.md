@@ -8,6 +8,20 @@
 * Touch interface is still in development ([Reference from Lilygo demo here](https://github.com/Xinyuan-LilyGO/LilyGo-EPD47/blob/master/examples/touchtest/touchtest.ino))
 Touch is being implemented in branch: [feature/34-touch](https://github.com/martinberlin/cale-idf/tree/feature/34-touch)
 
+Important: 
+EPDiy that is the component to control this epaper may be not enabled by default. Check the components/CalEPD/CMakeLists file and uncomment it so it's included on the build
+
+```
+idf_component_register(SRCS ${srcs}      
+                    REQUIRES "Adafruit-GFX"
+                    REQUIRES "FT6X36-IDF"
+                    # Only for parallel epapers:
+                    #REQUIRES "epd_driver"
+
+                    INCLUDE_DIRS "include"
+)
+```
+
 The idea to support this displays is documented in the [WiKi section "Parallel epapers driven by EPDiy"](https://github.com/martinberlin/cale-idf/wiki/Parallel-epapers-driven-by-Epdiy-with-I2S-Data-bus)
 
 **NEWS:** Touch class is called L58Touch and passed first round of tests. It's now merged also in branch: refactor/oop
