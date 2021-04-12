@@ -90,6 +90,21 @@ It's not the most charming idea since that forces me to have a copy of the libra
 
 [Flashing and rendering a Bitmap downloaded using ESP32 WiFi](https://twitter.com/martinfasani/status/1351855551534260225)
 
+### Build
+
+EPDiy that is the component to control this epaper may be not enabled by default. Check the components/CalEPD/CMakeLists file and uncomment it so it's included on the build
+
+```
+idf_component_register(SRCS ${srcs}      
+                    REQUIRES "Adafruit-GFX"
+                    REQUIRES "FT6X36-IDF"
+                    # Only for parallel epapers:
+                    #REQUIRES "epd_driver"
+
+                    INCLUDE_DIRS "include"
+)
+```
+
 ### Where to buy the hardware
 
 [LILYGO Aliexpress store: epapers section](https://lilygo.aliexpress.com/store/group/TTGO-E-Paper-Display/2090076_513596996.html?spm=2114.12010612.pcShopHead_11037743.1_0_2&spm=a2g0o.store_home.hotSpots_237780704.0)
