@@ -1,3 +1,20 @@
+#### April, 2021 till end of June 2021
+
+- [Experimenting with LVGL to design User interfaces on fast epapers](https://fasani.de/2021/07/02/lvgl-to-design-ux-interfaces-on-epaper)
+If this sparks your interest you can read more in my blog.
+Basically the idea is to use fast parallel epapers work always with partial refresh along with touch to make UX in epapers possible.
+- Researching in order to add Espressif Rainmaker as an alternative way to do WiFi provisioning. Our Bluetooth provisioning still works but it would be much nicer to have an official App, and that way we could ship our ready to use epapers with an QR code, that you can simply scan and sent your WiFi credentials from any connected device with the ESP-Rainmaker application.
+
+### March 2021
+
+- L58 touch controller of Lilygo EPD47 device added to our supported touch components
+
+### November / Dec 2020
+
+- Started to use [EPDiy library to control parallel epapers](https://github.com/vroland/epdiy) Lilygo contacted me to test one of their new EPD47 ESP32 4.7 parallel epapers. That was a great timing for me to try this since I was looking to make new stuff. 
+Drivers for this display are already added and need Epdiy as a component. Later in the beginning of 2021 I got involved with EPDiy to add software rotation to the component: https://github.com/martinberlin/epdiy-rotation
+This fork is not usable to have a clean EPDiy that you can use as an ESP-IDF component. It would be much better to use the original library but I still don't know how to tell IDF to use a certain directory when you add EPDiy as a git submodule. If someone knows please send me a message (Email is on my github profile or check my contact details in my blog **fasani.de**)
+
 #### October, 2020
 
 - [Touch integration with FT6X36 component](https://github.com/martinberlin/FT6X36-IDF) In this month we focused our development efforts in adding touch to 2.7 epaper from Good Display. This has enabled for the first time, to have an epaper IDF component, that support touch and enables making an [UX on epaper for ESP32](https://twitter.com/martinfasani/status/1313811924522536960).
