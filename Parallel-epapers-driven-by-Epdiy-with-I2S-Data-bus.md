@@ -12,6 +12,11 @@ A part of the Firmware that works in C he also made the BOM design/PCB to drive 
 The interesting thing, is that this epaper data protocol, is at least 8 times faster than SPI. Over SPI protocol bits travel by only one cable (3 Pins SPI) but here we have a whole byte, 8 bits, send on each clock tick. 
 The EPDiy driver board targets multiple E-Paper displays. As the driving method for all matrix-based E-ink displays seems to be more or less the same, only the right connector and timings are needed. The EPDiy PCB v4 features a 33pin and a 39pin connector, which allow to drive the following display types: ED097OC4, ED060SC4, ED097TC2. With the upcoming revision v5, even more display types will be supported! For more details please check the supported epapers on [@vroland repository](https://github.com/vroland/epdiy).
 
+## Board requirements
+
+ESP32 WROVER or similar with PSRAM (Not ESP32-S2 or C3 models)
+This is the reason the dependancy to this library is commented out in **refactor/oop** development Branch
+
 ## Integrating this on Cale-idf
 
 My first impulse on integrating this went bad. I tried to encapsulate all in [C++ object oriented classes](https://github.com/martinberlin/cpp-utils/tree/master/epdiy_oop_discarded). It turns out that after reviewing the architecture it's not an easy task. Epdiy is exceptionally nicely built, using 2 "data sinks" that are looping in the background, and are triggered by DMA semaphores from the draw functions. This was not going to be easy to encapsulate. As a second reason to look in another direction is that Valentin is adding more models every month, since it turns out that the controllers driving this, are relatively similar compared to their SPI counterparts (That need specific wakeUp commands). So after loosing two days and giving it a second though decided to go another way.
