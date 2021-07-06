@@ -15,7 +15,7 @@ The EPDiy driver board targets multiple E-Paper displays. As the driving method 
 ## Board requirements
 
 ESP32 WROVER or similar with PSRAM (Not ESP32-S2 or C3 models)
-This is the reason the dependancy to this library is commented out in **refactor/oop** development Branch
+This is the reason the dependancy to this library is commented out in **refactor/oop** development Branch. There is a condition in [a condition in components/epd_driver/CMakeLists.txt](https://github.com/martinberlin/cale-idf/blob/refactor/oop/components/epd_driver/CMakeLists.txt) that prevents this.
 
 ## Integrating this on Cale-idf
 
