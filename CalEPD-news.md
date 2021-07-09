@@ -1,3 +1,5 @@
+### CalEPD is the component that is provided as a lightweight epaper library after experimenting with each epaper model in Cale-idf
+
 #### April, 2021 till end of June 2021
 
 - [Experimenting with LVGL to design User interfaces on fast epapers](https://fasani.de/2021/07/02/lvgl-to-design-ux-interfaces-on-epaper)
