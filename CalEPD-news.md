@@ -14,9 +14,9 @@ Basically the idea is to use fast parallel epapers work always with partial refr
 
 ### November / Dec 2020
 
-- Started to use [EPDiy library to control parallel epapers](https://github.com/vroland/epdiy) Lilygo contacted me to test one of their new EPD47 ESP32 4.7 parallel epapers. That was a great timing for me to try this since I was looking to make new stuff. 
+- We started to use [EPDiy library to control parallel epapers](https://github.com/vroland/epdiy) after Valentin sent me one EPDiy v5 model that my father uses. It worked great with his ebook epaper of 6 inches. Then Lilygo contacted me to test one of their new EPD47 ESP32 4.7 epapers and I bought the touch overlay in Aliexpress. That was a great timing for me to try this since I was looking to make new stuff. 
 Drivers for this display are already added and need Epdiy as a component. Later in the beginning of 2021 I got involved with EPDiy to add software rotation to the component: https://github.com/martinberlin/epdiy-rotation
-This fork is not usable to have a clean EPDiy that you can use as an ESP-IDF component. It would be much better to use the original library but I still don't know how to tell IDF to use a certain directory when you add EPDiy as a git submodule. If someone knows please send me a message (Email is on my github profile or check my contact details in my blog **fasani.de**)
+This fork in master branch is also usable to have a clean EPDiy that you can use as an ESP-IDF component. It would be much better to use the original library but I still don't know how to tell IDF to use a certain directory when you add EPDiy as a git submodule. If someone knows please send me a message (Email is on my github profile or check my contact details in my blog **fasani.de**)
 
 #### October, 2020
 
