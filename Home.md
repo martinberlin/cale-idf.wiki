@@ -19,6 +19,7 @@ Following this two implementations you can add many other parallel einks. Or eve
 
 **Martin Fasani**, C++ programming      
 **Carlos Fasani**, electronics, testing and SPI optimization
+**[External contributors](https://github.com/martinberlin/cale-idf/graphs/contributors)**
 
 There are external collaborators and people that have contributed with testing or adding new models and they are proudly referenced on the models they added. We try to add a new page documenting each model behaviour, statistics like how long it takes to receive the pixel buffer (Before and after optimization).
 We would like to be a good alternative to GxEPD for those that use Espressif IDF framework. We owe credit for many color functions and understanding how the buffer of many epapers work to Jean-Marc, so all my respect for him being the first doing a library that supports so many models and has nicely color conversion functions that work very well.
