@@ -3,7 +3,7 @@
 - [Experimenting with LVGL to design User interfaces on fast epapers](https://fasani.de/2021/07/02/lvgl-to-design-ux-interfaces-on-epaper)
 If this sparks your interest you can read more in my blog.
 Basically the idea is to use fast parallel epapers work always with partial refresh along with touch to make UX in epapers possible.
-- Researching in order to add Espressif Rainmaker as an alternative way to do WiFi provisioning ([Issue #42](https://github.com/martinberlin/cale-idf/issues/42)). Our Bluetooth provisioning still works but it would be much nicer to have an official App, and that way we could ship our ready to use epapers with an QR code, that you can simply scan and sent your WiFi credentials from any connected device with the ESP-Rainmaker application.
+- Researching in order to add Espressif Rainmaker as an alternative way to do WiFi provisioning ([Issue #42](https://github.com/martinberlin/cale-idf/issues/42)). Our Bluetooth provisioning still works but it would be much nicer to have an official App, we could ship our ready to use epapers with an QR code, and you can simply scan and sent your WiFi credentials from any connected device with the ESP-Rainmaker application.
 - Using RainMaker introduces a new problem: It uses BLE libraries that use quite a lot of RAM. Then when we use an epaper>=5.3 inches (600 * 448 pixels) RainMaker won't find enough memory to finish the BLE WiFi provisioning. One alternative to that is to use [Vectors instead of static buffers](https://github.com/martinberlin/cale-idf/issues/43). 
 
 ### March 2021
