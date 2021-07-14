@@ -1,6 +1,6 @@
 Espressif has a new way to do the WiFi provisioning to your IoT devices that is documented in their Website https://rainmaker.espressif.com
 
-![CALE UX in RainMaker](https://pbs.twimg.com/media/E6QU8aoWEAIfRuk?format=jpg&name=medium)
+![CALE UX in RainMaker](https://pbs.twimg.com/media/E6QU8aoWEAIfRuk?format=jpg&name=small)
 
 This is a way to provide:
 
