@@ -15,7 +15,8 @@ It has currently some limitations, that I'm aware of:
 * It has some minor glitches. Sometimes you get the message that MQTT disconnected, and then reconnects again, in Ipad sometimes it won't add a new device without saying the reason. But other than that it's a quite respectable app.
 * The libraries that uses specially BLE add a lot of IRAM to your Firmware so unless you use a WROVER with PSRAM you won't be able to do a big program or drive an epaper that has a big buffer because there is not space.
 
-Working on this on [Issue 42](https://github.com/martinberlin/cale-idf/issues/42)
+This feature is experimentally added on [Issue 42](https://github.com/martinberlin/cale-idf/issues/42).
+Adding it required some research since it's a fight to have enough IRAM space when RainMaker adds this heavy libraries. It was also good to learn that menuconfig has [a lot of options that can help you to reduce IRAM size in your Firmware](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/performance/ram-usage.html#optimize-iram-usage).
 
 REQUIREMENTS
 
