@@ -17,4 +17,17 @@ It has currently some limitations, that I'm aware of:
 
 Working on this on [Issue 42](https://github.com/martinberlin/cale-idf/issues/42)
 
+REQUIREMENTS
+
+- An ESP32-WROVER or similar with PSRAM
+- To use the branch: [feature/42-wifi-provisioning](https://github.com/martinberlin/cale-idf/tree/feature/42-wifi-provisioning)
+- An epaper with a SPI interface or an EPDiy board and a parallel epaper (Last one not tested)
+
+Just copy our test configuration from config-examples like this:
+
+    cp config-examples/ESP32-Psram-IRAM-optimize
+
+And then run:
+
+     idf.py build
 
