@@ -1,5 +1,11 @@
 ### CalEPD is the component that is provided as a lightweight epaper library after experimenting with each epaper model in Cale-idf
 
+#### July 2021
+
+- We've been working on adding [WiFi provisioning to our demo Firmware](https://github.com/martinberlin/cale-idf/wiki/RainMaker-WiFi-provisioning). This was not easy task and for big buffer displays (>400x300 pixels) a PSRAM ESP32 is needed otherwise there is no RAM for BLE. Also it's a challenge to make the program small enough so there is enough IRAM to fit everything.
+But it's done and working with the 7 color demo that has a 130Kb buffer (4-bit per pixel)- Branch: [feature/42-wifi-provisioning](https://github.com/martinberlin/cale-idf/tree/feature/42-wifi-provisioning) we are not sure if this will be ever merged since it adds a lot of components and extra files that are only needed if you want to use RainMaker for WiFi provisioning.
+
+
 #### April, 2021 till end of June 2021
 
 - [Experimenting with LVGL to design User interfaces on fast epapers](https://fasani.de/2021/07/02/lvgl-to-design-ux-interfaces-on-epaper)
