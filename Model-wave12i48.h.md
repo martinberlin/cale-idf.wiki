@@ -60,7 +60,7 @@ This display it's a quite complex construct and it holds also an impressive pixe
 ![12.48" Epaper SPI reference](https://user-images.githubusercontent.com/2692928/84562705-d5900680-ad56-11ea-942d-166d57913cd9.png)
 
 **Carlos Fasani, my partner guess on how this Epaper display is internally wired**
-![Waveshare 12.48" Epaper display wiring](https://storage.luckycloud.de/thumbnail/3d3bfde36f7744cb90d5/1024/Waveshare/12_48_waveshare_wiring.png)
+![Waveshare 12.48" Epaper display wiring](https://sync.luckycloud.de/thumbnail/3d3bfde36f7744cb90d5/1024/Waveshare/12_48_waveshare_wiring.png)
 
 [Good display sample code for GDEW1248T3](http://www.e-paper-display.com/download_detail/downloadsId%3d695.html)
 
