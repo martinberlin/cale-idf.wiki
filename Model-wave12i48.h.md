@@ -7,7 +7,7 @@
 
 UPDATE: The 3 colors **Black/Red** model wave12i48BR.h is currently implemented in [Issue 22](https://github.com/martinberlin/cale-idf/issues/22) and merged in master.
 
-![12.38 inches epaper display](https://storage.luckycloud.de/thumbnail/3d3bfde36f7744cb90d5/1024/Waveshare/12.48/Waveshare-12.jpg)
+![12.38 inches epaper display](https://sync.luckycloud.de/thumbnail/3d3bfde36f7744cb90d5/1024/Waveshare/12.48/Waveshare-12.jpg)
 
 This is an 12.48 inch 4 Grayscale E ink E paper display panel with two FPC interfaces, 1304*984 resolution. An integrated circuit contains gate buffer, source buffer, interface, timing control logic, oscillator, DC-DC, SRAM, LUT, VCOM, and border are supplied with each panel.
 
