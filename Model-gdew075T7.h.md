@@ -75,4 +75,6 @@ void app_main(void)
 }
 ```
 
+Not entirely happy with the Grayscale version. Waiting for feedback from Goodisplay to see if the Waveform can be improved. The black is not full black and even printing a black and white photo looks like a washed out version of the original. Apart of that it enforces the use of SPI RAM which at the moment does not compensate the effort to use this class. At least the effort is made to show how a class to drive this epaper with 4 grays can be, not sure if it's the correct one, but is a good approach.
+
 Note: At the moment of building this class I still didn't had a logic analyzer so I checked the SPI commands with an [ESP32-spi-slave](https://github.com/martinberlin/esp32-spi-slave)
