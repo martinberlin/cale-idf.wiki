@@ -43,6 +43,7 @@ Doing the same with GxEPD library also is not working correctly.
     demoPartialUpdate(EPD_WHITE, EPD_BLACK, 300, 300);
 ```
 [Video of partial update](https://twitter.com/martinfasani/status/1269332363932315650)
+Update: This issue was partially corrected. Now it uses new waveform for [partial update provided by Goodisplay](https://twitter.com/martinfasani/status/1421210483152015362?s=21).
 
 Adafruit GFX test with Ubuntu font (size 18)
 ![Font: Ubuntu_M18pt8b.h in branch: refactor/oop](https://user-images.githubusercontent.com/2692928/85219238-73f91900-b3a2-11ea-8eb2-708327fde3d8.jpeg)
