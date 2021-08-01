@@ -50,4 +50,29 @@ Adafruit GFX test with Ubuntu font (size 18)
 
 ![Waveshare 7.5" 800*480 b/w](https://user-images.githubusercontent.com/2692928/83946568-ff56a400-a811-11ea-9cba-a53f98e4a317.jpeg)
 
+### 4 gray version
+
+![4 Gray version with class Gdew075T7Grays](https://user-images.githubusercontent.com/2692928/127778521-e88014c8-966e-4f69-9fe2-0d7135a3bf3d.jpg)
+
+For the 4 Grays version we built a different Class called **Gdew075T7Grays** since it needs a 190Kb buffer and that requires the use of external PSRAM (ESP32-WROVER-B or similar).
+
+Instantiation example:
+
+```c
+#include <gdew075T7Grays.h>
+
+// Include SPI IO Class
+EpdSpi io;
+Gdew075T7Grays display(io);
+
+void app_main(void)
+{
+   display.init(false);  
+   display.fillCircle(100, 100, 50, EPD_BLACK);
+   display.fillCircle(200, 100, 50, EPD_DGRAY);
+   display.fillCircle(300, 100, 50, EPD_LGRAY);
+   display.fillCircle(400, 100, 50, EPD_WHITE);
+}
+```
+
 Note: At the moment of building this class I still didn't had a logic analyzer so I checked the SPI commands with an [ESP32-spi-slave](https://github.com/martinberlin/esp32-spi-slave)
