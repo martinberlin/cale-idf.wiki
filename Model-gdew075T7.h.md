@@ -79,4 +79,25 @@ void app_main(void)
 
 Not entirely happy with the Grayscale version. Waiting for feedback from Goodisplay to see if the Waveform can be improved. The black is not full black and even printing a black and white photo looks like a washed out version of the original. Apart of that it enforces the use of SPI RAM which at the moment does not compensate the effort to use this class. At least the effort is made to show how a class to drive this epaper with 4 grays can be, not sure if it's the correct one, but is a good approach.
 
+#### Pixel buffer in the 4 Grays mode
+
+4 bits per pixel in the Adafruit GFX Buffer. The same that the 16 grayscale parallel epapers use in their buffer:
+
+    0 0 0 0 | 1 1 1 1   a black pixel, followed by a white pixel
+
+Now to make the two different Grays, it uses two different commands internally, so it needs to send to two different buffers:
+
+```
+      white  gray1  gray2  black
+0x10|  01     01     00     00
+0x13|  01     00     01     00
+```
+
+IO.cmd(0x10) triggers first Buffer for gray1
+
+IO.cmd(0x13) triggers second Buffer for gray2: A 190 Kb Buffer is sent each time.
+
+IO.cmd(0x12) is display refresh. This is the same way is done in the Black/Red 3 color version, only that this time is done with 2 different Grays.
+
+
 Note: At the moment of building this class I still didn't had a logic analyzer so I checked the SPI commands with an [ESP32-spi-slave](https://github.com/martinberlin/esp32-spi-slave)
