@@ -31,7 +31,7 @@ STATS (ms)
 It's working but has secondary effects especially when you print a white box on the top of something. It's fast and it's very nice to see it working.
 Doing the same with GxEPD library also is not working correctly.
 
-```c++
+```c
     // Note: Working as expected
     // As a side effect also affects the top and bottom parts minimally
     //               background,foreground, x  , y -> Representing coordinates where the partial update starts
@@ -42,6 +42,7 @@ Doing the same with GxEPD library also is not working correctly.
     // Recommendation: Do not use a white background until it is fixed.
     demoPartialUpdate(EPD_WHITE, EPD_BLACK, 300, 300);
 ```
+
 [Video of partial update](https://twitter.com/martinfasani/status/1269332363932315650)
 Update: This issue was partially corrected. Now it uses new waveform for [partial update provided by Goodisplay](https://twitter.com/martinfasani/status/1421210483152015362?s=21).
 
@@ -72,6 +73,7 @@ void app_main(void)
    display.fillCircle(200, 100, 50, EPD_DGRAY);
    display.fillCircle(300, 100, 50, EPD_LGRAY);
    display.fillCircle(400, 100, 50, EPD_WHITE);
+   display.update();
 }
 ```
 
