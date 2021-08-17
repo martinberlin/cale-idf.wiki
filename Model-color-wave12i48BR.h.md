@@ -4,6 +4,7 @@
 * **Status:** Implemented and tested. Merged in master, coming in new [CalEPD release>=0.9.8](https://github.com/martinberlin/CalEPD)
 * **Partial update:** Color epapers from Goodisplay do not support partial update
 * **Requires:** An ESP32 board with PSRAM like [ESP-WROVER B: Check details](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h#esp32-wroover-hack-for-this-epaper)
+* **Out of stock:** Please be aware that currently Waveshare has this [epaper model](https://www.waveshare.com/product/displays/e-paper/epaper-1/12.48inch-e-paper-module.htm) marked as not available due materials shortage.
 
 ## Using it in your Firmware
 
