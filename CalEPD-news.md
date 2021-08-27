@@ -3,7 +3,7 @@
 #### August ‘21
 
 - New JPG download example here in branch [refactor/oop](https://github.com/martinberlin/cale-idf/tree/refactor/oop/main/www-image)
-It needs external RAM since the jpeg image needs to bo decompressed. But works fast and we are quite proud of it. So far supports only monochrome or 16 grays parallel epaper but it could be easily extended to support 3 color or full color epapers. More information and statistics in the link above.
+It needs external RAM since the jpeg image needs to bo decompressed. But works fast and we are quite proud of it. So far supports only monochrome or 16 grays parallel eink classes but it could be easily extended to support 3 color or full color epapers. More information and statistics in the link above.
 
 
 #### July 2021
