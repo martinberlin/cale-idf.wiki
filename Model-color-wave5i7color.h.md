@@ -171,5 +171,5 @@ The known workaround, but away from ideal solution, just print a full white scre
 
 After some tests it was pretty clear that the [intensity color problem](https://twitter.com/martinfasani/status/1356268514559090688) is because of the ambient temperature. If you want to reproduce this, you just need to leave your epaper in the fridge for 20 minutes, and then you will experience the same. So it needs to be placed in a warm ambient to work properly. 
 If you want to get more intense colors, try placing the epaper close to a warm surface, like in place that has good heating. Just raising the temperature 8 to 10 °C is enough to make a difference.
-I wanted to thank Waveshare for giving me the opportunity to test the [4.01 inches version of the 7 color epaper](https://github.com/martinberlin/cale-idf/wiki/Model-color-wave5i7color.h).
+I wanted to thank Waveshare for giving me the opportunity to test the [4.01 inches version of the 7 color epaper](https://github.com/martinberlin/cale-idf/wiki/Model-color-wave4i7color.h).
 The 4.01 inches it's a compact eink with a similar resolution and in my experience the colors looked a bit more intense. Overall it's a nice product if it can be located in an ambient where it performs well. I just hope in a near future we can have at least double colors and more resolution so it's possible to print a sharper image.
