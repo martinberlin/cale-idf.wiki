@@ -8,3 +8,21 @@
 
 Preview:
 ![gdeh0154z90](https://user-images.githubusercontent.com/2692928/131973733-5795b6ba-2743-4efe-8176-7ba971ba37d1.jpeg)
+
+### Implementation example:
+
+```c
+#include <color/gdeh0154z90.h>
+EpdSpi io;
+Gdeh0154z90 display(io);
+
+void app_main(void)
+{
+   printf("CalEPD version: %s\n", CALEPD_VERSION);
+   display.init(false);
+   display.println("Hello World");
+   display.setTextColor(EPD_RED);
+   display.println("This is RED");
+   display.update();
+}
+```
