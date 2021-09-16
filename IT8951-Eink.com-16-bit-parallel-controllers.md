@@ -12,11 +12,19 @@
 ### PINS
 
 ```
-HRDY Busy stats pin (Low when busy) -> ESP32 GPIO needs only Input capabilities
+GND  -> ESP32 Ground
+5V   -> ESP32 usb/5v PIN 
+RST  Reset pin (Low active) 
+CS   Chip select (Low active) 
+HRDY Busy stats pin (Low when busy) -> ESP32 GPIO X needs only Input capabilities
 MOSI Data in for the epaper ->  ESP32 GPIO 23
 MISO Data out  -> To check device info
 CLK  Clock     -> GPIO 18
+
+// Check working pin configuration in config-examples/lolin32-pro 
 ```
+
+If you are working with a Lipo 3.7 v battery you will need a boost up converter to feed the IT8951 with 5 volts. The 5v should be strong and exact for this configuration to work correctly. 
 
 Remember to run
 
