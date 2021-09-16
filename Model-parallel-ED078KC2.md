@@ -4,4 +4,4 @@
 * Buffer sent by: ESP32 using SPI at 24Mhz
 * Status: In development and tracked in [issue #45](https://github.com/martinberlin/cale-idf/issues/45)
 
-![ED078KC2](https://user-images.githubusercontent.com/2692928/133589180-95fd2935-db87-4ee1-9f04-350ab4a28842.jpeg)
+![ED078KC2](https://user-images.githubusercontent.com/2692928/133589509-cf2cd96d-dbe3-432f-b988-e30e54713df4.png)
