@@ -1,11 +1,11 @@
-Size: Various sizes, 6" (1448x1072), 7.8" (1872x1404 is the first to be tested) 
-Sold by: Waveshare ([Wiki link](https://www.waveshare.com/wiki/7.8inch_e-Paper_HAT))
-Controller: IT8951
-Status: Being implemented.
-Arduino ESP32 class: [GxEPD2](https://github.com/ZinggJM/GxEPD2/tree/master/src/it8951)
-Input: SPI or USB with Eink demo software. Alternatively slow I2C.
-Output: 16 bit parallel interface
-Notes: Take care when connecting epaper 40 pin FPC to the IC controller. The notation 1 should coincide with the PCB, connecting it upside down will not work and you might damage your IT8951.
+* Size: Various sizes, 6" (1448x1072), 7.8" (1872x1404 is the first to be tested) 
+* Sold by: Waveshare ([Wiki link](https://www.waveshare.com/wiki/7.8inch_e-Paper_HAT))
+* Controller: IT8951
+* Status: Being implemented.
+* Arduino ESP32 class: [GxEPD2](https://github.com/ZinggJM/GxEPD2/tree/master/src/it8951)
+* Input: SPI or USB with Eink demo software. Alternatively slow I2C.
+* Output: 16 bit parallel interface
+* Notes: Take care when connecting epaper 40 pin FPC to the IC controller. The notation 1 should coincide with the PCB, connecting it upside down will not work and you might damage your IT8951.
 
 ![it8951_einkdotcom](https://user-images.githubusercontent.com/2692928/133585257-4ca19b4a-afa5-48cc-a341-bd5980daac75.jpg)
 
