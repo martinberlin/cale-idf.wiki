@@ -9,3 +9,17 @@
 
 ![it8951_einkdotcom](https://user-images.githubusercontent.com/2692928/133585257-4ca19b4a-afa5-48cc-a341-bd5980daac75.jpg)
 
+### PINS
+
+```
+HRDY Busy stats pin (Low when busy) -> ESP32 GPIO needs only Input capabilities
+MOSI Data in for the epaper ->  ESP32 GPIO 23
+MISO Data out  -> To check device info
+CLK  Clock     -> GPIO 18
+```
+
+Remember to run
+
+    idf.py menuconfig
+
+And enable in Component config --> ESP32-specific --> Support for external RAM
