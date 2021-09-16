@@ -1,4 +1,4 @@
-* Size: **1448 * 1072** 7.8"  16 levels of gray
+* Size: **1872 * 1404** 7.8"  16 levels of gray
 * IC controller: [IT8951](IT8951-Eink.com-16-bit-parallel-controllers)
 * Parallel 16 bit (Cannot be controlled by EPDiy so far)
 * Buffer sent by: ESP32 using SPI at 24Mhz
