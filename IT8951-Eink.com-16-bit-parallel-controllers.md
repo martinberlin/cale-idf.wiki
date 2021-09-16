@@ -9,7 +9,7 @@
 
 ![it8951_einkdotcom](https://user-images.githubusercontent.com/2692928/133585257-4ca19b4a-afa5-48cc-a341-bd5980daac75.jpg)
 
-### PINS
+### Pin configuration for SPI
 
 ```
 GND  -> ESP32 Ground
