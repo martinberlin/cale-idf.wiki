@@ -5,7 +5,7 @@
 * Arduino ESP32 class: [GxEPD2](https://github.com/ZinggJM/GxEPD2/tree/master/src/it8951)
 * Input: SPI or USB with Eink demo software. Alternatively slow I2C.
 * Output: 16 bit parallel interface
-* Notes: Take care when connecting epaper 40 pin FPC to the IC controller. The notation 1 should coincide with the PCB, connecting it upside down will not work and you might damage your IT8951.
+* Notes: Take care when connecting epaper 40 pin FPC to the IC controller. The notation 1 should coincide with the PCB, connecting it upside down will not work and you might damage your IT8951. SPI connector is on the other side of the PCB just below the 30 pin FPC.
 
 ![it8951_einkdotcom](https://user-images.githubusercontent.com/2692928/133585257-4ca19b4a-afa5-48cc-a341-bd5980daac75.jpg)
 
