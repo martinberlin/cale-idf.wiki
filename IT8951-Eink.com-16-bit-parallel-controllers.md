@@ -34,10 +34,10 @@ And enable in Component config --> ESP32-specific --> Support for external RAM
 
 ## SPI Command & Parameters
 
-This SPI has no DC signal to differentiate between command or data cycle, so every packet needs to contain a preable word to signalize if it's data or command. This are the preables:
+This SPI has no DC signal to differentiate between command or data cycle, so every packet needs to contain a preable word to signalize if it's data or command. This are the preambles:
 
 ```
-Packet Type    Preample word (16 bit)
+Packet Type    Preamble word (16 bit)
 Command        0x6000 
 Write Data     0x0000 
 Read Data      0x1000  
