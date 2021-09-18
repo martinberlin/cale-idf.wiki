@@ -7,6 +7,14 @@
 * Output: 16 bit parallel interface
 * Notes: Take care when connecting epaper 40 pin FPC to the IC controller. The notation 1 - 40 in eink FPC should coincide with the PCB marks, connecting it upside down will not work and you might damage your IT8951. SPI connector is on the other side of the PCB just below the 30 pin FPC.
 
+* **It's still not defined if I will add an ESP-IDF class for this. Taking in account that:**
+1. You will need an 3.3v to 5V step up booster if you want to power this up with a Lion 3.7V Battery
+2. It's a complex build since you need the IT8951 PCB plus the step-up and the ESP32 combined
+3. It's slow compared to the speed you can get feeding the IT8951 via USB and you will need a big battery to feed all this construction
+
+Anyways I will try to make the class but I'm not highly motivated to do so. That means it can take a while. Pull request's accepted and I will give credits and a bounty in EURS (Stablecoins to the developer implementing this. Minimum > 150 EURS)
+
+
 ![it8951_einkdotcom](https://user-images.githubusercontent.com/2692928/133585257-4ca19b4a-afa5-48cc-a341-bd5980daac75.jpg)
 
 ### Pin configuration for SPI
