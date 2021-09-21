@@ -12,7 +12,20 @@
 2. It's a complex build since you need the IT8951 PCB plus the step-up and the ESP32 combined
 3. It's slow compared to the speed you can get feeding the IT8951 via USB and you will need a big battery to feed all this construction
 
-Anyways I will try to make the class but I'm not highly motivated to do so. That means it can take a while. Pull request's accepted and I will give credits and a bounty in EURS (Stablecoins to the developer implementing this. Minimum > 150 EURS)
+Anyways I will try to make the class but I'm not highly motivated to do so. That means it can take a while. Pull request's accepted and I will give credits and support if anyone has success implenting this in a CalEPD class.
+
+So far the alternative solution is to use LovyanGFX that has great support and it's compatible with IT8951 and ESP-IDF. Here an example on how this may look like:
+[/main/www-jpg-render/main/jpg-render-it8951.cpp#L51](https://github.com/martinberlin/cale-idf/blob/feature/45-it8951/main/www-jpg-render/main/jpg-render-it8951.cpp#L51)
+
+To add the submodule:
+
+    git add submodule https://github.com/lovyan03/LovyanGFX.git components/LovyanGFX
+
+This is already done in **feature/45-it8951** branch. So just run:
+
+    git submodule update --init --recursive 
+
+In order to fetch this component. 
 
 
 ![it8951_einkdotcom](https://user-images.githubusercontent.com/2692928/133585257-4ca19b4a-afa5-48cc-a341-bd5980daac75.jpg)
