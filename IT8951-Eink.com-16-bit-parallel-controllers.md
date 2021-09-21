@@ -10,7 +10,7 @@
 * Output: 16 bit parallel interface
 * Notes: Take care when connecting epaper 40 pin FPC to the IC controller. The notation 1 - 40 in eink FPC should coincide with the PCB marks, connecting it upside down will not work and you might damage your IT8951. SPI connector is on the other side of the PCB just below the 30 pin FPC.
 
-### SPI detail of preable before data
+### SPI detail of preamble before data
 
 ![IT_preamble_before_data](https://user-images.githubusercontent.com/2692928/134227529-a8630f25-adc2-41f9-8252-805222b4244f.png)
 
