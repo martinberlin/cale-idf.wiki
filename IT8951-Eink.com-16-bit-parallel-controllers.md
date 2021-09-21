@@ -1,6 +1,9 @@
 * Size: Various sizes, 6" (1448x1072), 7.8" (1872x1404 is the first to be tested) 
 * Sold by: Waveshare. [Wiki link](https://www.waveshare.com/wiki/7.8inch_e-Paper_HAT), [IT8951 Datasheet](https://www.waveshare.com/w/upload/1/18/IT8951_D_V0.2.4.3_20170728.pdf)
 * Controller: IT8951
+
+![it8951_einkdotcom](https://user-images.githubusercontent.com/2692928/133585257-4ca19b4a-afa5-48cc-a341-bd5980daac75.jpg)
+
 * Status: Being implemented.
 * Arduino ESP32 class: [GxEPD2](https://github.com/ZinggJM/GxEPD2/tree/master/src/it8951)
 * Input: SPI or USB with Eink demo software. Alternatively slow I2C.
@@ -26,9 +29,6 @@ This is already done in **feature/45-it8951** branch. So just run:
     git submodule update --init --recursive 
 
 In order to fetch this component. 
-
-
-![it8951_einkdotcom](https://user-images.githubusercontent.com/2692928/133585257-4ca19b4a-afa5-48cc-a341-bd5980daac75.jpg)
 
 ### Pin configuration for SPI
 
