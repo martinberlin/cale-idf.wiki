@@ -28,7 +28,9 @@ We aim to make the [SPI communication as fast as possible](https://github.com/ma
 
 ## Latest news
 
-- Support of [RainMaker to do WiFi provisioning using BLE](https://github.com/martinberlin/cale-idf/wiki/RainMaker-WiFi-provisioning)
+- 20.09.21' Support for IT8951 Eink.com/Waveshare epapers. Only in branch: **feature/45-it8951**
+  Note: It needs an additional component called LovyanGFX please check [It-8951 Wiki section](IT8951-Eink.com-16-bit-parallel-controllers) for more information.
+- Support of [RainMaker to do WiFi provisioning using BLE](RainMaker-WiFi-provisioning)
 - [Model plasticlogic021.h](https://github.com/martinberlin/cale-idf/wiki/Model-plasticlogic0XX.h) (2.1 inch) Epaper added. Partial update issues
 - Model plasticlogic014.h (1.4 inch) Epaper added. All 3 update forms work great in 1.4 & 1.1" from this manufacturer.
 - Model plasticlogic011.h (1.1 inch) Epaper added. Manufacturer is [plasticlogic.com](https://plasticlogic.com)
