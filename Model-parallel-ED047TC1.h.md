@@ -96,8 +96,6 @@ void Ed047TC1::updateWindow(uint16_t x, uint16_t y, uint16_t w, uint16_t h, enum
 }
 ```
 
-Warning: If he X or Width is impair sometimes crash and I don't really know why. I will add on the future and X/Width normaliation function.
-
 Check the demo over here to see a [bouncing ball example](https://twitter.com/martinfasani/status/1359393297651884033):
 
 https://github.com/martinberlin/cale-idf/tree/refactor/oop/main/demos/parallel - 
