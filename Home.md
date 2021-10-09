@@ -28,6 +28,7 @@ We aim to make the [SPI communication as fast as possible](https://github.com/ma
 
 ## Latest news
 
+- Oct ‘21 collaboration with the amazing project [DIY-esp32-epub-reader](https://github.com/atomic14/diy-esp32-epub-reader). If you own an EPDiy bro Lilygo EPD47 board you should give it a try. It works really nice to make a pocket size ebook epaper reader and can keep some books in SPIFFs.
 - 20.09.21' Support for IT8951 Eink.com/Waveshare epapers. Only in branch: **feature/45-it8951**
   Note: It needs an additional component called LovyanGFX please check [It-8951 Wiki section](IT8951-Eink.com-16-bit-parallel-controllers) for more information.
 - Support of [RainMaker to do WiFi provisioning using BLE](RainMaker-WiFi-provisioning)
