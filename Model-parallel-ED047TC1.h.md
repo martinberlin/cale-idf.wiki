@@ -5,8 +5,7 @@
 * Status: Implemented and merged in master (Check note below about partial update)
 * Refresh time: 600 milliseconds
 * Communication protocol: Parallel with 8 data lines
-* Touch interface is still in development ([Reference from Lilygo demo here](https://github.com/Xinyuan-LilyGO/LilyGo-EPD47/blob/master/examples/touchtest/touchtest.ino))
-Touch is being implemented in branch: [feature/34-touch](https://github.com/martinberlin/cale-idf/tree/feature/34-touch)
+* Touch interface is implemented with our component FT6X36 using the L58 class
 
 Important: 
 EPDiy that is the component to control this epaper may be not enabled by default. Check the components/CalEPD/CMakeLists file and uncomment it so it's included on the build
