@@ -1,5 +1,5 @@
 * Size: **960 * 540** 4.7"  16 levels of gray
-* Epaper model: ED047C1 / touch controller: [L58](https://github.com/Xinyuan-LilyGO/LilyGo-EPD47/files/6059098/L58.V1.0.pdf) (PDF is in Chinese)
+* Epaper model: ED047C1 or ED047C2 / touch controller: [L58](https://github.com/Xinyuan-LilyGO/LilyGo-EPD47/files/6059098/L58.V1.0.pdf) (PDF is in Chinese)
 * Dimensions: 11.4 * 6.3 CM (About 4 mm height including epaper)
 * [Product page](https://www.aliexpress.com/item/1005002006058892.html)
 * Status: Implemented and merged in master (Check note below about partial update)
