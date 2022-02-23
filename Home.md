@@ -1,12 +1,12 @@
 ## CALE-IDF wiki
 
-**E-paper component driver for the ESP-IDF v4.3 framework and compatible with ESP32 / ESP32S2**
+**E-paper component driver for the ESP-IDF v4.2 framework and compatible with ESP32 / ESP32S2**
 
 **[CalEPD](https://github.com/martinberlin/CalEPD) is the name of the epaper component and has it's own repository. This component supports more than 22 epaper models, both monochrome and color versions, including well known Goodisplay/Waveshare brands. Also PlasticLogic, a german innovative epaper manufacturer, that has displays with 4 grays support and partial update. It is also the only known **ESP-IDF component that supports big multi-SPI epapers** like [Waveshare/Goodisplay 12.48 inches](https://github.com/martinberlin/cale-idf/wiki/Model-wave12i48.h) and [touch panel interfaces](https://github.com/martinberlin/cale-idf/wiki/Model-gdew027w3T.h-(Touch)).** including FocalTech and another touch chip controller called L58 (Lilygo T5S EPD47 parallel epaper).
 
 ### Requirements:
 
- - ESP-IDF v4.3 or higher. Tested with 4.2-dev and 4.4 (master branch)
+ - ESP-IDF v4.2 or higher. Tested with 4.2-dev and 4.4 (master branch)
  - ESP32 test boards. For bigger Epapers like 12.48 inches a WROOVER-B with PSRAM
  - Epapers, SPI adapters, and some patience to connect this elements together
 
