@@ -10,10 +10,10 @@
  - ESP32 test boards. For bigger Epapers like 12.48 inches a WROOVER-B with PSRAM
  - Epapers, SPI adapters, and some patience to connect this elements together
 
-We are planning to add gray support for other einks but there are also DRAM memory restrictions so many will require an ESP32 with PSRAM capabilities for grayscale support.
+We are planning to add gray support for other epapers but there are also DRAM memory restrictions so many will require an ESP32 with PSRAM capabilities for grayscale support.
 It's open for collaboration so feel free to add Issues and suggest a push request in case you want to make a correction or add a new model that we don't have. We will only add models that we have in our workbench, so if you really need to add a new epaper, you need to add it yourself or send to me the epaper and the SPI interface. Please open an Issue so we can track the implementation and testing of new models.
-In the last version also some parallel epapers are supported: Lilygo EPD47 and the 6 inches models listed on [EPDiy component](https://github.com/vroland/epdiy). We do not have a parallel library ourselves, we hook EPDiy using C++ wrappers so you can treat this einks the same way as the others.
-Following this two implementations you can add many other parallel einks. Or even you can use directly [EPDiy as a component](https://github.com/vroland/epdiy) without using CalEPD. 
+In the last version also some parallel epapers are supported: Lilygo EPD47 and the 6 inches models listed on [EPDiy component](https://github.com/vroland/epdiy). We do not have a parallel library ourselves, we hook EPDiy using C++ wrappers so you can treat this epapers the same way as the others.
+Following this two implementations you can add many other parallel displays. Or even you can use directly [EPDiy as a component](https://github.com/vroland/epdiy) without using CalEPD. 
 
 ## Team
 
