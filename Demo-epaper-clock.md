@@ -14,6 +14,11 @@ Described in [Issue 8](https://github.com/martinberlin/cale-idf/issues/8) but le
 
 ![ESP32 deep-sleep-clock demo](https://user-images.githubusercontent.com/2692928/86224448-2ee69b00-bb89-11ea-803e-703c5e609fb1.jpg)
 
+This example is also available for PlasticLogic small displays in [Arduino-esp32 version](https://github.com/martinberlin/plastic_epaper_clock)
+
+![Arduino-ESP32](https://github.com/martinberlin/plastic_epaper_clock/raw/main/assets/cover_picture.jpg)
+In the picture, the display used is 1.1" UC8156, with a [small SPI adapter](https://www.tindie.com/search/?q=uc8156) that I designed myself for TinyPICO ESP32.
+
 **Disclaimer:** Because of the nature of ESP32 deepsleep this clock it's not precise. It may differ 4 or 5 minutes a day, depending on temperature and other factors that are deeply out of my understanding. That's precisely why is cool to research and use this concepts for other Internet of the Things applications.
 
 The idea is to have fun making an over-engineered, imprecise, and cool ESP32 digital epaper clock that is fully customizable. Along the journey you can gain experience with many Espressif things, like NVS key-value storage, epaper displays and using C++ in ESP-IDF.
