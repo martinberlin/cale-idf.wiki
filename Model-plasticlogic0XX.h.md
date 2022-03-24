@@ -24,8 +24,6 @@ This is one was created by Fasani Corporation and it's actually the cheapest opt
 
 If you get one of this please let us know if you need help to implement it. [Read more about the UC8156 PCB adapter](https://fasani.de/pcb-design-projects/#uc8156) in my personal page.
 
-![uc8156-adapter-small](https://user-images.githubusercontent.com/2692928/159118394-60defa3e-656c-4e11-a65b-d45414860087.JPG) and the IO pins used in my personal page.
-
 ### Technical information
 * Buffer size in bytes: width * height / 4. every pixel has 2 bits
 * Gray levels: 4
