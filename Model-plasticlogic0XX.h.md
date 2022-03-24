@@ -15,6 +15,17 @@ NOTE: Epapers >= 2.1 inches from PlasticLogic need something that is called "Buf
 ```
 We should find a way to do this smarter since is not rotation aware and is also bringing issues with partial refresh. This happens only for epapers >= 2.1 inches. Full update works great same as in the others. Only limitation is that you cannot use setRotation() and should only use full updates until is fixed.
 
+### Requires SPI adapter
+
+This is one was created by Fasani Corporation and it's actually the cheapest option to drive this small epapers. It's designed to be placed on top of Tinypico.com very small ESP32 board made by Unexpected maker.
+[Tinypico SPI adapter for UC8156 displays](https://www.tindie.com/products/fasani/tinypico-small-uc8156-epaper-hat).
+
+![uc8156-adapter-small](https://user-images.githubusercontent.com/2692928/159118394-60defa3e-656c-4e11-a65b-d45414860087.JPG)
+
+If you get one of this please let us know if you need help to implement it. [Read more about the UC8156 PCB adapter](https://fasani.de/pcb-design-projects/#uc8156) in my personal page.
+
+![uc8156-adapter-small](https://user-images.githubusercontent.com/2692928/159118394-60defa3e-656c-4e11-a65b-d45414860087.JPG) and the IO pins used in my personal page.
+
 ### Technical information
 * Buffer size in bytes: width * height / 4. every pixel has 2 bits
 * Gray levels: 4
