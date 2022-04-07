@@ -7,7 +7,7 @@ CalEPD is a C++ component for ESP-IDF that can be used as a library for Epaper d
 The only requirement is to have the latest [Espressif IDF Framework](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started) installed and an ESP32 ready to be flashed. At the moment of writing this, it is tested using IDF version 4.0.
 Please note that last updates are still not in master so after pulling this repository just checkout:
 
-**refactor/oop** is the latest branch where we are optimizing the Class and OOP structure.
+**develop** is the latest branch where we are optimizing the Class and OOP structure. (ex refactor/oop)
 
 **master** is the stable branch where tested epaper model classes will be merged only after successful testing.
 
