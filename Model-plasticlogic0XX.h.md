@@ -17,7 +17,7 @@ We should find a way to do this smarter since is not rotation aware and is also 
 
 ### Ordering this epapers at PlasticLogic.com
 
-Please note that ordering this products in [PlasticLogic shop](https://www.plasticlogic.com/sampleshop) may take up to 5 weeks. I don't know why the delivery time is so long, but all I can say, is that at the end is delivered by FedEx and it's going to arrive, just keep in mind that is a long wait, and that the final price is in dollars even if you are buying from Europe
+Please note that ordering this products in [PlasticLogic shop](https://www.plasticlogic.com/sampleshop) may take up to 5 weeks. I don't know why the delivery time is so long, but all I can say, is that at the end is delivered by FedEx. They deliver but just keep in mind that is a long wait, and that the final price is in dollars even if you are buying from Europe.
 
 ### Requires SPI adapter
 
