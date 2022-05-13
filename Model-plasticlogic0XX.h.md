@@ -15,6 +15,10 @@ NOTE: Epapers >= 2.1 inches from PlasticLogic need something that is called "Buf
 ```
 We should find a way to do this smarter since is not rotation aware and is also bringing issues with partial refresh. This happens only for epapers >= 2.1 inches. Full update works great same as in the others. Only limitation is that you cannot use setRotation() and should only use full updates until is fixed.
 
+### Ordering this epapers at PlasticLogic.com
+
+Please note that ordering this products in [PlasticLogic shop](https://www.plasticlogic.com/sampleshop) may take up to 5 weeks. I don't know why the delivery time is so long, but all I can say, is that at the end is delivered by FedEx and it's going to arrive, just keep in mind that is a long wait, and that the final price is in dollars even if you are buying from Europe
+
 ### Requires SPI adapter
 
 This is one was created by Fasani Corporation and it's actually the cheapest option to drive this small epapers. It's designed to be placed on top of Tinypico.com very small ESP32 board made by Unexpected maker.
