@@ -9,7 +9,8 @@ PlasticLogic has 3 different classes
 
 ### Ordering this epapers at PlasticLogic.com
 
-Please note that ordering this products in [PlasticLogic shop](https://www.plasticlogic.com/sampleshop) may take up to 5 weeks. I don't know why the delivery time is so long, but all I can say, is that at the end is delivered by FedEx. They deliver but just keep in mind that is a long wait, and that the final price is in dollars even if you are buying from Europe.
+Please note that ordering this products in [PlasticLogic shop](https://www.plasticlogic.com/sampleshop) may take up to 5 weeks. I don't know why the delivery time is so long, but all I can say, is that at the end is delivered by FedEx. Just keep in mind that the final price is in dollars even if you are buying from Europe and that there are some weeks wait between placing the order and getting the products.
+I though this would be a fair note to help organizing your purchase some time ahead. 
 
 ### Requires SPI adapter
 
