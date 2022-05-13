@@ -7,14 +7,6 @@ PlasticLogic has 3 different classes
 
 ![PlasticLogic.com flexible epapers](https://user-images.githubusercontent.com/2692928/89180072-49010800-d591-11ea-8c9e-cb86dcc2a7b0.jpg)
 
-NOTE: Epapers >= 2.1 inches from PlasticLogic need something that is called "Buffer scrambling" that I still need to understand. Basically is about updating pixel buffer before sending it to the peripheral. It takes one pixel from one part and moves it to the other in 2 Operations: 
-
-```
-    1 ¹> . . . . | . . . . . . ²>  Sends the pixel to the beginning (mirrors it)
-    2 ²< . . . . |>¹ . . . . . 2nd half taken --> Goes to 1st half
-```
-We should find a way to do this smarter since is not rotation aware and is also bringing issues with partial refresh. This happens only for epapers >= 2.1 inches. Full update works great same as in the others. Only limitation is that you cannot use setRotation() and should only use full updates until is fixed.
-
 ### Ordering this epapers at PlasticLogic.com
 
 Please note that ordering this products in [PlasticLogic shop](https://www.plasticlogic.com/sampleshop) may take up to 5 weeks. I don't know why the delivery time is so long, but all I can say, is that at the end is delivered by FedEx. They deliver but just keep in mind that is a long wait, and that the final price is in dollars even if you are buying from Europe.
@@ -36,6 +28,14 @@ If you get one of this please let us know if you need help to implement it. [Rea
 * Partial update: Working perfectly
 * Manufacturer: [Plasticlogic.com](https://www.plasticlogic.com/products/displays)
 * [1st demo video](https://youtu.be/1KEpe8OyaMc) [2nd temperature read](https://twitter.com/martinfasani/status/1288367216552038401)
+
+NOTE: Epapers >= 2.1 inches from PlasticLogic need something that is called "Buffer scrambling" that I still need to understand. Basically is about updating pixel buffer before sending it to the peripheral. It takes one pixel from one part and moves it to the other in 2 Operations: 
+
+```
+    1 ¹> . . . . | . . . . . . ²>  Sends the pixel to the beginning (mirrors it)
+    2 ²< . . . . |>¹ . . . . . 2nd half taken --> Goes to 1st half
+```
+We should find a way to do this smarter since is not rotation aware and is also bringing issues with partial refresh. This happens only for epapers >= 2.1 inches. Full update works great same as in the others. Only limitation is that you cannot use setRotation() and should only use full updates until is fixed.
 
 The 1.1″ Lectum display is a flexible active-matrix EPD with Ultrachip UC8156 single chip EPD controller, integrated drivers and power management.
 The technology of this epapers is very modern and they refresh super fast this one taking less than half a second. They also support 3 levels of gray plus white and partial refresh. A demo is available, just update main/CMakeLists.txt to compile the plasticlogic demo uncommenting:
