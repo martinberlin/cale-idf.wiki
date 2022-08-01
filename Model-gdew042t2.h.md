@@ -4,6 +4,8 @@
 * New class: gdew042t2Grays.h supports 4 Gray mode at the cost of 30Kb more DRAM.
 * Tested on ESP32 / ESP32S2
 
+![Gdew042t2 400x300](https://user-images.githubusercontent.com/2692928/83839777-3ab37e80-a6fd-11ea-9dcb-35e392b2f860.jpeg)
+
 ### Stats
 
 This time in milliseconds was tested in a S2, and it's v1.0 without optimization, sending a byte at time with SPI and toggling the Chip Select (SS) state.
@@ -30,8 +32,6 @@ gdew042t2 v2 using [SPI optimization](https://github.com/martinberlin/cale-idf/w
 ```
 
 [4 Grays class demo](https://twitter.com/martinfasani/status/1554146284679872512)
-
-![Gdew042t2 400x300](https://user-images.githubusercontent.com/2692928/83839777-3ab37e80-a6fd-11ea-9dcb-35e392b2f860.jpeg)
 
 About the gdew042t2Grays class you need to be aware that it keeps 3 buffers:
 
