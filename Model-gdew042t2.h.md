@@ -21,7 +21,10 @@ gdew042t2 v2 using [SPI optimization](https://github.com/martinberlin/cale-idf/w
 4577 total time in ms (640 milliseconds optimized)
 ```
 
-New class: gdew042t2Grays.h
+
+
+#### gdew042t2Grays.h class
+
 ```
 90 ms _wakeUp settings+send Buffer
 ```
