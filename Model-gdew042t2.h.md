@@ -1,6 +1,7 @@
 * Size: 400 * 300 4.2"
 * Controller: IL0398
 * Status: Working correctly
+* New class: gdew042t2Grays.h supports 4 Gray mode at the cost of 30Kb more DRAM.
 * Tested on ESP32 / ESP32S2
 
 ### Stats
@@ -13,11 +14,37 @@ v1 original version GxEPD style
 5217 total time in millis
 ```
 
-v2 using [SPI optimization](https://github.com/martinberlin/cale-idf/wiki/About-SPI-optimization)
+gdew042t2 v2 using [SPI optimization](https://github.com/martinberlin/cale-idf/wiki/About-SPI-optimization)
 ```
 2569 _wakeUp settings+send Buffer
 2007 _powerOn
 4577 total time in ms (640 milliseconds optimized)
 ```
 
+New class: gdew042t2Grays.h
+```
+90 ms _wakeUp settings+send Buffer
+```
+
+[4 Grays class demo](https://twitter.com/martinfasani/status/1554146284679872512)
+
 ![Gdew042t2 400x300](https://user-images.githubusercontent.com/2692928/83839777-3ab37e80-a6fd-11ea-9dcb-35e392b2f860.jpeg)
+
+About the gdew042t2Grays class you need to be aware that it keeps 3 buffers:
+
+**_buffer** (monochrome)
+**_buffer1** is SPI1 buffer (0x10 command)
+**_buffer2** is SPI2 buffer (0x13 command)
+
+All of them 15 K that is the result of doing 400/8*300 (1-bit per pixel)
+Be aware that you cannot use updateWindow partial update method if you are in 4 Grays mode. Or you can, but it will show the contents of _buffer (monochrome) since the controller does not support partial upgrade in 4 gray mode.
+In order to achieve both modes in the same class it has a new method called: setMonoMode(bool mode) on true it use monochrome mode and _buffer.
+In setMonoMode(false) you can draw using the 3 levels of gray plus white. There are 4 constants defined for that:
+
+```C
+// The only 4 grays supported by Good display/Waveshare
+#define EPD_BLACK     0
+#define EPD_DARKGREY  64
+#define EPD_LIGHTGREY 128
+#define EPD_WHITE     255
+```
