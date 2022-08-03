@@ -63,7 +63,7 @@ Gdew042t2Grays display(io);
 void app_main() {
    // Test Epd class. true to enable debug
    display.init(false);
-   // Note that is true as default this is to make it explicit:
+   // Note that is in 4 Gray mode as default this is just to make it more explicit:
    display.setMonoMode(false); // 4 gray mode.
 
    // Draw something
@@ -74,6 +74,11 @@ void app_main() {
    display.fillCircle(160, 200, 40, EPD_DARKGREY);
    display.fillCircle(260, 200, 40, EPD_BLACK);
    display.drawCircle(360, 200, 40, EPD_BLACK);
+   display.update();
+   // Wait some seconds with some delay()
+
+   display.setMonoMode(true); // Now it's in MONO mode
+   // Draw something in the _buffer
    display.update();
 }
 ```
