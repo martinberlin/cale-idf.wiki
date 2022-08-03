@@ -39,8 +39,9 @@ About the gdew042t2Grays class you need to be aware that it keeps 3 buffers:
 **_buffer1** is SPI1 buffer (0x10 command)
 **_buffer2** is SPI2 buffer (0x13 command)
 
-All of them 15 K that is the result of doing 400/8*300 (1-bit per pixel)
-Be aware that you cannot use updateWindow partial update method if you are in 4 Grays mode. Or you can, but it will show the contents of _buffer (monochrome) since the controller does not support partial upgrade in 4 gray mode.
+Each of them 15 K that is the result of doing 400/8*300 (1-bit per pixel) summing 45Kb of DRAM in total (about 30Kb more than the monochrome version).
+
+Be aware that you cannot use **updateWindow** partial update method if you are in 4 Grays mode. Or you can, but it will show the contents of **_buffer** (monochrome) since the controller does not support partial upgrade in 4 gray mode.
 In order to achieve both modes in the same class it has a new method called: setMonoMode(bool mode) on true it use monochrome mode and _buffer.
 In setMonoMode(false) you can draw using the 3 levels of gray plus white. There are 4 constants defined for that:
 
@@ -52,6 +53,30 @@ In setMonoMode(false) you can draw using the 3 levels of gray plus white. There 
 #define EPD_WHITE     255
 ```
 
+### Implementation demo
+
+```C
+#include <gdew042t2Grays.h>
+EpdSpi io;
+Gdew042t2Grays display(io);
+
+void app_main() {
+   // Test Epd class. true to enable debug
+   display.init(false);
+   // Note that is true as default this is to make it explicit:
+   display.setMonoMode(false); // 4 gray mode.
+
+   // Draw something
+   display.setTextColor(EPD_DARKGREY);
+   display.setCursor(20,40);
+   display.print("Hello world");
+   display.fillCircle(60 , 200, 40, EPD_LIGHTGREY);
+   display.fillCircle(160, 200, 40, EPD_DARKGREY);
+   display.fillCircle(260, 200, 40, EPD_BLACK);
+   display.drawCircle(360, 200, 40, EPD_BLACK);
+   display.update();
+}
+```
 
 For the record this is the first iteration of the monochrome mode Class
 
