@@ -4,7 +4,7 @@
 * New class: gdew042t2Grays.h supports 4 Gray mode at the cost of 30Kb more DRAM.
 * Tested on ESP32 / ESP32S2
 
-![Gdew042t2 400x300](https://user-images.githubusercontent.com/2692928/83839777-3ab37e80-a6fd-11ea-9dcb-35e392b2f860.jpeg)
+![GDEW042T2](https://user-images.githubusercontent.com/2692928/182553022-46799b00-1ac6-41a5-93d6-639810f7f0ed.JPG)
 
 ### Stats
 
@@ -51,3 +51,8 @@ In setMonoMode(false) you can draw using the 3 levels of gray plus white. There 
 #define EPD_LIGHTGREY 128
 #define EPD_WHITE     255
 ```
+
+
+For the record this is the first iteration of the monochrome mode Class
+
+![Gdew042t2 400x300](https://user-images.githubusercontent.com/2692928/83839777-3ab37e80-a6fd-11ea-9dcb-35e392b2f860.jpeg)
