@@ -3,6 +3,7 @@
 * Status: Working correctly
 * New class: gdew042t2Grays.h supports 4 Gray mode at the cost of 30Kb more DRAM.
 * Tested on ESP32 / ESP32S2
+[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197334712-5954aef8-b304-4103-8fb8-ab0306b012e7.jpg)](Buy this 4.2 epaper here)
 
 ![GDEW042T2](https://user-images.githubusercontent.com/2692928/182553022-46799b00-1ac6-41a5-93d6-639810f7f0ed.JPG)
 
