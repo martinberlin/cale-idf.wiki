@@ -6,16 +6,21 @@
 * Partial update: Not supported as in most of the 3 color epapers.
 
 [![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
-Buy this 4.2" epaper here](https://www.good-display.com/product/395.html)
+Buy this GDEH042Z21 epaper here](https://www.good-display.com/product/395.html)
 
 ![Gdeh042Z21](https://user-images.githubusercontent.com/2692928/93895064-b149ab80-fcef-11ea-9368-ad7dd15b6b7e.jpg)
+
+## Similar 4.2" epaper models
+
+[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
+Buy the GDEH042Z96 epaper here](https://www.good-display.com/product/214.html)
 
 ## Compatible with models: 
 
 * [Gdew042Z15](http://www.e-paper-display.com/download_detail/downloadsId%3D455.html)   Black/Red    Controller: IL0398
 * [Gdew042C37](http://www.e-paper-display.com/download_detail/downloadsId%3d571.html)   Black/Yellow Controller: UC8176 / also called IL0389
 
-![Gdew042C37](https://user-images.githubusercontent.com/2692928/93989489-400b0680-fd8a-11ea-9b20-62422e45eb18.jpg)
+![Gdew042C37](https://user-images.githubusercontent.com/2692928/93989489-400b0680-fd8a-11ea-9b20-62422e45eb18.jpg) This epaper seems not to be anymore available (EOL)
 
 ### Statistics (ms)
 
@@ -53,11 +58,6 @@ void Gdeh042Z21::_wakeUp(){
   IO.data(0x18);
 }
 ```
-
-## Similar epapers
-
-[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
-Buy the GDEH042Z96 epaper here](https://www.good-display.com/product/214.html)
 
 This is the result of this GFX demo:
 
