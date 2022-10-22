@@ -7,6 +7,7 @@
 * Contributed by [@thebino](https://github.com/thebino)
 
 ![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
+
 Does not seem to be available anymore in Good-Display.com and replaced by GDEH0154Z90
 
 Preview:
