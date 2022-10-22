@@ -2,7 +2,7 @@
 * Controller: IL0389
 * Status: Working
 * Partial update: Not tested, needs an update
-* Available in branch: refactor/oop
+* Ready to be used in master branch
 
 ### More information
 
