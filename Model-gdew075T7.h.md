@@ -5,7 +5,10 @@
 * Status: **Implemented and tested**
 * Partial update: Working (see remarks below)
 * [Waveshare code example](https://github.com/waveshare/e-Paper/blob/master/Arduino/epd7in5_V2/epd7in5_V2.cpp)
-* Grayscale support planned in [Issue #14](https://github.com/martinberlin/cale-idf/issues/14)
+* Grayscale support planned in [Issue #14](https://github.com/martinberlin/cale-idf/issues/14) Not yet correctly implemented, it needs more iterations, please contact us if you need to use it.
+
+[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197337234-b99f0d74-755d-4850-a33f-c79d880bfee0.jpg)
+Buy similar epaper to gdew075T7 here](https://www.good-display.com/product/395.html)
 
 Partial update is working correctly so far. Is important to know that in the SPI displays tested, partial update works bad when it's performed over existing Ink, but it looks good when done over a white clear background. This is a key difference with parallel epapers where partials hace no difference with a full update and they use to work correctly under most circumstances.
 
