@@ -5,17 +5,16 @@
 * Status: Working
 * Partial update: Working
 
-[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
-Buy this 2.13" epaper here](https://www.good-display.com/product/230.html)
+[[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
+Buy this 2.13" epaper here](https://www.good-display.com/product/230.html)](https://www.good-display.com/product/409.html)
+Note: gdeh0213b73 seems to be out of stock. New model seems to be gdeh0213b74 (And I don't have one of this to test it, so please let me now if it works!)
 
 Xcel with analysis of SPI communications (Carlos Fasani)
 https://storage.luckycloud.de/d/3d3bfde36f7744cb90d5/?p=/Models&mode=list
 
-### More information
+### Implementation example
 
 This 2.13" small epapers from Good display are used in the Lilygo TTGO T5 models. I like the fact that refreshes are quite fast and also partial update that is hard to get working seems to be doing its job here. Only tested a few times, needs more real testing, so if you have one around please try it out.
-
-Implementation example:
 
 ```c++
 #include <gdeh0213b73.h>
