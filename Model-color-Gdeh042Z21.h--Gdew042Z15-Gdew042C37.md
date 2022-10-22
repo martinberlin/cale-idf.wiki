@@ -1,6 +1,6 @@
 * Size: 400 * 300 4.2"  Black/Red
 * Controller: UC8276
-* Status: Implemented in branch **refactor/oop** (Not tested extensively)
+* Status: Ready and merged in master
 * [Product page](http://www.e-paper-display.com/products_detail/productId%3D543.html)
 * Refresh time: 14 seconds
 * Partial update: Not supported as in most of the 3 color epapers.
