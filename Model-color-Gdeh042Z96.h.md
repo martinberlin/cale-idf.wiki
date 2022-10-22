@@ -47,6 +47,6 @@ Same as in other models a 0xFF will make 8 red pixels and a byte like this:
 | 0 | 0 | 0 | 0 | 0 | 0 |² 0 |¹ 0 |        0x00 will render 8 white pixels.
 ```
 
-It's a pity this is not kind of a standard across models. It will make my life more relaxing, but the cool thing, is that once the CalEPD class is made you can just implement it and will abstract all this oddities for you.
+It just works right and once the CalEPD class is made you can just implement it and will abstract all this for you.
 
 
