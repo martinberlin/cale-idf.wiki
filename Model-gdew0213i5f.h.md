@@ -5,7 +5,10 @@
 * Status: Working correctly
 * Tested on ESP32
 
-Tech specs:
+[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
+Buy this 2.13" epaper here](https://www.good-display.com/product/230.html)
+
+### Tech specs
 
 [GDEW0102I3F epaper specs](https://storage.luckycloud.de/d/3d3bfde36f7744cb90d5/files/?p=/GDEW0102I3F%20V1.0%20Specification.pdf)
 [Good display product page](http://www.good-display.com/products_detail/productId=466.html)
