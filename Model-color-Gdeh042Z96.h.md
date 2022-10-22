@@ -4,6 +4,9 @@
 * Status: Implemented and merged in master
 * Refresh time: 15 seconds (measured until last red flash)
 
+[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197337234-b99f0d74-755d-4850-a33f-c79d880bfee0.jpg)
+Buy this GDEH042Z96 epaper here](https://www.good-display.com/product/214.html)
+
 ## Statistics in milliseconds
 
 This is a fast controller, it receives the full buffer in 108 millis, powers up and starts rendering in 2 seconds.
