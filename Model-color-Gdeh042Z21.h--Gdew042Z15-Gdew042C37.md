@@ -6,7 +6,7 @@
 * Partial update: Not supported as in most of the 3 color epapers.
 
 [![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197337234-b99f0d74-755d-4850-a33f-c79d880bfee0.jpg)
-Buy this GDEH042Z21 epaper here](https://www.good-display.com/product/395.html)
+Buy this GDEH042Z21 epaper here](https://www.good-display.com/product/396.html)
 
 ![Gdeh042Z21](https://user-images.githubusercontent.com/2692928/93895064-b149ab80-fcef-11ea-9368-ad7dd15b6b7e.jpg)
 
