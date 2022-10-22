@@ -5,6 +5,9 @@
 * Status: **Working** 
 * Partial update: Works great
 
+[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
+Buy this 2.7" epaper here](https://www.good-display.com/product/235.html)
+
 ![Test in main.cpp](https://user-images.githubusercontent.com/2692928/83935803-6007c180-a7bd-11ea-94b0-34f8b97cbde7.jpeg)
 
 ### Comments
