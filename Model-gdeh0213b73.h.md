@@ -5,6 +5,9 @@
 * Status: Working
 * Partial update: Working
 
+[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
+Buy this 2.13" epaper here](https://www.good-display.com/product/230.html)
+
 Xcel with analysis of SPI communications (Carlos Fasani)
 https://storage.luckycloud.de/d/3d3bfde36f7744cb90d5/?p=/Models&mode=list
 
