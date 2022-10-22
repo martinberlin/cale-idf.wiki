@@ -7,7 +7,8 @@
 
 [![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
 Buy this 2.13" epaper here](https://www.good-display.com/product/409.html)
-Note: gdeh0213b73 seems to be out of stock. New model seems to be gdeh0213b74 (And I don't have one of this to test it, so please let me now if it works!)
+
+ **▲ Note:** gdeh0213b73 seems to be out of stock. New model seems to be gdeh0213b74 (And I don't have one of this to test it, so please let me now if it works!)
 
 Xcel with analysis of SPI communications (Carlos Fasani)
 https://storage.luckycloud.de/d/3d3bfde36f7744cb90d5/?p=/Models&mode=list
