@@ -5,6 +5,9 @@
 * Refresh time: 14 seconds
 * Partial update: Not supported as in most of the 3 color epapers.
 
+[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
+Buy this 4.2" epaper here](https://www.good-display.com/product/395.html)
+
 ![Gdeh042Z21](https://user-images.githubusercontent.com/2692928/93895064-b149ab80-fcef-11ea-9368-ad7dd15b6b7e.jpg)
 
 ## Compatible with models: 
@@ -50,6 +53,11 @@ void Gdeh042Z21::_wakeUp(){
   IO.data(0x18);
 }
 ```
+
+## Similar epapers
+
+[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
+Buy the GDEH042Z96 epaper here](https://www.good-display.com/product/214.html)
 
 This is the result of this GFX demo:
 
