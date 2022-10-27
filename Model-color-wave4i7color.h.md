@@ -2,7 +2,7 @@
 * Controller: [SPD1656](https://www.waveshare.com/w/upload/b/bf/SPD1656_1.1.pdf)
 * Status: Implemented, tested and merged in master
 * [Product page](https://www.waveshare.com/4.01inch-e-paper-hat-f.htm)
-* <b>Important before buying:</b> This epaper colors are very washed out if it's used in a low temperature environment. It should be only used in places that have warm temperatures (18°C and above)
+* <b>Important before buying:</b> This epaper colors are very washed out if it's used in a low temperature environment. It should be only used in places that have warm temperatures (18°C and above) The models that [Good-Display offers like GEDY073D46](https://github.com/martinberlin/cale-idf/wiki/Model-7-color-gdey073d46.h) are much better color-wise.
 * Refresh time: 12 seconds
 * For the same technology bigger 5.65 inches check the [Wave517color class](https://github.com/martinberlin/cale-idf/wiki/Model-color-wave5i7color.h)
 * [Render a color photo in this eink display](https://github.com/martinberlin/cale-idf/wiki/Model-color-wave5i7color.h#rendering-a-4-bit-per-pixel-bitmap)
