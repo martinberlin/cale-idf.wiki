@@ -15,6 +15,8 @@ https://user-images.githubusercontent.com/2692928/198814097-cbae348b-2a68-4aa3-a
 ```C
 #include "goodisplay/gdey0213b74.h"
 
+// FONT used for title / message body - Only after display library
+#include <Fonts/ubuntu/Ubuntu_M12pt8b.h>
 EpdSpi io;
  
 gdey0213b74 display(io);
