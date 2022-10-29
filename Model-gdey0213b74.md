@@ -1,9 +1,20 @@
 * Size: 122 * 250, 2.13 inches 
 * Controller: SSD1680Z
-* Status: 4 gray mode being implemented 
+* Status: 4 gray mode in NOT working as described by Goodisplay. Took a deep look in [SSD1680Z datasheet](https://v4.cecdn.yun300.cn/100001_1909185148/SSD1680.pdf) and in their examples but no luck
 * Branch: idf_v5
 * Partial update: works but needs to be adjusted 
 
+Until this 4 gray matter is resolved for me this epaper does not have 4 gray mode. Simply using the Red buffer that in this model is supposed to handle grays has no effect at all. Also doing a:
+
+
+```C
+    IO.cmd(0x26); //RAM1 buffer: SPI2
+    for(i=0;i<bufferLenght;i++) {
+        IO.data(0xFF);
+    }
+```
+
+Has absolutely no effect in the display rendering. Unless there is a tech update in next weeks I will be dropping 4 gray support on this model.
 
 [![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
 Buy this 2.13" epaper here](https://www.good-display.com/product/391.html)
