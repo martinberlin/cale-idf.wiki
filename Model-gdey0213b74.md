@@ -1,6 +1,6 @@
 * Size: 122 * 250, 2.13 inches 
 * Controller: SSD1680Z
-* Status: 4 gray mode in NOT working as described by Goodisplay. Took a deep look in [SSD1680Z datasheet](https://v4.cecdn.yun300.cn/100001_1909185148/SSD1680.pdf) and in their examples but no luck
+* Status: 4 gray mode is [not working as described](https://www.good-display.com/news/135.html) by Goodisplay. Took a deep look in [SSD1680Z datasheet](https://v4.cecdn.yun300.cn/100001_1909185148/SSD1680.pdf) and in their examples but no luck
 * Branch: idf_v5
 * Partial update: works but needs to be adjusted 
 
