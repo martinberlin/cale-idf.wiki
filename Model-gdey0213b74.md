@@ -26,7 +26,7 @@ void app_main()
 {
    display.init();
    display.setCursor(4, 10);
-   display.setTextColor(EPD_WHITE);
+   display.setTextColor(EPD_BLACK);
    display.setFont(&Ubuntu_M12pt8b);
    display.println("Hello GitHub");
    display.update();
