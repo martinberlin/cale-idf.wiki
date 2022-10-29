@@ -1,6 +1,7 @@
 * Size: 122 * 250, 2.13 inches 
 * Controller: SSD1680Z
 * Status: 4 gray mode being implemented 
+* Branch: idf_v5
 * Partial update: works but needs to be adjusted 
 
 
