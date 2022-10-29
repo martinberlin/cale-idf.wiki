@@ -2,7 +2,7 @@
 * Controller: SSD1680Z
 * Status: 4 gray mode is [not working as described](https://www.good-display.com/news/135.html) by Goodisplay. Took a deep look in [SSD1680Z datasheet](https://v4.cecdn.yun300.cn/100001_1909185148/SSD1680.pdf) and in their examples but no luck
 * Branch: idf_v5
-* Partial update: works but needs to be adjusted 
+* Partial update: works but needs to be adjusted. Is being executed at the moment in a place in RAM that is 50px below expected, making a copy of the contents above (Don't use for now)
 
 Until this 4 gray matter is resolved for me this epaper does not have 4 gray mode. Simply using the Red buffer that in this model is supposed to handle grays has no effect at all. Also doing a:
 
