@@ -12,7 +12,7 @@ https://user-images.githubusercontent.com/2692928/198814097-cbae348b-2a68-4aa3-a
 
 ### Implementation example 
 
-```
+```C
 #include "goodisplay/gdey0213b74.h"
 
 EpdSpi io;
