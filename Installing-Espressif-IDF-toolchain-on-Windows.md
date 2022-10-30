@@ -48,9 +48,66 @@ To finish this will open a command terminal and install the ESP-IDF tools to you
 And that was easy peasy right?
 But let's not go so fast, cowboy (or the feminine version of that ;) now let's take some extra time and learn some of the commands that you need plus at the end let's flash some Hello World, or flash a LED so you can brag about it in Twitter now that you have Elon Musk attention.
 
+### New tools added in the command line
+
+To start with git is added since I guess is needed to fetch the IDF components so now you can use **git clone** to fetch repositories and just keep them up-to-date using **git pull** (Instead of downloading the ZIP compressed version)
+But the most important to stay in topic with our mission is what IDF installs itself. In my case I installed this in drive D: so my path looks like:
+
+    D:\Espressif\frameworks\esp-idf-v4.4.2>
+
+Going down the tree in that directory, you can find some examples to get you started, for example:
+
+    cd examples\get-started\blink
+
+For example that one is a simple **Blink** a led example, and there is a mystery still unsolved, that is to discover why nerds get excited when seeing a LED blink driven by a Microcontroller pin. But hey, that's understandable, since you can regulate the speed and make it your own special blink!
+Let's go for it. Now we are in that directory and we can finally set up the environment to build it.
+What ESP32 type we have at hand?  Just get a data-USB, that is important, not a cheap USB just to charge but one that you can connect and see your phone or device data with it. 
+In my case I have an ESP32S3. So we need to tell the toolchain that we will use that as a target:
+
+    idf.py set-target esp32s3
+
+Be aware that the first time you run it this python command will use git to fetch all the submodules you need to run the framework so it will take a while and you will see a lot of:
+
+    -- Initialising new submodule components/xxxx
+
+It's a big framework since it has modules for a lot of different things like WiFi, http protocol, bluetooth and a hell lot of dependencies to make all that work. Don't be surprised if you upload 200 Kb of binary to your MCU to blink a LED: That's the way it is when you use a full-fledged framework. But the good thing is that this initial submodules fetching will happen only one time per target MCU.
+
+That's it then, now the build tool, knows that you will be using an **esp32s3** as MCU and has all the right components there for you. 
+Now we can configure it and see what options are given for the example:
+
+    idf.py menuconfig
+
+![idf-menuconfig](https://user-images.githubusercontent.com/2692928/198872762-0e100238-f8e3-4e55-8d13-1d29bc1c234b.jpg)
+
+There you can find a lot of options, you can read about many of them later, since they are specific to each field (WiFi / Bluetooth settings, MCU speed, etc) but now you can check the Example Configuration: 
+
+Blink Led type -> RMT for addressable led or GPIO driven (You can select GPIO)
+
+And then the number of the GPIO you are going to attach the LED too always with a resistance that you have at hand since otherwise LED might bright for the last time (If you are lucky and you don't burn the GPIO) 
+Just add anything from 300 Ohm to 1K resistance:
+
+    IO21 (Or any)  ---|__300 Ohm RES__|--|> LED -> GND
+ 
+Selecting GPIO driven and 21 as our driving GPIO we can have this demo example configured. Then you can click Q to quit and Y to save the configuration.
+This config file is saved in a text file with the name of **sdkconfig** which is full of defines that is injected as C defines and are available globally in your program. 
+Now we are ready to build, or to build and flash, and debug via Serial.
+
+    idf.py build
+
+That should take some seconds or minutes depending on your computer. As you can see all the files are converted to .obj binaries and then packed in a bootloader plus app.bin that is flashed in the ESP microcontroller. For that to happen unless a successful build and to open serial just afterwards we use this command provided the MCU is connected with the USB to our PC:
 
 
+    idf.py flash monitor
 
+Now there is a mistery still unsolved, that is how to get out of Serial debugging, in their page says Ctrl+]  but it does not get out (Is Ctrl+5 in Ubuntu)
+I guess depends also in your Keyboard configuration. In my case with a German one it's CTRL key plus + (sign) but if you don't get it just keep CTRL pressed and go to 1->´ or 0 key plus the signs until you find it.
 
+If that goes good then you will see the flashing happen and the resulting Serial output:
+
+![led-on-off](https://user-images.githubusercontent.com/2692928/198873338-ac979f49-65a7-4fe1-97d3-f41be49a4271.jpg)
+
+Congratulations, you have flashed your Micro-controller!!!
+
+![pulse](https://user-images.githubusercontent.com/2692928/198873353-935eb26b-6cdb-41d0-bf11-0aa4ccaafc83.gif)
 
 
