@@ -45,7 +45,7 @@ Then at the end you will be prompted to add this to Powershell and command promp
 To finish this will open a command terminal and install the ESP-IDF tools to your PATH, meaning it will be accessible from any directory.
 ![welcome-to-IDF](https://user-images.githubusercontent.com/2692928/198871093-fe0c972d-7d1d-4409-9fab-d2acd8589064.jpg)
 
-And that was easy piece right?
+And that was easy peasy right?
 But let's not go so fast, cowboy (or cowgirl ;) now let's take some extra time and learn some of the commands that you need plus at the end let's flash some Hello World, or flash a LED so you can brag about it in Twitter now that you have Elon Musk attention.
 
 
