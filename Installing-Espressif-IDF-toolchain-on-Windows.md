@@ -14,7 +14,7 @@ https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/windows-
 
 Make sure you have at least **3GB free**. The installer says about 2 GB depending on your selection but if you start downloading repositories and building stuff, you need more than that!
 
-![logo_windows_install](https://user-images.githubusercontent.com/2692928/198870067-80110f93-405e-4474-87c8-e9678ec1e794.png) To start click on Windows installer download and then select one of the options.
+![logo_windows_install](https://user-images.githubusercontent.com/2692928/198870067-80110f93-405e-4474-87c8-e9678ec1e794.png) To start click on Windows installer download and then select one of the options:
 
 ![Installer_options](https://user-images.githubusercontent.com/2692928/198870139-206039b9-3c01-4f07-a596-d263d537658a.jpg)
 
