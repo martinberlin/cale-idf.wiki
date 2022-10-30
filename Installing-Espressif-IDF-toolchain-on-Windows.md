@@ -31,10 +31,12 @@ You need to accept the agreement to install this and keep forward. Depending on 
 * Checking "Long Paths Enabled" in Windows registry  [WARN] -> Just let them run Powershell apply this fix for you and keep on
 
 Then comes the select components, that you can leave all by default, I'm installing this in a computer that is not mine so I choose only what is needed:
+
 ![IDF_select_components](https://user-images.githubusercontent.com/2692928/198870608-086f436a-2491-4377-a8d8-a8dd82196302.jpg)
 
 Make sure that you select the right MCU, for example if you have ESP32 S2 or S3, select that version otherwise you won't be able to build your Firmware with that target.
 After doing that it might be a good moment to arm yourself with patience and grab a cup of good coffee.
+
 ![cafe](https://user-images.githubusercontent.com/2692928/198870871-bad9abcf-4dc5-4f30-b24b-564068720c14.jpg)
 
 Be warned that some warning pop-ups might come since this will install some stuff using Powershell, so it will ask if you trust Espressif Systems, I don't since I trust only my mother but still I said yes to avoid more pop-ups coming.
