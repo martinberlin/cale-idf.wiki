@@ -34,6 +34,18 @@ Then comes the select components, that you can leave all by default, I'm install
 ![IDF_select_components](https://user-images.githubusercontent.com/2692928/198870608-086f436a-2491-4377-a8d8-a8dd82196302.jpg)
 
 Make sure that you select the right MCU, for example if you have ESP32 S2 or S3, select that version otherwise you won't be able to build your Firmware with that target.
+After doing that it might be a good moment to arm yourself with patience and grab a cup of good coffee.
+![cafe](https://user-images.githubusercontent.com/2692928/198870871-bad9abcf-4dc5-4f30-b24b-564068720c14.jpg)
+
+Be warned that some warning pop-ups might come since this will install some stuff using Powershell, so it will ask if you trust Espressif Systems, I don't since I trust only my mother but still I said yes to avoid more pop-ups coming.
+Then at the end you will be prompted to add this to Powershell and command prompt, plus adding Windows Defender exclusions, which I said yes again to all since like that you won't be bothered when you want to build your firmware.
+
+To finish this will open a command terminal and install the ESP-IDF tools to your PATH, meaning it will be accessible from any directory.
+![welcome-to-IDF](https://user-images.githubusercontent.com/2692928/198871093-fe0c972d-7d1d-4409-9fab-d2acd8589064.jpg)
+
+And that was easy piece right?
+But let's not go so fast, cowboy (or cowgirl ;) now let's take some extra time and learn some of the commands that you need plus at the end let's flash some Hello World, or flash a LED so you can brag about it in Twitter now that you have Elon Musk attention.
+
 
 
 
