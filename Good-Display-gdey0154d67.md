@@ -1,6 +1,7 @@
 * Size: 200 * 200, 1.54 inches
 * Controller: SSD1681
 * Status: Working only for monochrome updates in branch **idf_5**
+* 4 gray mode: Implemented. Use **setMonoMode(false)**
 * Partial update: Needs to be implemented
 * Similar model to [gdeh0154d67](https://github.com/martinberlin/cale-idf/wiki/Model-gdeh0154d67.h) (same controller)
 * Red/Black version: [gdeh0154z90](https://github.com/martinberlin/cale-idf/wiki/Model-color-gdeh0154z90.h)
