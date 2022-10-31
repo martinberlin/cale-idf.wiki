@@ -1,0 +1,8 @@
+Recently we got a new batch of epapers and we are adding them in branch espidf_v5 that will be soon merged. Hopefully right after Espressif launches their new version 5.
+
+New epapers will be classified by brand name, in this case starting from Good-Display, and also added in the WiKi like that.
+
+* [7 color ACEP gdey073d46 800x480](https://github.com/martinberlin/cale-idf/wiki/Good-Display-7-color-gdey073d46.h)
+* [gdey0154d67 1.54" 200x200](https://github.com/martinberlin/cale-idf/wiki/Good-Display-gdey0154d67) with 4 Grays support
+* [gdey0213b74 2.13" 122x250](https://github.com/martinberlin/cale-idf/wiki/Good-Display-gdey0213b74) with 4 Grays support
+* 3 more to come in the next days
