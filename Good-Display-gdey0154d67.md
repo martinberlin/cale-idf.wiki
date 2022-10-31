@@ -8,9 +8,7 @@
 [![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
 Buy this 1.54" epaper here](https://www.good-display.com/product/388.html)
 
-![gdeh0154d67 epaper](https://user-images.githubusercontent.com/2692928/198968770-189a61fa-c232-4318-a447-827d2b05f21c.jpg)
-
-
+![gdeh0154d67 epaper](https://user-images.githubusercontent.com/2692928/198969013-cfb7c903-1446-4681-952c-693f3fd848a4.jpg)
 
 ### Implementation demo
 
