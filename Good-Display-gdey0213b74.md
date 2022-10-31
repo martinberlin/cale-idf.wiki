@@ -4,6 +4,7 @@
 * Branch: idf_v5
 * Partial update: works but needs to be adjusted. Is being executed at the moment in a place in RAM that is 50px below expected, making a copy of the contents above (Don't use for now)
 
+Note that new models that are added from Good-Display.com will be now entitled Good-Display in the Wiki to put them in a closer place in the menu.
 Until this 4 gray matter is resolved for me this epaper does not have 4 gray mode. Simply using the Red buffer that in this model is supposed to handle grays has no effect at all. Also doing a:
 
 
