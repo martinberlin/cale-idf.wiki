@@ -6,3 +6,5 @@ New epapers will be classified by brand name, in this case starting from Good-Di
 * [gdey0154d67 1.54" 200x200](https://github.com/martinberlin/cale-idf/wiki/Good-Display-gdey0154d67) with 4 Grays support
 * [gdey0213b74 2.13" 122x250](https://github.com/martinberlin/cale-idf/wiki/Good-Display-gdey0213b74) with 4 Grays support
 * 3 more to come in the next days
+
+Important to note that color epapers usually do not have partial update support. And also this new 4 grays are still not supporting correctly partial update, still there are corrections to be made, and they are not easy peasy since they require hours of testing (That I don't have)
