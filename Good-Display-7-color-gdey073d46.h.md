@@ -3,6 +3,7 @@
 * Status: Implemented and available on branch **66/gdey073d46** (Tested and working)
 * Refresh time: 32 seconds
 * Partial update: Not supported as in most of the color epapers.
+* Important: Unless you use ESP32S3 or a MCU with more RAM please place the buffer into **PSRAM** on ESP32. Otherwise there will be no DRAM available to build the Firmware. Check comments about it on *gdey073d46.h*
 
 [![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
 Buy this 7 color ACEP epaper here](https://www.good-display.com/product/442.html)
