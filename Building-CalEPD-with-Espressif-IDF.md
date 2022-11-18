@@ -1,0 +1,2 @@
+I wanted to make a short and concise Wiki page explaining how to download cale-idf repository and effectively make an epaper refresh.
+First pre-requisite is to have ESP-IDF toolchain installed in your operative system. There is plenty of documentation on how to do it in Linux on Espressif official documentation and I also explained in detail [how to do it on Windows](Installing-Espressif-IDF-toolchain-on-Windows).
