@@ -30,3 +30,27 @@ The IDF concept to do configuration is based on the [Kconfig language](https://w
     idf.py menuconfig
 
 And this will scan your entry point src file plus component KConfig files and add this entries to a comprehensive menu, that you can navigate with the arrow keys and change values. This values will be written to an **sdkconfig** file that is full of defines which will be the base to configure your firmware and related components.
+
+Back to our humidity sensor, let's say that in our main/ folder we have a KConfig file where you can enter your WiFi Credentials, and that in the humidity sensor there is an additional setting so the Firmware knows in what GPIOs is your I2C sensor connected. Then IDF will just go from the root up in the tree and display you the WiFi Configuration but also the I2C sensor settings reading the additional KConfig file in the components/humidity_sensor directory.
+
+The point that I would like to dig into here is that building a Firmware with CMake is like going up into the tree. You tell in the root CMakeLists file:
+
+```
+idf_component_register(
+    SRCS "demos/demo-touch.cpp"
+    INCLUDE_DIRS ".")
+
+# Other additional defines maybe
+# This is just to avoid that BitBank2 components include Arduino.h
+idf_build_set_property(COMPILE_OPTIONS "-D __LINUX__" APPEND) 
+```
+
+Then IDF will know at this point that he has to compile the **main/demos/demo-touch.cpp** file as an entry point but also if you have the components/ directory with a bunch of components will go there first and try to build the components with the settings you previously configured or had as default set in the sdkconfig for this components. 
+
+To get it better: This is my main file. But then goes though the tree branches and builds the dependencies.
+
+This at the beginning can be quite daunting and I found myself for many hours debugging things because I didn't understand correctly what was going on. But at some point after spending this initial time that no one has for free, it will settle down on you, and at this point you will understand the basics of how the build system works and how to build your own Firmware.
+
+There is no magic pot. At some point, building any Firmware, you will get errors and you will have to find your own solutions to overcome them. Then after many weeks of learning, and of course just like everyone, learning from the community and using [ESP32 gitter](https://gitter.im/espressif/arduino-esp32) or any other channels you will be able to master the right steps to get things running.
+
+The practice makes the master. Old German saying, because no-one is born knowing how the build process works ;)
