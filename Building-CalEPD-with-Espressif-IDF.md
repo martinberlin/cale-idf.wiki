@@ -55,4 +55,65 @@ This at the beginning can be quite daunting and I found myself for many hours de
 
 There is no magic pot. At some point, building any Firmware, you will get errors and you will have to find your own solutions to overcome them. Then after many weeks of learning, and of course just like everyone, learning from the community and using [ESP32 gitter](https://gitter.im/espressif/arduino-esp32) or any other channels you will be able to master the right steps to get things running.
 
-The practice makes the master. Old German saying, because no-one is born knowing how the build process works ;)
+The practice makes the master.
+
+## Pulling this repository and build one demo Firmware
+
+Considering that you already have ESP-IDF installed (min. version 4.2) then you can already download this codebase and related components. All in one line using git (Linux) or Git bash / Powershell (Windows)
+
+    git clone --recursive https://github.com/martinberlin/cale-idf.git
+
+The **--recursive** will tell git: "If there are any linked submodules, then pull them recursively"
+You don't have to use git if you don't like it. It's also possible to download a ZIP but then you need to go to the component folder and do the same with the linked components too. As you can see learning [basic git commands](https://www.freecodecamp.org/news/learn-the-basics-of-git-in-under-10-minutes-da548267cc91/) will save you lot's of time and it's not that complicated if you will mostly pull code.
+
+Opening this in VSCODE or any IDE you will see a directory structure similar than this one:
+
+![vcode view](https://user-images.githubusercontent.com/2692928/202839733-fcc9adc4-a39b-4465-a429-bf8e762fa75e.png)
+
+As you can see there is a CMakeLists in the root that basically you don't need to touch, which just says there is a minimum CMake version required, and has the name that the binary will have when it will be generated in the build directory. Not important for us now, so let's focus in the next CMakeLists the one that is in the main/ directory.
+We could also configure a different directory than main but when nothing is configured, main will be the default entry-point where CMake will look for the next **CMakeLists** file:
+
+```
+idf_component_register(
+   SRCS "demos/demo-epaper.cpp"
+)
+```
+
+This file is a bit messy since it contains a commented list of many different demos that I collected in last two years. But that's not important since you can just reduce it to that 3 lines. This just tells IDF build process:
+
+Build as main source the file **demos/demo-epaper.cpp**
+
+Now on the hardware side, let's imagine we have a GDEY027T91 2.7" epaper display, and we've the 8 pins SPI + power and ground, wired to our ESP32 with a standard pinup. You can find in the folder: **config-examples** some common configurations for different MCUs including ESP32, ESP32S3 and versions with and without PSRAM.
+Then we can open one of this files, search for "MOSI", and wire things up in our breadboard. To make it easier, we can just copy this sdkconfig example to our root folder/sdkconfig. Or we just run:
+
+    idf.py menuconfig
+
+![menuconfig](https://user-images.githubusercontent.com/2692928/202840212-8ec867b6-16ae-4092-a6f8-929f01ff70e7.png)
+
+There select **Display configuration** and you can configure manually the SPI configuration.
+
+At this point we have then the epaper wired to the ESP32 and a known GPIO configuration. Then we will proceed to edit **demos/demo-epaper.cpp** and make sure it is using the right class for this epaper:
+
+```C
+#include "goodisplay/gdey027T91.h"
+EpdSpi io;
+Gdey027T91 display(io);
+```
+
+This classes you can also find navigating this Wiki since I created a page per display model adding a small example of how to set it up.
+You can also open components/CalEPD that is the name of the component and navigate models in order to find the right class.
+Now after making sure we have the right class and the physical GPIO configuration matches our menuconfig one, then we can build it:
+
+    idf.py build
+
+And if all goes fine we can connect the ESP32 to USB and flash it in our Micro-controller:
+
+    idf.py flash monitor
+
+monitor will open the serial monitor after flashing the Firmware which is very convenient to spot errors. For example you might have selected a GPIO that is not output capable, then SPI driver will through a red warning in your console.
+This can happen or there can be some wrong configuration if the epaper does not refresh. Do not give up!
+
+No one get's the things working in the first time. There is always some picky thing here and there, you need time to get it right, so just check wiring again. Measure with the amperemeter that in fact the EPD display, is getting 3.3V, connecting that pin and GND. If it's not powered for sure won't work, if MOSI or CLK are wrongly connected, or swapped it won't also work at all. #
+All the hardware part needs to be properly connected. The rest is software configuration and selecting the right class, which in turn, sends the right SPI commands.
+
+Best luck in your future builds! 
