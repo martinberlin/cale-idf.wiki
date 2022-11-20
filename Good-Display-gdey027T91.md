@@ -4,6 +4,7 @@
 * Controller: SSD1680 (Solomon)
 * Status: **Working** 
 * Partial update: Works great
+* [Proof-of-concept video](https://twitter.com/martinfasani/status/1594020394016673792)
 
 [![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
 Buy this 2.7" epaper here](https://www.good-display.com/product/432.html)
