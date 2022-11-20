@@ -1,4 +1,4 @@
-Recently we got a new batch of epapers and we are adding them in branch espidf_v5 that will be soon merged. Hopefully right after Espressif launches their new IDF framework version 5 in all platforms.
+Recently we got a new batch of epapers and we are adding them in branch **develop** that will be soon merged. Hopefully right after Espressif launches their new IDF framework version 5 in all platforms.
 
 New epapers will be classified by brand name, in this case starting from Good-Display, and also added in the WiKi like that. They will also be placed in a new directory called goodisplay/ so it's easier to find and implement in your code.
 Here are the first batch which is already full implemented in **develop** branch:
