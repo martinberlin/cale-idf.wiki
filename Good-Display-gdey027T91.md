@@ -29,7 +29,7 @@ Without touch:
 ```C
 #include "goodisplay/gdey027T91.h"
 EpdSpi io;
-Gdey027T91T display(io);
+Gdey027T91 display(io);
 
 void app_main() {
   display.init();
