@@ -1,5 +1,12 @@
 ### CalEPD is the component that is provided as a lightweight epaper library after experimenting with each epaper model in Cale-idf
 
+#### June -> end Nov. 2022
+
+- Restructuring this component, adding new [GOODISPLAY epapers](Good-Display-new-EPAPERs) that you can see in this WiKi
+- New models will have 4 gray mode when it's supported by the hardware
+- This time we are collaborating with GOOD DISPLAY directly and also asking questions to their team with the goal to make this component the most advanced to drive epaper displays with ESP32
+- All in develop branch. To be merged in master beginning of December 2022
+
 #### August ‘21
 
 - New JPG download example here in branch [refactor/oop](https://github.com/martinberlin/cale-idf/tree/refactor/oop/main/www-image)
