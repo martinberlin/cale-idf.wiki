@@ -58,4 +58,27 @@ With touch:
 FT6X36 ts(CONFIG_TOUCH_INT);
 EpdSpi io;
 Gdey027T91T display(io, ts);
+
+// Touch event: As a demo prints x & y coordinates via Serial output
+void touchEvent(TPoint p, TEvent e)
+{
+    printf("X: %d Y: %d Ev:%d\n", p.x, p.y, int(e));
+}
+
+void app_main(void)
+{
+   printf("CalEPD version: %s\n", CALEPD_VERSION);
+   // Test Epd class
+   display.init(false);
+
+   // Draw your UX here (Buttons, etc)
+   
+   // Register the function that is triggered when there is a touch event   
+   display.registerTouchHandler(touchEvent);
+  
+   // Loop or launch this in a FreeRTOS task:
+   for (;;) {
+     display.touchLoop();
+   }
+}
 ```
