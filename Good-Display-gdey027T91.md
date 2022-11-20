@@ -1,6 +1,6 @@
 * Size: 176 * 264 
 * Inches: 2.7
-* Buffer size: 5808 (2x additional buffers in 4 gray mode)
+* Buffer size: 5808 bytes (2x additional buffers in 4 gray mode)
 * Controller: SSD1680 (Solomon)
 * Status: **Working** 
 * Partial update: Works great
