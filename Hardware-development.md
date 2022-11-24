@@ -10,6 +10,6 @@ Other hardware initiatives, under the name of Fasani Corporation, are published 
 
 ![49F8C7E4-6EAC-43B1-926D-FAFE7FAAF27A](https://user-images.githubusercontent.com/2692928/203690346-a4c31564-f09e-4a31-bdec-8cdb69061331.jpeg)
 
-For more PCB ideas please check our a [Tindie store called Fasani Corporation](https://www.tindie.com/stores/fasani/)
+For more PCB ideas please check our [Tindie store](https://www.tindie.com/stores/fasani/)
 
-[Cinwrite esp32S3 SPI master controller](http://cale.es/product/cinwrite)
+More information about [Cinwrite esp32S3 SPI master controller](http://cale.es/product/cinwrite)
