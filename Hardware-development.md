@@ -8,6 +8,8 @@ The supported [displays are sold by German company PlasticLogic](https://www.pla
 
 Other hardware initiatives, under the name of Fasani Corporation, are published in my [personal page PCB design projects section](https://fasani.de/pcb-design-projects)
 
-S2 EPDiy parallel epaper controller clon
+![49F8C7E4-6EAC-43B1-926D-FAFE7FAAF27A](https://user-images.githubusercontent.com/2692928/203690346-a4c31564-f09e-4a31-bdec-8cdb69061331.jpeg)
 
-![EPDiy S2](https://fasanis.files.wordpress.com/2022/03/s2.epdiy_v1-pcb.jpg?w=1024)
+For more PCB ideas please check our a [Tindie store called Fasani Corporation](https://www.tindie.com/stores/fasani/)
+
+[Cinwrite esp32S3 SPI master controller](http://cale.es/product/cinwrite)
