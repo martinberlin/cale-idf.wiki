@@ -1,7 +1,6 @@
 * Size: 122 * 250, 2.13 inches 
 * Controller: [SSD1680Z](https://v4.cecdn.yun300.cn/100001_1909185148/SSD1680.pdf)
 * 4 gray mode: Implemented. Use **setMonoMode(false)** to check it out
-* Branch: idf_v5
 * Partial update: works but needs to be adjusted. Is being executed at the moment in a place in RAM that is 50px below expected, making a copy of the contents above (Don't use for now)
 
 Note that new models that are added from Good-Display.com will be now entitled Good-Display in the Wiki to put them in a closer place in the menu.
