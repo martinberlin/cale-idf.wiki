@@ -11,6 +11,9 @@ Buy this 2.9" epaper here](https://www.good-display.com/product/389.html)
 
 [IC Driver SSD1680 (pdf)](https://www.good-display.com/companyfile/101.html)
 
+There is also a model with front light, model nr. gdey029T94-FL. Tried it for this model with 7.4 Volts battery and a resistance of 430 Ohm (I always try LEDs with a resistance). Do not feed this from any MCU pin directly because they are white LEDs in serie so 3.3 or 5V won't make it emit light and also usually there are 3 or 4 leds which consume more than what an ESP32 can deliver so you burn the GPIO. 
+Use always some transistor or FET and switch it from an IO so you can also have PWM. 
+
 ### Implementation example
 
 Without touch:
