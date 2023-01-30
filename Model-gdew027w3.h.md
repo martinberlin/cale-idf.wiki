@@ -4,9 +4,12 @@
 * Controller: **IL91874**
 * Status: **Working** 
 * Partial update: Works great
+* RES value: 4.7 Ω
 
 [![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
 Buy this 2.7" epaper here](https://www.good-display.com/product/235.html)
+
+Important to know this older Model gdew027w3 uses a RES value of 4.7 Ohm. Using a 3 Ohm will deliver the wrong voltages for this display and nothing is broken, but you will see the epaper mostly black. It generates the right ones again switching to 4.7 Ω
 
 ![Test in main.cpp](https://user-images.githubusercontent.com/2692928/83935803-6007c180-a7bd-11ea-94b0-34f8b97cbde7.jpeg)
 
