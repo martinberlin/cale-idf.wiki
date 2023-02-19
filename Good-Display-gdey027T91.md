@@ -4,6 +4,7 @@
 * Controller: SSD1680 (Solomon)
 * Status: **Working** 
 * Partial update: Works great
+* Gray mode: Could never make it work although is same controller as [gdey029T94](https://github.com/martinberlin/cale-idf/wiki/Good-Display-gdey029T94) (Where works fine)
 * [Proof-of-concept video](https://twitter.com/martinfasani/status/1594020394016673792)
 * RES value: 3 Ω
 
