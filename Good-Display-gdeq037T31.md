@@ -1,7 +1,7 @@
 * Size: 240 * 416, inches: 3.7"
 * Buffer size: 12480 bytes (No known 4 gray mode)
 * Controller: UC8253 (UltraChip)
-* Status: Working but still [https://github.com/martinberlin/cale-idf/pull/82](not merged in master) (Or ported to CalEPD component)
+* Status: Working but still [not merged in master](https://github.com/martinberlin/cale-idf/pull/82) (Or ported to CalEPD component)
 * Partial update: Not done yet
 
 ```C
