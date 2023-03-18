@@ -1,7 +1,7 @@
-* Size: 200 * 200, 1.54 inches
+* Size: 200 * 200, 1.54 inches Black/Red
 * Controller: SSD1681
 * Status: Working
-* Partial update: Not supported
+* Partial update: Not supported in any color epaper
 * Requested in [Issue 47](https://github.com/martinberlin/cale-idf/issues/47)
 * Similar model only black is [gdeh0154d67](https://github.com/martinberlin/cale-idf/wiki/Model-gdeh0154d67.h) 
 * Contributed by [@thebino](https://github.com/thebino)
