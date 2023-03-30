@@ -26,3 +26,21 @@ Small issue found in certain scenarios (example when there is a lot of black tin
 ![583](https://user-images.githubusercontent.com/2692928/228560691-66bbaf22-0042-4547-b731-b1e11d325dbb.jpeg)
 
 If you look at the border where I show with the finger upper-right corner there is a White degrade to Red where is supposed to be red. But that is not unusual and many times when there is an over-population of tint some parts might be slightly off.
+
+### C++ implementation example
+
+```C
+#include <color/gdew058z83.h>
+EpdSpi io;
+Gdew0583z83 display(io);
+
+void app_main(void)
+{
+   printf("CalEPD version: %s\n", CALEPD_VERSION);
+   display.init(false);
+   display.println("Hello World");
+   display.setTextColor(EPD_RED);
+   display.println("This is RED");
+   display.fillCircle(display.width()/2, display.height()/2, 150, EPD_BLACK);
+   display.update();
+}
