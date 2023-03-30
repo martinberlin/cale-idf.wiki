@@ -22,3 +22,22 @@ STATS (ms)
 Demo of photo rendered with CALE.es backend
 ![7 5-photo-cale](https://user-images.githubusercontent.com/2692928/228809429-23cb00ff-445c-4188-a34e-fc7d7c2ddef9.jpeg)
 
+### Implementing it in your C++ program
+
+```C
+#include <color/dke075z83.h>
+EpdSpi io;
+Dke075Z83 display(io);
+
+void app_main(void)
+{
+   printf("CalEPD version: %s\n", CALEPD_VERSION);
+   display.init(false);
+   display.println("Hello World");
+   display.setTextColor(EPD_RED);
+   display.println("This is RED");
+   display.fillCircle(display.width()/2, display.height()/2, 150, EPD_BLACK);
+   display.update();
+}
+
+```
