@@ -7,7 +7,7 @@
 
 
 [![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197337234-b99f0d74-755d-4850-a33f-c79d880bfee0.jpg)
-Buy this GDEY042T81 epaper here](https://www.good-display.com/product/214.html)
+Buy this GDEY042T81 epaper here](https://www.good-display.com/product/386.html)
 
 STATISTICS (ms)
 
