@@ -12,7 +12,7 @@ Buy this GDEY042T81 epaper here](https://www.good-display.com/product/386.html)
 STATISTICS (ms)
 
 ```
-115 _wakeUp settings+send Buffer
-1222 _powerOn
-1337 total time in millis
+76 _wakeUp settings+send Buffer
+1231 refreshTime
+1307 total time in millis
 ```
