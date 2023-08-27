@@ -8,7 +8,7 @@ In GIMP you do that going to top menu: Image -> Mode -> Indexed (And there selec
 
 ![GIMP Screenshot](https://github.com/martinberlin/cale-idf/assets/2692928/9c28785e-6b0e-4016-915e-ae2574dbc5a1)
 
-Make sure to scale it to the right size so it's displayed clearly and it fits your display dimensions.
+Make sure to scale it to the right size so it's displayed clearly and it fits your display dimensions. Make sure also that the image width is divisible per 8, since in monochrome mode 8 pixels fit one byte, and in our primitive image code we didn't calculate that. We are going to the very basics of sending a raw image buffer to an SPI display here.
 
 
 ### 2. Using an online converter tool
