@@ -1,5 +1,5 @@
 * **Size:** 1304 * 984, 12.48 inches **Colors:** B/W/RED
-* **Manufacturer:** Waveshare (Added electronics/ESP32 support) / Good Display ([GDEW1248Z95](https://www.e-paper-display.com/products_detail/productId%3d408.html) epaper)
+* **Manufacturer:** Waveshare (Added electronics/ESP32 support) / Good Display (GDEW1248Z95)
 * **Controller:** IL0326 
 * **Status:** Implemented and tested. Merged in master, coming in new [CalEPD release>=0.9.8](https://github.com/martinberlin/CalEPD)
 * **Partial update:** Color epapers from Goodisplay do not support partial update
@@ -7,8 +7,9 @@
 * **Out of stock:** Please be aware that currently Waveshare has this [epaper model](https://www.waveshare.com/product/displays/e-paper/epaper-1/12.48inch-e-paper-module.htm) marked as not available due materials shortage.
 This epapers are manufactured by GOOD DISPLAY, Waveshare just designed a PCB and case, so you can use an ESP32 to drive them.
 
-## Using it in your Firmware
+Note: Any links to Good-Display.com have been removed from this repository
 
+## Using it in your Firmware
 
 ```c
 // Waveshare/Goodisplay 12.48" Color version
