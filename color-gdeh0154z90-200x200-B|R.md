@@ -6,7 +6,7 @@
 * Similar model only black is [gdeh0154d67](https://github.com/martinberlin/cale-idf/wiki/Model-gdeh0154d67.h) 
 * Contributed by [@thebino](https://github.com/thebino)
 
-![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197335219-98af849e-a868-44fa-afab-60ea70cca1b8.jpg)
+Note: Any links to Good-Display.com have been removed from this repository
 
 Does not seem to be available anymore in Good-Display.com and replaced by GDEH0154Z90
 
