@@ -2,10 +2,7 @@
 * Controller: [SSD1619](https://v4.cecdn.yun300.cn/100001_1909185148/SSD1619A.pdf)
 * Status: Implemented and merged in master
 * Refresh time: 15 seconds (measured until last red flash)
-* NOTE: This class will be moved into color directory soon
-
-[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197337234-b99f0d74-755d-4850-a33f-c79d880bfee0.jpg)
-Buy this GDEH042Z96 epaper here](https://www.good-display.com/product/214.html)
+* NOTE: This class will be moved into color directory soon. Any links to Good-Display.com have been removed from this repository
 
 ## Statistics in milliseconds
 
