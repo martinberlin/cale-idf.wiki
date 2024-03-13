@@ -1,24 +1,17 @@
 * Size: 400 * 300 4.2"  Black/Red
 * Controller: UC8276
 * Status: Ready and merged in master
-* [Product page](http://www.e-paper-display.com/products_detail/productId%3D543.html)
 * Refresh time: 14 seconds
 * Partial update: Not supported as in most of the 3 color epapers.
 
-[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197337234-b99f0d74-755d-4850-a33f-c79d880bfee0.jpg)
-Buy this GDEH042Z21 epaper here](https://www.good-display.com/product/396.html)
+Note: Any links to Good-Display.com have been removed from this repository
 
 ![Gdeh042Z21](https://user-images.githubusercontent.com/2692928/93895064-b149ab80-fcef-11ea-9368-ad7dd15b6b7e.jpg)
 
-## Similar 4.2" epaper models
-
-[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197337234-b99f0d74-755d-4850-a33f-c79d880bfee0.jpg)
-Buy the GDEH042Z96 epaper here](https://www.good-display.com/product/214.html)
-
 ## Compatible with models: 
 
-* [Gdew042Z15](http://www.e-paper-display.com/download_detail/downloadsId%3D455.html)   Black/Red    Controller: IL0398
-* [Gdew042C37](http://www.e-paper-display.com/download_detail/downloadsId%3d571.html)   Black/Yellow Controller: UC8176 / also called IL0389
+* Gdew042Z15  Black/Red    Controller: IL0398
+* Gdew042C37  Black/Yellow Controller: UC8176 / also called IL0389
 
 ![Gdew042C37](https://user-images.githubusercontent.com/2692928/93989489-400b0680-fd8a-11ea-9b20-62422e45eb18.jpg) 
 This epaper seems not to be anymore available (EOL)
