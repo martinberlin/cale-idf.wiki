@@ -3,8 +3,7 @@
 * Status: Implemented currently in develop branch
 * Partial update: Not supported by the controller (Most color epapers do not support partial refresh)
 
-[![logo-Goodisplay](https://user-images.githubusercontent.com/2692928/197337234-b99f0d74-755d-4850-a33f-c79d880bfee0.jpg)
-Buy this GDEW0583Z83 epaper here](https://www.good-display.com/product/242.html)
+Note: Any links to Good-Display.com have been removed from this repository
 
 ### Statistics 
 
