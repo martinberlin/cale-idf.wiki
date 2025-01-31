@@ -68,6 +68,6 @@ If this sparks your interest you can read more about this EPD driver in the [CAL
 
 Please note this is meant to work only with ESP-IDF if you are using Espressif32-Arduino framework just check out [GxEPD](https://github.com/ZinggJM/GxEPD) library that has many good examples and supports most common Eink displays.
 
-If you want to use raw also called parallel Eink displays we recommend you to try this new component:
+If you want to use raw also called parallel Eink displays we recommend you to try this new component [FastEPD](https://github.com/bitbank2/FastEPD):
 
 ![FastEPD_1page](https://github.com/user-attachments/assets/8ca53385-c277-4eab-b718-530680ac7e71)
