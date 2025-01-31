@@ -67,3 +67,5 @@ Both in b/w and with their Black/Red Black/Yellow variants and also support for 
 If this sparks your interest you can read more about this EPD driver in the [CALE-IDF section](https://github.com/martinberlin/cale-idf/wiki/CALE-IDF). 
 
 Please note this is meant to work only with ESP-IDF if you are using Espressif32-Arduino framework just check out [GxEPD](https://github.com/ZinggJM/GxEPD) library that has many good examples and supports most common Eink displays.
+
+![FastEPD_1page](https://github.com/user-attachments/assets/c627eba7-9592-4472-9ae9-67d2506f62c2)
